@@ -1,29 +1,44 @@
-# AniSchedule
+# AnimeSchedules
 
-A lightweight, automated anime airing schedule repository created and maintained by **SIMPLYAKIB**.
+A clean, lightweight anime airing schedule JSON dataset created and maintained by **SIMPLYAKIB**.
 
-It fetches **raw**, **sub**, and **dub** schedules separately from [AnimeSchedule.net](https://www.animeschedule.net) API v3, resolves each anime's [AniList](https://anilist.co) ID, and stores clean, minimal JSON files inside a single `data/` folder using one GitHub Actions workflow.
+It provides separate **raw** (original Japanese broadcast), **sub** (English subtitled), and **dub** (English dubbed) episode schedules fetched from [AnimeSchedule.net](https://www.animeschedule.net) API v3 and mapped to [AniList](https://anilist.co) IDs.
 
-## Credits
+## What We Provide (`data/`)
 
-- **Creator & Maintainer:** SIMPLYAKIB
-- **Data Sources:** [AnimeSchedule.net](https://www.animeschedule.net) API v3 and [AniList](https://anilist.co)
+- **`data/all.json`** — Combined schedules with `raw`, `sub`, and `dub` groups merged by AniList `id`.
+- **`data/raw.json`** — Original Japanese broadcast (raw) schedules only.
+- **`data/sub.json`** — English subtitled (sub) schedules only.
+- **`data/dub.json`** — English dubbed (dub) schedules only.
 
-## Data Files (`data/`)
+Every file is updated automatically by replacing it with fresh data via an external scheduler triggering GitHub Actions (`workflow_dispatch`).
 
-All generated outputs live in the `data/` folder:
+---
 
-- `data/all.json` — Combined schedule containing `raw`, `sub`, and `dub` groups merged by AniList `id`.
-- `data/raw.json` — Original Japanese broadcast (raw) schedules only.
-- `data/sub.json` — English subtitled (sub) schedules only.
-- `data/dub.json` — English dubbed (dub) schedules only.
-- `data/last-updated.json` — Last updated Unix timestamps (in seconds) with `all` on top, followed by `raw`, `sub`, and `dub`.
+## How to Use
 
-## JSON Format
+You can fetch the JSON files directly from GitHub Raw URLs:
 
-Each schedule file is an array sorted by AniList `id`, with only the `id` and a `schedule` object containing the episode list(s).
+```text
+https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/all.json
+https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/raw.json
+https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/sub.json
+https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/dub.json
+```
 
-### Single-type file example (`data/sub.json`)
+### Quick JavaScript Example
+
+```js
+const res = await fetch('https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/sub.json')
+const schedules = await res.json()
+console.log(schedules[0])
+```
+
+### JSON Format
+
+Each file is an array sorted by AniList `id`, containing only `id` and a `schedule` object with episode lists (`episode` and `airingAt` in Unix seconds). Delayed episodes include `"delayed": true`; indefinitely delayed episodes omit `airingAt` and include `"delayedIndefinitely": true`.
+
+**Single-type file example (`data/sub.json`):**
 
 ```json
 [
@@ -45,7 +60,7 @@ Each schedule file is an array sorted by AniList `id`, with only the `id` and a 
 ]
 ```
 
-### Combined file example (`data/all.json`)
+**Combined file example (`data/all.json`):**
 
 ```json
 [
@@ -75,43 +90,65 @@ Each schedule file is an array sorted by AniList `id`, with only the `id` and a 
 ]
 ```
 
-### Manifest example (`data/last-updated.json`)
+---
 
-```json
-{
-  "all": 1797822726,
-  "raw": 1797822726,
-  "sub": 1797822726,
-  "dub": 1797822018
-}
-```
+## How to Set Up Your Own Copy
 
-Delayed episodes include `"delayed": true` alongside `airingAt`. Indefinitely delayed episodes omit `airingAt` and include `"delayedIndefinitely": true`.
+Want to run your own copy? Follow these steps:
 
-## GitHub Actions Workflow
+### 1. Fork or Copy This Repository
+Fork `SIMPLYAKIB/AnimeSchedules` to your GitHub account. You **must** keep the `LICENSE` file (GPL-3.0) and give credit to **SIMPLYAKIB** (see [License & Rules](#license--rules) below).
 
-A single workflow runs every 15 minutes (and can also be triggered manually from the **Actions** tab):
+### 2. Add Your API Secret
+1. Create an account on [AnimeSchedule.net](https://www.animeschedule.net) and generate an API secret token in your account **Settings → API**.
+2. In your GitHub repo, go to **Settings → Secrets and variables → Actions → New repository secret**.
+3. Add:
+   - **`ANIMESCHEDULE_TOKEN`** *(required)* — Paste **only** your AnimeSchedule API secret (token), not the ID.
 
-- `.github/workflows/update-schedules.yaml` — Runs `pnpm run update-all` to fetch **raw**, **sub**, and **dub**, rebuild `data/all.json`, update `data/last-updated.json`, and commit all five files in `data/`.
+### 3. Set Up an External Schedule (e.g., Every 15 Minutes)
+This workflow does **not** use GitHub's built-in `cron` schedule — it only uses `workflow_dispatch`, so you can trigger it reliably from an external cron service like **[cron-job.org](https://cron-job.org)** (free).
 
-It uses smart rate limiting (staying under 120 requests/minute with `Retry-After` / backoff retries) and shares anime route lookups across `raw`, `sub`, and `dub` in each run to avoid HTTP `429` errors.
+#### a. Create a GitHub Token
+1. Go to **GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Select **Only select repositories** → pick your forked repository.
+3. Under **Repository permissions**, set **Actions** to **Read and write** *(leave everything else as No access)*.
+4. Generate and copy the token (starts with `github_pat_...`).
 
-To change how often it runs, edit the `cron` line in `.github/workflows/update-schedules.yaml` (times are in UTC):
+#### b. Create the Cron Job on cron-job.org
+1. Log in to [cron-job.org](https://cron-job.org) and click **Create cronjob**.
+2. **Common** tab:
+   - **Title:** `Update AnimeSchedules`
+   - **URL:**
+     ```text
+     https://api.github.com/repos/YOUR_USERNAME/YOUR_REPO/actions/workflows/update-schedules.yaml/dispatches
+     ```
+     *(Replace `YOUR_USERNAME` and `YOUR_REPO` with your own.)*
+   - **Execution schedule:** Pick **every 15 minutes** (or **your desired interval**, such as every 30 minutes, 1 hour, 4 hours, etc.).
+3. **Advanced** tab:
+   - **Request method:** `POST`
+   - **Headers** (exact spelling, one value per line):
 
-- Every 15 minutes: `'*/15 * * * *'` *(current)*
-- Every 30 minutes: `'*/30 * * * *'`
-- Every 1 hour: `'0 * * * *'`
-- Every 4 hours: `'0 */4 * * *'`
-- Once a day (midnight UTC): `'0 0 * * *'`
+     | Key | Value |
+     |---|---|
+     | `Accept` | `application/vnd.github+json` |
+     | `Authorization` | `Bearer YOUR_GITHUB_TOKEN` |
+     | `Content-Type` | `application/json` |
+     | `X-GitHub-Api-Version` | `2022-11-28` |
+     | `User-Agent` | `cron-job-org` |
 
-### Required Secrets
+     *(Keep `Bearer`, one single space, and your token on the same line — no quotes, no new line.)*
+   - **Request body:**
+     ```json
+     {"ref":"main"}
+     ```
+     *(Change `main` if your default branch has a different name.)*
+4. Click **TEST RUN** — a **`204 No Content`** response means it triggered your workflow successfully.
+5. Click **CREATE**.
 
-- `ANIMESCHEDULE_TOKEN` (required) — Secret token from AnimeSchedule.net API settings.
-- `ANILIST_TOKEN` (optional) — AniList token if you want authenticated requests.
-
-## Commands
+### 4. Local Commands (Optional)
 
 ```bash
+pnpm install
 pnpm run update-all   # Fetch raw, sub, and dub and rebuild data/all.json
 pnpm run update-raw   # Fetch raw schedule only and rebuild data/all.json
 pnpm run update-sub   # Fetch sub schedule only and rebuild data/all.json
@@ -119,6 +156,26 @@ pnpm run update-dub   # Fetch dub schedule only and rebuild data/all.json
 pnpm run rebuild-all  # Rebuild data/all.json from existing raw/sub/dub files
 ```
 
-## License
+### Smart Rate Limiting
+The script uses `Bottleneck` to stay safely under 120 requests/minute, respects `Retry-After` and `X-RateLimit-Reset` headers with exponential backoff on HTTP `429`/`5xx` errors, and caches anime route details across `raw`, `sub`, and `dub` within each run.
 
-This project is licensed under the GPL-3.0 License. See [LICENSE](LICENSE) for details.
+---
+
+## Credits
+
+- **Creator & Maintainer:** **SIMPLYAKIB**
+- **Data Sources:** [AnimeSchedule.net](https://www.animeschedule.net) API v3 and [AniList](https://anilist.co)
+
+---
+
+## License & Rules
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE) for the full text.
+
+If you fork, copy, modify, or use this project for your own repository or app, you **must** follow these rules:
+
+- **Keep the same license (GPL-3.0):** You cannot remove the `LICENSE` file or switch the project (or modified versions of it) to a different/closed license.
+- **Give credit:** Keep credit to **SIMPLYAKIB** and preserve the original copyright and license notices.
+- **Share source code (Copyleft):** If you distribute or publish a modified version, you must make its complete source code publicly available under GPL-3.0.
+- **State your changes:** Clearly note what changes you made compared to the original version.
+- **No warranty:** This software is provided "as is", without any warranty or liability.
