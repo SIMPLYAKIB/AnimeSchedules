@@ -528,14 +528,6 @@
         {
           "episode": 10,
           "airingAt": 1798468200
-        },
-        {
-          "episode": 11,
-          "airingAt": 1799073000
-        },
-        {
-          "episode": 12,
-          "airingAt": 1799677800
         }
       ]
     }
@@ -929,6 +921,6 @@
     }
   },
   {
-    "lastUpdated": 1797874407
+    "lastUpdated": 1797875288
   }
 ]
