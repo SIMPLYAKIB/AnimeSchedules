@@ -11,7 +11,7 @@ It provides separate **raw** (original Japanese broadcast), **sub** (English sub
 - **`data/sub.json`** — English subtitled (sub) schedules only.
 - **`data/dub.json`** — English dubbed (dub) schedules only.
 
-Every file is updated automatically by replacing it with fresh data via an external scheduler triggering GitHub Actions (`workflow_dispatch`).
+Every file is checked automatically via an external scheduler triggering GitHub Actions (`workflow_dispatch`). A file is only replaced (with a fresh `{ "lastUpdated": <unix_seconds> }` entry at the end) when it is empty or when its schedule data actually changes—unchanged files keep their existing data and `lastUpdated` timestamp.
 
 ---
 

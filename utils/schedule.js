@@ -52,18 +52,26 @@ function nowUnixSeconds() {
     return Math.floor(Date.now() / 1_000)
 }
 
+function stripMetadata(entries) {
+    return entries.filter(entry => entry && typeof entry === 'object' && 'id' in entry && entry.schedule)
+}
+
 /**
- * Deletes all 4 schedule JSON files (and any leftover last-updated.json)
- * so each full run starts completely empty before writing new data.
+ * Writes a schedule file with { lastUpdated } at the end only if the file
+ * is missing/empty or its anime schedule entries actually changed.
  */
-export function clearAllScheduleFiles() {
-    fs.mkdirSync(DATA_DIR, { recursive: true })
-    for (const type of SCHEDULE_TYPES) {
-        fs.rmSync(getSchedulePath(type), { force: true })
+function writeScheduleIfChanged(filePath, scheduleEntries) {
+    const existingEntries = stripMetadata(readScheduleFile(filePath))
+    const isEmpty = existingEntries.length === 0
+    const hasChanges = isEmpty || JSON.stringify(scheduleEntries) !== JSON.stringify(existingEntries)
+
+    if (!hasChanges) {
+        return false
     }
-    fs.rmSync(ALL_SCHEDULE_PATH, { force: true })
-    fs.rmSync(path.join(DATA_DIR, 'last-updated.json'), { force: true })
-    console.log(`Cleared all old schedule files in ${DATA_DIR}.`)
+
+    fs.rmSync(filePath, { force: true })
+    saveJSON(filePath, [...scheduleEntries, { lastUpdated: nowUnixSeconds() }], true)
+    return true
 }
 
 // AnimeSchedule rate limiter kept safely under 120 requests/minute.
@@ -390,17 +398,18 @@ export function rebuildAllSchedule() {
             return { id, schedule }
         })
 
-    const output = [...allSchedule, { lastUpdated: nowUnixSeconds() }]
-    fs.rmSync(ALL_SCHEDULE_PATH, { force: true })
-    saveJSON(ALL_SCHEDULE_PATH, output, true)
-
-    console.log(`Rebuilt ${ALL_SCHEDULE_PATH} with ${allSchedule.length} anime entries and updated timestamp.`)
-    return true
+    const updated = writeScheduleIfChanged(ALL_SCHEDULE_PATH, allSchedule)
+    if (updated) {
+        console.log(`Updated ${ALL_SCHEDULE_PATH} with ${allSchedule.length} anime entries and new lastUpdated timestamp.`)
+    } else {
+        console.log(`No changes for ${ALL_SCHEDULE_PATH}; leaving file and lastUpdated unchanged.`)
+    }
+    return updated
 }
 
 /**
- * Fetches and writes data/{raw|sub|dub}.json from AnimeSchedule API v3
- * with { lastUpdated } appended at the end, then rebuilds data/all.json.
+ * Fetches data/{raw|sub|dub}.json from AnimeSchedule API v3 and writes it
+ * (with { lastUpdated } at the end) only if empty or changed, then rebuilds data/all.json.
  */
 export async function fetchScheduleByType(airType) {
     if (!SCHEDULE_TYPES.includes(airType)) {
@@ -424,7 +433,6 @@ export async function fetchScheduleByType(airType) {
     }
 
     fs.mkdirSync(DATA_DIR, { recursive: true })
-    fs.rmSync(schedulePath, { force: true })
 
     let airingLists = []
     const fetchedWeeks = []
@@ -561,10 +569,13 @@ export async function fetchScheduleByType(airType) {
         process.exit(1)
     }
 
-    console.log(`(${label}) Writing ${schedulePath} with ${schedule.length} anime entries...`)
-    fs.rmSync(schedulePath, { force: true })
-    saveJSON(schedulePath, [...schedule, { lastUpdated: nowUnixSeconds() }], true)
-    changes.push(`(${label}) Replaced schedule (${schedule.length} anime)`)
+    const updated = writeScheduleIfChanged(schedulePath, schedule)
+    if (updated) {
+        console.log(`(${label}) Updated ${schedulePath} with ${schedule.length} anime entries and new lastUpdated timestamp.`)
+        changes.push(`(${label}) Updated schedule (${schedule.length} anime)`)
+    } else {
+        console.log(`(${label}) No changes for ${schedulePath}; leaving file and lastUpdated unchanged.`)
+    }
 
     rebuildAllSchedule()
 
