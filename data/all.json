@@ -5635,11 +5635,15 @@
       "raw": [
         {
           "episode": 1,
-          "airingAt": 1799073000
+          "airingAt": 1798727400
         },
         {
           "episode": 2,
-          "airingAt": 1799677800
+          "airingAt": 1799332200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1799937000
         }
       ]
     }
@@ -6596,6 +6600,6 @@
     }
   },
   {
-    "lastUpdated": 1797878905
+    "lastUpdated": 1797883451
   }
 ]
