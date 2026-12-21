@@ -1,6 +1,6 @@
 # AnimeSchedules
 
-A clean, lightweight anime airing schedule JSON dataset created and maintained by **SIMPLYAKIB**.
+A clean, lightweight anime airing schedule JSON dataset created and maintained by **SIMPLYAKIB**. Used by **KUME**.
 
 It provides separate **raw** (original Japanese broadcast), **sub** (English subtitled), and **dub** (English dubbed) episode schedules fetched from [AnimeSchedule.net](https://www.animeschedule.net) API v3 and mapped to [AniList](https://anilist.co) IDs.
 
