@@ -2,16 +2,20 @@ name: Update Schedules
 
 on:
   schedule:
-    - cron: '0 */4 * * *'  # Runs every 4 hours (UTC).
+    - cron: '*/15 * * * *'  # Runs every 15 minutes (UTC).
   workflow_dispatch:  # Allows manual triggering from the Actions tab.
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-schedules
+  cancel-in-progress: false
+
 jobs:
   update-schedules:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 12
 
     steps:
       - name: Checkout repository
@@ -36,7 +40,7 @@ jobs:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
           ANILIST_TOKEN: ${{ secrets.ANILIST_TOKEN }}
         run: pnpm run update-all
-        timeout-minutes: 12
+        timeout-minutes: 10
 
       - name: Commit and push JSON files
         timeout-minutes: 1

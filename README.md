@@ -90,16 +90,18 @@ Delayed episodes include `"delayed": true` alongside `airingAt`. Indefinitely de
 
 ## GitHub Actions Workflow
 
-A single workflow runs every 4 hours (and can also be triggered manually from the **Actions** tab):
+A single workflow runs every 15 minutes (and can also be triggered manually from the **Actions** tab):
 
 - `.github/workflows/update-schedules.yaml` — Runs `pnpm run update-all` to fetch **raw**, **sub**, and **dub**, rebuild `data/all.json`, update `data/last-updated.json`, and commit all five files in `data/`.
 
+It uses smart rate limiting (staying under 120 requests/minute with `Retry-After` / backoff retries) and shares anime route lookups across `raw`, `sub`, and `dub` in each run to avoid HTTP `429` errors.
+
 To change how often it runs, edit the `cron` line in `.github/workflows/update-schedules.yaml` (times are in UTC):
 
+- Every 15 minutes: `'*/15 * * * *'` *(current)*
+- Every 30 minutes: `'*/30 * * * *'`
 - Every 1 hour: `'0 * * * *'`
-- Every 2 hours: `'0 */2 * * *'`
 - Every 4 hours: `'0 */4 * * *'`
-- Every 6 hours: `'0 */6 * * *'`
 - Once a day (midnight UTC): `'0 0 * * *'`
 
 ### Required Secrets

@@ -1,5 +1,6 @@
 // noinspection JSUnresolvedReference,NpmUsedModulesInstalled
 
+import Bottleneck from 'bottleneck'
 import {
     calculateWeeksToFetch,
     cadence,
@@ -63,8 +64,46 @@ function readLastUpdated() {
     }
 }
 
-// Query AnimeSchedule API v3 for timetables (raw, sub, or dub) or anime route details.
-async function fetchAnimeScheduleAPI(opts) {
+// AnimeSchedule rate limiter kept safely under 120 requests/minute.
+const animeScheduleLimiter = new Bottleneck({
+    reservoir: 100,
+    reservoirRefreshAmount: 100,
+    reservoirRefreshInterval: 60 * 1_000,
+    maxConcurrent: 5,
+    minTime: 550
+})
+
+let animeSchedulePausePromise = null
+const animeRouteCache = new Map()
+const inFlightRouteRequests = new Map()
+
+function parseRetryWaitMs(headers, attempt) {
+    const retryAfter = headers?.get('retry-after')
+    if (retryAfter) {
+        const seconds = Number(retryAfter)
+        if (Number.isFinite(seconds) && seconds > 0) return (seconds + 1) * 1_000
+        const dateMs = Date.parse(retryAfter)
+        if (Number.isFinite(dateMs) && dateMs > Date.now()) return (dateMs - Date.now()) + 1_000
+    }
+    const reset = Number(headers?.get('x-ratelimit-reset'))
+    if (Number.isFinite(reset) && reset > 0) {
+        const resetMs = reset > 1e12 ? reset : reset * 1_000
+        if (resetMs > Date.now()) return Math.min((resetMs - Date.now()) + 1_000, 120_000)
+    }
+    return Math.min(15 * (2 ** attempt), 120) * 1_000
+}
+
+function pauseAnimeSchedule(ms) {
+    if (!animeSchedulePausePromise) {
+        animeSchedulePausePromise = delay(ms).then(() => {
+            animeSchedulePausePromise = null
+        })
+    }
+    return animeSchedulePausePromise
+}
+
+// Query AnimeSchedule API v3 with rate limiting, Retry-After handling, and exponential backoff.
+async function fetchAnimeScheduleAPI(opts, maxRetries = 5) {
     const endpoint = opts.type === 'anime'
         ? `anime/${opts.route}`
         : `timetables/${opts.airType}?year=${opts.year}&week=${opts.week}`
@@ -72,23 +111,78 @@ async function fetchAnimeScheduleAPI(opts) {
         ? `anime route for: ${opts.route}`
         : `${opts.airType} timetables for Year ${opts.year}, Week ${opts.week}`
 
-    try {
-        const res = await fetch(`https://animeschedule.net/api/v3/${endpoint}`, {
-            method: 'GET',
-            headers: {
-                Authorization: `Bearer ${opts.token}`
-            }
-        })
-        if (!res.ok) {
+    for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+            const res = await animeScheduleLimiter.schedule(async () => {
+                if (animeSchedulePausePromise) await animeSchedulePausePromise
+                return fetch(`https://animeschedule.net/api/v3/${endpoint}`, {
+                    method: 'GET',
+                    headers: {
+                        Authorization: `Bearer ${opts.token}`
+                    }
+                })
+            })
+
             if (res.status === 404) return null
-            console.error(`Fetch error for ${label} with ${res.status}`)
+
+            if (res.status === 429 || res.status >= 500) {
+                if (attempt < maxRetries) {
+                    const waitMs = parseRetryWaitMs(res.headers, attempt)
+                    console.warn(`Rate/server limit (${res.status}) for ${label}. Pausing ${Math.ceil(waitMs / 1_000)}s (retry ${attempt + 1}/${maxRetries})...`)
+                    await pauseAnimeSchedule(waitMs)
+                    continue
+                }
+                console.error(`Fetch error for ${label} with ${res.status} after ${maxRetries} retries`)
+                process.exit(1)
+            }
+
+            if (!res.ok) {
+                console.error(`Fetch error for ${label} with ${res.status}`)
+                process.exit(1)
+            }
+
+            // Proactively pause if the API reports zero remaining requests in the current window.
+            if (res.headers.get('x-ratelimit-remaining') === '0') {
+                const waitMs = parseRetryWaitMs(res.headers, 0)
+                console.warn(`AnimeSchedule rate-limit bucket empty. Pausing ${Math.ceil(waitMs / 1_000)}s...`)
+                pauseAnimeSchedule(waitMs)
+            }
+
+            return await res.json()
+        } catch (error) {
+            if (attempt < maxRetries) {
+                const waitMs = Math.min(5 * (2 ** attempt), 60) * 1_000
+                console.warn(`Network error for ${label}. Retrying in ${Math.ceil(waitMs / 1_000)}s (${attempt + 1}/${maxRetries})...`, error?.message || error)
+                await delay(waitMs)
+                continue
+            }
+            console.error(`Error fetching ${label}`, error)
             process.exit(1)
         }
-        return await res.json()
-    } catch (error) {
-        console.error(`Error fetching ${label}`, error)
-        process.exit(1)
     }
+}
+
+// Reuse anime route details across raw, sub, and dub within the same run and deduplicate in-flight requests.
+async function getAnimeRouteDetail(entry, token) {
+    if (entry.websites) {
+        return { route: entry.route, websites: entry.websites, dubEpisodeOverride: { overrideDate: entry.overrideDate } }
+    }
+    if (animeRouteCache.has(entry.route)) {
+        return animeRouteCache.get(entry.route)
+    }
+    if (inFlightRouteRequests.has(entry.route)) {
+        return inFlightRouteRequests.get(entry.route)
+    }
+    const promise = fetchAnimeScheduleAPI({ type: 'anime', route: entry.route, token })
+        .then(detail => {
+            animeRouteCache.set(entry.route, detail)
+            return detail
+        })
+        .finally(() => {
+            inFlightRouteRequests.delete(entry.route)
+        })
+    inFlightRouteRequests.set(entry.route, promise)
+    return promise
 }
 
 function episodeRange(entry) {
@@ -361,7 +455,6 @@ export async function fetchScheduleByType(airType) {
                 airingLists = [...airingLists, ...newEntries]
             }
         }
-        await delay(500)
 
         week++
         if (week > getWeeksInYear(year)) {
@@ -392,9 +485,11 @@ export async function fetchScheduleByType(airType) {
     const mediaID = /(?:https?:\/\/)?(?:www\.)?(?:myanimelist\.net\/anime\/|anilist\.co\/anime\/)(\d+)/
     const order = []
 
-    const scheduleDetails = await Promise.all(airing.map(entry => entry.websites
-        ? { route: entry.route, websites: entry.websites, dubEpisodeOverride: { overrideDate: entry.overrideDate } }
-        : fetchAnimeScheduleAPI({ type: 'anime', route: entry.route, token: BEARER_TOKEN })))
+    const cachedBefore = airing.filter(entry => animeRouteCache.has(entry.route)).length
+    if (cachedBefore > 0) {
+        console.log(`(${label}) Reusing cached route details for ${cachedBefore}/${airing.length} anime routes.`)
+    }
+    const scheduleDetails = await Promise.all(airing.map(entry => getAnimeRouteDetail(entry, BEARER_TOKEN)))
 
     const aniListIds = []
     const malIds = []
