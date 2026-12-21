@@ -45,7 +45,8 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
 
-          git add './data/raw.json' './data/sub.json' './data/dub.json' './data/all.json' './data/last-updated.json'
+          git rm -f --ignore-unmatch './data/last-updated.json'
+          git add './data/raw.json' './data/sub.json' './data/dub.json' './data/all.json'
 
           title="Updated Airing Schedules (Raw/Sub/Dub)"
           if [ -f changes.txt ] && [ -s changes.txt ]; then

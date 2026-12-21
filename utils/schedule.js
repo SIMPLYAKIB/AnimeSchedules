@@ -19,7 +19,6 @@ import fs from 'fs'
 import path from 'path'
 
 export const DATA_DIR = './data'
-export const LAST_UPDATED_PATH = path.join(DATA_DIR, 'last-updated.json')
 export const ALL_SCHEDULE_PATH = path.join(DATA_DIR, 'all.json')
 export const SCHEDULE_TYPES = ['raw', 'sub', 'dub']
 
@@ -49,42 +48,22 @@ function readScheduleFile(filePath) {
     }
 }
 
-function toUnixSeconds(value) {
-    if (typeof value === 'number' && Number.isFinite(value)) return Math.floor(value)
-    if (typeof value === 'string') return toSeconds(value)
-    return null
-}
-
 function nowUnixSeconds() {
     return Math.floor(Date.now() / 1_000)
 }
 
-function readLastUpdated() {
-    const defaults = { all: null, raw: null, sub: null, dub: null }
-    if (!fs.existsSync(LAST_UPDATED_PATH)) return defaults
-    try {
-        const data = JSON.parse(fs.readFileSync(LAST_UPDATED_PATH, 'utf8'))
-        if (data && typeof data === 'object' && !Array.isArray(data)) {
-            return {
-                all: toUnixSeconds(data.all),
-                raw: toUnixSeconds(data.raw),
-                sub: toUnixSeconds(data.sub),
-                dub: toUnixSeconds(data.dub)
-            }
-        }
-        return defaults
-    } catch {
-        return defaults
+/**
+ * Deletes all 4 schedule JSON files (and any leftover last-updated.json)
+ * so each full run starts completely empty before writing new data.
+ */
+export function clearAllScheduleFiles() {
+    fs.mkdirSync(DATA_DIR, { recursive: true })
+    for (const type of SCHEDULE_TYPES) {
+        fs.rmSync(getSchedulePath(type), { force: true })
     }
-}
-
-function writeLastUpdated(values) {
-    saveJSON(LAST_UPDATED_PATH, {
-        all: values.all ?? null,
-        raw: values.raw ?? null,
-        sub: values.sub ?? null,
-        dub: values.dub ?? null
-    }, true)
+    fs.rmSync(ALL_SCHEDULE_PATH, { force: true })
+    fs.rmSync(path.join(DATA_DIR, 'last-updated.json'), { force: true })
+    console.log(`Cleared all old schedule files in ${DATA_DIR}.`)
 }
 
 // AnimeSchedule rate limiter kept safely under 120 requests/minute.
@@ -387,9 +366,8 @@ export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = r
 /**
  * Merges data/raw.json, data/sub.json, and data/dub.json into data/all.json grouped by AniList id.
  */
-export function rebuildAllSchedule(updateManifest = true) {
+export function rebuildAllSchedule() {
     fs.mkdirSync(DATA_DIR, { recursive: true })
-    const existingAll = readScheduleFile(ALL_SCHEDULE_PATH)
     const merged = new Map()
 
     for (const type of SCHEDULE_TYPES) {
@@ -412,22 +390,17 @@ export function rebuildAllSchedule(updateManifest = true) {
             return { id, schedule }
         })
 
-    const changed = JSON.stringify(allSchedule) !== JSON.stringify(existingAll)
-    saveJSON(ALL_SCHEDULE_PATH, allSchedule, true)
+    const output = [...allSchedule, { lastUpdated: nowUnixSeconds() }]
+    fs.rmSync(ALL_SCHEDULE_PATH, { force: true })
+    saveJSON(ALL_SCHEDULE_PATH, output, true)
 
-    if (updateManifest) {
-        const lastUpdated = readLastUpdated()
-        lastUpdated.all = nowUnixSeconds()
-        writeLastUpdated(lastUpdated)
-    }
-
-    console.log(`Rebuilt ${ALL_SCHEDULE_PATH} with ${allSchedule.length} anime entries${changed ? ' (updated).' : ' (overwritten).'}`)
-    return changed
+    console.log(`Rebuilt ${ALL_SCHEDULE_PATH} with ${allSchedule.length} anime entries and updated timestamp.`)
+    return true
 }
 
 /**
- * Fetches and writes data/{raw|sub|dub}.json from AnimeSchedule API v3,
- * then updates data/all.json and data/last-updated.json.
+ * Fetches and writes data/{raw|sub|dub}.json from AnimeSchedule API v3
+ * with { lastUpdated } appended at the end, then rebuilds data/all.json.
  */
 export async function fetchScheduleByType(airType) {
     if (!SCHEDULE_TYPES.includes(airType)) {
@@ -451,6 +424,7 @@ export async function fetchScheduleByType(airType) {
     }
 
     fs.mkdirSync(DATA_DIR, { recursive: true })
+    fs.rmSync(schedulePath, { force: true })
 
     let airingLists = []
     const fetchedWeeks = []
@@ -587,17 +561,12 @@ export async function fetchScheduleByType(airType) {
         process.exit(1)
     }
 
-    console.log(`(${label}) Replacing ${schedulePath} with ${schedule.length} anime entries...`)
-    saveJSON(schedulePath, schedule, true)
+    console.log(`(${label}) Writing ${schedulePath} with ${schedule.length} anime entries...`)
+    fs.rmSync(schedulePath, { force: true })
+    saveJSON(schedulePath, [...schedule, { lastUpdated: nowUnixSeconds() }], true)
     changes.push(`(${label}) Replaced schedule (${schedule.length} anime)`)
 
-    rebuildAllSchedule(false)
-
-    const lastUpdated = readLastUpdated()
-    const updatedAt = nowUnixSeconds()
-    lastUpdated[airType] = updatedAt
-    lastUpdated.all = updatedAt
-    writeLastUpdated(lastUpdated)
+    rebuildAllSchedule()
 
     return changes
 }
