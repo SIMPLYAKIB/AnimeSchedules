@@ -1,0 +1,15 @@
+﻿2026-12-21T09:52:32.2406802Z ##[group]Run pnpm install
+2026-12-21T09:52:32.2407127Z [36;1mpnpm install[0m
+2026-12-21T09:52:32.2449453Z shell: /usr/bin/bash -e {0}
+2026-12-21T09:52:32.2449908Z env:
+2026-12-21T09:52:32.2450137Z   PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin
+2026-12-21T09:52:32.2450401Z ##[endgroup]
+2026-12-21T09:52:32.6755295Z Progress: resolved 1, reused 0, downloaded 0, added 0
+2026-12-21T09:52:32.6843685Z Packages: +1
+2026-12-21T09:52:32.6844043Z +
+2026-12-21T09:52:32.7266721Z Progress: resolved 1, reused 0, downloaded 1, added 1, done
+2026-12-21T09:52:32.7500428Z 
+2026-12-21T09:52:32.7501238Z dependencies:
+2026-12-21T09:52:32.7501650Z + bottleneck 2.19.5
+2026-12-21T09:52:32.7538574Z 
+2026-12-21T09:52:32.7539060Z Done in 476ms using pnpm v10.34.10

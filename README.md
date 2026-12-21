@@ -2,7 +2,7 @@
 
 A lightweight, automated anime airing schedule repository created and maintained by **SIMPLYAKIB**.
 
-It fetches **raw**, **sub**, and **dub** schedules separately from [AnimeSchedule.net](https://www.animeschedule.net) API v3, resolves each anime's [AniList](https://anilist.co) ID and duration, and stores clean, minimal JSON files inside a single `data/` folder using GitHub Actions.
+It fetches **raw**, **sub**, and **dub** schedules separately from [AnimeSchedule.net](https://www.animeschedule.net) API v3, resolves each anime's [AniList](https://anilist.co) ID, and stores clean, minimal JSON files inside a single `data/` folder using one GitHub Actions workflow.
 
 ## Credits
 
@@ -33,12 +33,10 @@ Each schedule file is an array sorted by AniList `id`, with only the `id` and a 
       "sub": [
         {
           "episode": 1181,
-          "duration": 24,
           "airingAt": 1798985760
         },
         {
           "episode": 1182,
-          "duration": 24,
           "airingAt": 1799590560
         }
       ]
@@ -57,21 +55,18 @@ Each schedule file is an array sorted by AniList `id`, with only the `id` and a 
       "raw": [
         {
           "episode": 1181,
-          "duration": 24,
           "airingAt": 1798985760
         }
       ],
       "sub": [
         {
           "episode": 1181,
-          "duration": 24,
           "airingAt": 1798985760
         }
       ],
       "dub": [
         {
           "episode": 1165,
-          "duration": 24,
           "airingAt": 1797958800
         }
       ]
@@ -93,25 +88,32 @@ Each schedule file is an array sorted by AniList `id`, with only the `id` and a 
 
 Delayed episodes include `"delayed": true` alongside `airingAt`. Indefinitely delayed episodes omit `airingAt` and include `"delayedIndefinitely": true`.
 
-## GitHub Actions Workflows
+## GitHub Actions Workflow
 
-Three separate workflows run every 4 hours (and can also be triggered manually):
+A single workflow runs every 4 hours (and can also be triggered manually from the **Actions** tab):
 
-- `.github/workflows/update-raw.yaml` — Runs `pnpm run update-raw` and commits `data/raw.json`, `data/all.json`, and `data/last-updated.json`.
-- `.github/workflows/update-sub.yaml` — Runs `pnpm run update-sub` and commits `data/sub.json`, `data/all.json`, and `data/last-updated.json`.
-- `.github/workflows/update-dub.yaml` — Runs `pnpm run update-dub` and commits `data/dub.json`, `data/all.json`, and `data/last-updated.json`.
+- `.github/workflows/update-schedules.yaml` — Runs `pnpm run update-all` to fetch **raw**, **sub**, and **dub**, rebuild `data/all.json`, update `data/last-updated.json`, and commit all five files in `data/`.
+
+To change how often it runs, edit the `cron` line in `.github/workflows/update-schedules.yaml` (times are in UTC):
+
+- Every 1 hour: `'0 * * * *'`
+- Every 2 hours: `'0 */2 * * *'`
+- Every 4 hours: `'0 */4 * * *'`
+- Every 6 hours: `'0 */6 * * *'`
+- Once a day (midnight UTC): `'0 0 * * *'`
 
 ### Required Secrets
 
-- `ANIMESCHEDULE_TOKEN` (required) — Bearer token from AnimeSchedule.net API settings.
+- `ANIMESCHEDULE_TOKEN` (required) — Secret token from AnimeSchedule.net API settings.
 - `ANILIST_TOKEN` (optional) — AniList token if you want authenticated requests.
 
 ## Commands
 
 ```bash
-pnpm run update-raw   # Fetch raw schedule and rebuild data/all.json
-pnpm run update-sub   # Fetch sub schedule and rebuild data/all.json
-pnpm run update-dub   # Fetch dub schedule and rebuild data/all.json
+pnpm run update-all   # Fetch raw, sub, and dub and rebuild data/all.json
+pnpm run update-raw   # Fetch raw schedule only and rebuild data/all.json
+pnpm run update-sub   # Fetch sub schedule only and rebuild data/all.json
+pnpm run update-dub   # Fetch dub schedule only and rebuild data/all.json
 pnpm run rebuild-all  # Rebuild data/all.json from existing raw/sub/dub files
 ```
 

@@ -1,0 +1,27 @@
+﻿2026-12-21T09:52:26.4889120Z ##[group]Run pnpm/action-setup@v6
+2026-12-21T09:52:26.4889442Z with:
+2026-12-21T09:52:26.4889642Z   version: 10
+2026-12-21T09:52:26.4889853Z   dest: ~/setup-pnpm
+2026-12-21T09:52:26.4890074Z   run_install: null
+2026-12-21T09:52:26.4890293Z   cache: false
+2026-12-21T09:52:26.4890527Z   cache_dependency_path: pnpm-lock.yaml
+2026-12-21T09:52:26.4890800Z   package_json_file: package.json
+2026-12-21T09:52:26.4891050Z   standalone: false
+2026-12-21T09:52:26.4891262Z ##[endgroup]
+2026-12-21T09:52:26.6208434Z ##[group]Running self-installer...
+2026-12-21T09:52:27.7857085Z 
+2026-12-21T09:52:27.7857826Z added 1 package, and audited 2 packages in 938ms
+2026-12-21T09:52:27.7858380Z 
+2026-12-21T09:52:27.7858566Z 1 package is looking for funding
+2026-12-21T09:52:27.7858953Z   run `npm fund` for details
+2026-12-21T09:52:27.7864704Z 
+2026-12-21T09:52:27.7864941Z found 0 vulnerabilities
+2026-12-21T09:52:28.3458860Z Checking for updates...
+2026-12-21T09:52:28.4894370Z Switching pnpm from v11.28.10 to v10.34.10...
+2026-12-21T09:52:30.4330422Z .../v11/864-1a29804547a-1857e93de1bf1b09 | Progress: resolved 1, reused 0, downloaded 0, added 0
+2026-12-21T09:52:30.4346722Z .../v11/864-1a29804547a-1857e93de1bf1b09 |   +1 +
+2026-12-21T09:52:30.6950902Z .../v11/864-1a29804547a-1857e93de1bf1b09 | Progress: resolved 1, reused 0, downloaded 1, added 1, done
+2026-12-21T09:52:31.1388630Z [WARN] Detected a pnpm v10 installation layout at PNPM_HOME. The pnpm shims at PNPM_HOME have been refreshed so the new version is active, but pnpm v11 expects bins in PNPM_HOME/bin. Run "pnpm setup" to migrate your PATH to the v11 layout.
+2026-12-21T09:52:31.1426362Z Successfully updated pnpm to v10.34.10
+2026-12-21T09:52:31.6909841Z ##[endgroup]
+2026-12-21T09:52:31.6910360Z Installation Completed!

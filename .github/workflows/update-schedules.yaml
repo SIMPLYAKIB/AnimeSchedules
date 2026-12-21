@@ -1,17 +1,17 @@
-name: Update Raw Schedule
+name: Update Schedules
 
 on:
   schedule:
-    - cron: '0 */4 * * *'  # Schedule a run every 4 hours.
-  workflow_dispatch:  # Allows manual triggering
+    - cron: '0 */4 * * *'  # Runs every 4 hours (UTC).
+  workflow_dispatch:  # Allows manual triggering from the Actions tab.
 
 permissions:
   contents: write
 
 jobs:
-  update-raw-schedule:
+  update-schedules:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -31,12 +31,12 @@ jobs:
         run: pnpm install
         timeout-minutes: 1
 
-      - name: Run Node.js script
+      - name: Fetch raw, sub, and dub schedules
         env:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
           ANILIST_TOKEN: ${{ secrets.ANILIST_TOKEN }}
-        run: pnpm run update-raw
-        timeout-minutes: 4
+        run: pnpm run update-all
+        timeout-minutes: 12
 
       - name: Commit and push JSON files
         timeout-minutes: 1
@@ -44,9 +44,9 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
 
-          git add './data/raw.json' './data/all.json' './data/last-updated.json'
+          git add './data/raw.json' './data/sub.json' './data/dub.json' './data/all.json' './data/last-updated.json'
 
-          title="(Raw) Updated Airing Schedule"
+          title="Updated Airing Schedules (Raw/Sub/Dub)"
           if [ -f changes.txt ] && [ -s changes.txt ]; then
             git commit -m "$title" -m "$(cat changes.txt)" || exit 0
           else

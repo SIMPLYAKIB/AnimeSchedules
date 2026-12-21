@@ -5,47 +5,38 @@
       "raw": [
         {
           "episode": 1181,
-          "duration": 24,
           "airingAt": 1798985760
         },
         {
           "episode": 1182,
-          "duration": 24,
           "airingAt": 1799590560
         },
         {
           "episode": 1183,
-          "duration": 24,
           "airingAt": 1800195360
         },
         {
           "episode": 1184,
-          "duration": 24,
           "airingAt": 1800800160
         },
         {
           "episode": 1185,
-          "duration": 24,
           "airingAt": 1801404960
         },
         {
           "episode": 1186,
-          "duration": 24,
           "airingAt": 1802009760
         },
         {
           "episode": 1187,
-          "duration": 24,
           "airingAt": 1802614560
         },
         {
           "episode": 1188,
-          "duration": 24,
           "airingAt": 1803219360
         },
         {
           "episode": 1189,
-          "duration": 24,
           "airingAt": 1803824160
         }
       ]
@@ -57,117 +48,94 @@
       "raw": [
         {
           "episode": 1225,
-          "duration": 25,
           "airingAt": 1798275600
         },
         {
           "episode": 1226,
-          "duration": 25,
           "airingAt": 1798880400
         },
         {
           "episode": 1227,
-          "duration": 25,
           "airingAt": 1799485200
         },
         {
           "episode": 1228,
-          "duration": 25,
           "airingAt": 1800090000
         },
         {
           "episode": 1229,
-          "duration": 25,
           "airingAt": 1800694800
         },
         {
           "episode": 1230,
-          "duration": 25,
           "airingAt": 1801299600
         },
         {
           "episode": 1231,
-          "duration": 25,
           "airingAt": 1801904400
         },
         {
           "episode": 1232,
-          "duration": 25,
           "airingAt": 1802509200
         },
         {
           "episode": 1233,
-          "duration": 25,
           "airingAt": 1803114000
         },
         {
           "episode": 1234,
-          "duration": 25,
           "airingAt": 1803718800
         },
         {
           "episode": 1235,
-          "duration": 25,
           "airingAt": 1804323600
         },
         {
           "episode": 1236,
-          "duration": 25,
           "airingAt": 1804928400
         },
         {
           "episode": 1237,
-          "duration": 25,
           "airingAt": 1805533200
         },
         {
           "episode": 1238,
-          "duration": 25,
           "airingAt": 1806138000
         },
         {
           "episode": 1239,
-          "duration": 25,
           "airingAt": 1806742800
         },
         {
           "episode": 1240,
-          "duration": 25,
           "airingAt": 1807347600
         },
         {
           "episode": 1241,
-          "duration": 25,
           "airingAt": 1807952400
         },
         {
           "episode": 1242,
-          "duration": 25,
           "airingAt": 1808557200
         },
         {
           "episode": 1243,
-          "duration": 25,
           "airingAt": 1809162000
         },
         {
           "episode": 1244,
-          "duration": 25,
           "airingAt": 1809766800
         },
         {
           "episode": 1245,
-          "duration": 25,
           "airingAt": 1810371600
         },
         {
           "episode": 1246,
-          "duration": 25,
           "airingAt": 1810976400
         },
         {
           "episode": 1247,
-          "duration": 25,
           "airingAt": 1811581200
         }
       ]
@@ -179,127 +147,102 @@
       "raw": [
         {
           "episode": 1367,
-          "duration": 21,
           "airingAt": 1798270200
         },
         {
           "episode": 1368,
-          "duration": 21,
           "airingAt": 1798875000
         },
         {
           "episode": 1369,
-          "duration": 21,
           "airingAt": 1799479800
         },
         {
           "episode": 1370,
-          "duration": 21,
           "airingAt": 1800084600
         },
         {
           "episode": 1371,
-          "duration": 21,
           "airingAt": 1800689400
         },
         {
           "episode": 1372,
-          "duration": 21,
           "airingAt": 1801294200
         },
         {
           "episode": 1373,
-          "duration": 21,
           "airingAt": 1801899000
         },
         {
           "episode": 1374,
-          "duration": 21,
           "airingAt": 1802503800
         },
         {
           "episode": 1375,
-          "duration": 21,
           "airingAt": 1803108600
         },
         {
           "episode": 1376,
-          "duration": 21,
           "airingAt": 1803713400
         },
         {
           "episode": 1377,
-          "duration": 21,
           "airingAt": 1804318200
         },
         {
           "episode": 1378,
-          "duration": 21,
           "airingAt": 1804923000
         },
         {
           "episode": 1379,
-          "duration": 21,
           "airingAt": 1805527800
         },
         {
           "episode": 1380,
-          "duration": 21,
           "airingAt": 1806132600
         },
         {
           "episode": 1381,
-          "duration": 21,
           "airingAt": 1806737400
         },
         {
           "episode": 1382,
-          "duration": 21,
           "airingAt": 1807342200
         },
         {
           "episode": 1383,
-          "duration": 21,
           "airingAt": 1807947000
         },
         {
           "episode": 1384,
-          "duration": 21,
           "airingAt": 1808551800
         },
         {
           "episode": 1385,
-          "duration": 21,
           "airingAt": 1809156600
         },
         {
           "episode": 1386,
-          "duration": 21,
           "airingAt": 1809761400
         },
         {
           "episode": 1387,
-          "duration": 21,
           "airingAt": 1810366200
         },
         {
           "episode": 1388,
-          "duration": 21,
           "airingAt": 1810971000
         },
         {
           "episode": 1389,
-          "duration": 21,
           "airingAt": 1811575800
         },
         {
           "episode": 1390,
-          "duration": 21,
           "airingAt": 1812180600
         },
         {
           "episode": 1391,
-          "duration": 21,
           "airingAt": 1812785400
         }
       ]
@@ -311,127 +254,102 @@
       "raw": [
         {
           "episode": 2864,
-          "duration": 24,
           "airingAt": 1798363800
         },
         {
           "episode": 2865,
-          "duration": 24,
           "airingAt": 1798968600
         },
         {
           "episode": 2866,
-          "duration": 24,
           "airingAt": 1799573400
         },
         {
           "episode": 2867,
-          "duration": 24,
           "airingAt": 1800178200
         },
         {
           "episode": 2868,
-          "duration": 24,
           "airingAt": 1800783000
         },
         {
           "episode": 2869,
-          "duration": 24,
           "airingAt": 1801387800
         },
         {
           "episode": 2870,
-          "duration": 24,
           "airingAt": 1801992600
         },
         {
           "episode": 2871,
-          "duration": 24,
           "airingAt": 1802597400
         },
         {
           "episode": 2872,
-          "duration": 24,
           "airingAt": 1803202200
         },
         {
           "episode": 2873,
-          "duration": 24,
           "airingAt": 1803807000
         },
         {
           "episode": 2874,
-          "duration": 24,
           "airingAt": 1804411800
         },
         {
           "episode": 2875,
-          "duration": 24,
           "airingAt": 1805016600
         },
         {
           "episode": 2876,
-          "duration": 24,
           "airingAt": 1805621400
         },
         {
           "episode": 2877,
-          "duration": 24,
           "airingAt": 1806226200
         },
         {
           "episode": 2878,
-          "duration": 24,
           "airingAt": 1806831000
         },
         {
           "episode": 2879,
-          "duration": 24,
           "airingAt": 1807435800
         },
         {
           "episode": 2880,
-          "duration": 24,
           "airingAt": 1808040600
         },
         {
           "episode": 2881,
-          "duration": 24,
           "airingAt": 1808645400
         },
         {
           "episode": 2882,
-          "duration": 24,
           "airingAt": 1809250200
         },
         {
           "episode": 2883,
-          "duration": 24,
           "airingAt": 1809855000
         },
         {
           "episode": 2884,
-          "duration": 24,
           "airingAt": 1810459800
         },
         {
           "episode": 2885,
-          "duration": 24,
           "airingAt": 1811064600
         },
         {
           "episode": 2886,
-          "duration": 24,
           "airingAt": 1811669400
         },
         {
           "episode": 2887,
-          "duration": 24,
           "airingAt": 1812274200
         },
         {
           "episode": 2888,
-          "duration": 24,
           "airingAt": 1812879000
         }
       ]
@@ -443,127 +361,102 @@
       "raw": [
         {
           "episode": 947,
-          "duration": 25,
           "airingAt": 1798272000
         },
         {
           "episode": 948,
-          "duration": 25,
           "airingAt": 1798876800
         },
         {
           "episode": 949,
-          "duration": 25,
           "airingAt": 1799481600
         },
         {
           "episode": 950,
-          "duration": 25,
           "airingAt": 1800086400
         },
         {
           "episode": 951,
-          "duration": 25,
           "airingAt": 1800691200
         },
         {
           "episode": 952,
-          "duration": 25,
           "airingAt": 1801296000
         },
         {
           "episode": 953,
-          "duration": 25,
           "airingAt": 1801900800
         },
         {
           "episode": 954,
-          "duration": 25,
           "airingAt": 1802505600
         },
         {
           "episode": 955,
-          "duration": 25,
           "airingAt": 1803110400
         },
         {
           "episode": 956,
-          "duration": 25,
           "airingAt": 1803715200
         },
         {
           "episode": 957,
-          "duration": 25,
           "airingAt": 1804320000
         },
         {
           "episode": 958,
-          "duration": 25,
           "airingAt": 1804924800
         },
         {
           "episode": 959,
-          "duration": 25,
           "airingAt": 1805529600
         },
         {
           "episode": 960,
-          "duration": 25,
           "airingAt": 1806134400
         },
         {
           "episode": 961,
-          "duration": 25,
           "airingAt": 1806739200
         },
         {
           "episode": 962,
-          "duration": 25,
           "airingAt": 1807344000
         },
         {
           "episode": 963,
-          "duration": 25,
           "airingAt": 1807948800
         },
         {
           "episode": 964,
-          "duration": 25,
           "airingAt": 1808553600
         },
         {
           "episode": 965,
-          "duration": 25,
           "airingAt": 1809158400
         },
         {
           "episode": 966,
-          "duration": 25,
           "airingAt": 1809763200
         },
         {
           "episode": 967,
-          "duration": 25,
           "airingAt": 1810368000
         },
         {
           "episode": 968,
-          "duration": 25,
           "airingAt": 1810972800
         },
         {
           "episode": 969,
-          "duration": 25,
           "airingAt": 1811577600
         },
         {
           "episode": 970,
-          "duration": 25,
           "airingAt": 1812182400
         },
         {
           "episode": 971,
-          "duration": 25,
           "airingAt": 1812787200
         }
       ]
@@ -575,7 +468,6 @@
       "raw": [
         {
           "episode": 398,
-          "duration": 2,
           "airingAt": 1798362000
         }
       ]
@@ -587,127 +479,102 @@
       "raw": [
         {
           "episode": 5,
-          "duration": 29,
           "airingAt": 1798077600
         },
         {
           "episode": 6,
-          "duration": 29,
           "airingAt": 1798682400
         },
         {
           "episode": 7,
-          "duration": 29,
           "airingAt": 1799287200
         },
         {
           "episode": 8,
-          "duration": 29,
           "airingAt": 1799892000
         },
         {
           "episode": 9,
-          "duration": 29,
           "airingAt": 1800496800
         },
         {
           "episode": 10,
-          "duration": 29,
           "airingAt": 1801101600
         },
         {
           "episode": 11,
-          "duration": 29,
           "airingAt": 1801706400
         },
         {
           "episode": 12,
-          "duration": 29,
           "airingAt": 1802311200
         },
         {
           "episode": 13,
-          "duration": 29,
           "airingAt": 1802916000
         },
         {
           "episode": 14,
-          "duration": 29,
           "airingAt": 1803520800
         },
         {
           "episode": 15,
-          "duration": 29,
           "airingAt": 1804125600
         },
         {
           "episode": 16,
-          "duration": 29,
           "airingAt": 1804730400
         },
         {
           "episode": 17,
-          "duration": 29,
           "airingAt": 1805335200
         },
         {
           "episode": 18,
-          "duration": 29,
           "airingAt": 1805940000
         },
         {
           "episode": 19,
-          "duration": 29,
           "airingAt": 1806544800
         },
         {
           "episode": 20,
-          "duration": 29,
           "airingAt": 1807149600
         },
         {
           "episode": 21,
-          "duration": 29,
           "airingAt": 1807754400
         },
         {
           "episode": 22,
-          "duration": 29,
           "airingAt": 1808359200
         },
         {
           "episode": 23,
-          "duration": 29,
           "airingAt": 1808964000
         },
         {
           "episode": 24,
-          "duration": 29,
           "airingAt": 1809568800
         },
         {
           "episode": 25,
-          "duration": 29,
           "airingAt": 1810173600
         },
         {
           "episode": 26,
-          "duration": 29,
           "airingAt": 1810778400
         },
         {
           "episode": 27,
-          "duration": 29,
           "airingAt": 1811383200
         },
         {
           "episode": 28,
-          "duration": 29,
           "airingAt": 1811988000
         },
         {
           "episode": 29,
-          "duration": 29,
           "airingAt": 1812592800
         }
       ]
@@ -719,37 +586,30 @@
       "raw": [
         {
           "episode": 173,
-          "duration": 23,
           "airingAt": 1798423200
         },
         {
           "episode": 174,
-          "duration": 23,
           "airingAt": 1799028000
         },
         {
           "episode": 175,
-          "duration": 23,
           "airingAt": 1799632800
         },
         {
           "episode": 176,
-          "duration": 23,
           "airingAt": 1800237600
         },
         {
           "episode": 177,
-          "duration": 23,
           "airingAt": 1800842400
         },
         {
           "episode": 178,
-          "duration": 23,
           "airingAt": 1801447200
         },
         {
           "episode": 179,
-          "duration": 23,
           "airingAt": 1802052000
         }
       ]
@@ -761,87 +621,70 @@
       "raw": [
         {
           "episode": 185,
-          "duration": 20,
           "airingAt": 1798250400
         },
         {
           "episode": 186,
-          "duration": 20,
           "airingAt": 1798855200
         },
         {
           "episode": 187,
-          "duration": 20,
           "airingAt": 1799460000
         },
         {
           "episode": 188,
-          "duration": 20,
           "airingAt": 1800064800
         },
         {
           "episode": 189,
-          "duration": 20,
           "airingAt": 1800669600
         },
         {
           "episode": 190,
-          "duration": 20,
           "airingAt": 1801274400
         },
         {
           "episode": 191,
-          "duration": 20,
           "airingAt": 1801879200
         },
         {
           "episode": 192,
-          "duration": 20,
           "airingAt": 1802484000
         },
         {
           "episode": 193,
-          "duration": 20,
           "airingAt": 1803088800
         },
         {
           "episode": 194,
-          "duration": 20,
           "airingAt": 1803693600
         },
         {
           "episode": 195,
-          "duration": 20,
           "airingAt": 1804298400
         },
         {
           "episode": 196,
-          "duration": 20,
           "airingAt": 1804903200
         },
         {
           "episode": 197,
-          "duration": 20,
           "airingAt": 1805508000
         },
         {
           "episode": 198,
-          "duration": 20,
           "airingAt": 1806112800
         },
         {
           "episode": 199,
-          "duration": 20,
           "airingAt": 1806717600
         },
         {
           "episode": 200,
-          "duration": 20,
           "airingAt": 1807322400
         },
         {
           "episode": 201,
-          "duration": 20,
           "airingAt": 1807927200
         }
       ]
@@ -853,12 +696,10 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798029000
         },
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1798633800
         }
       ]
@@ -870,127 +711,102 @@
       "raw": [
         {
           "episode": 437,
-          "duration": 7,
           "airingAt": 1798336800
         },
         {
           "episode": 438,
-          "duration": 7,
           "airingAt": 1798941600
         },
         {
           "episode": 439,
-          "duration": 7,
           "airingAt": 1799546400
         },
         {
           "episode": 440,
-          "duration": 7,
           "airingAt": 1800151200
         },
         {
           "episode": 441,
-          "duration": 7,
           "airingAt": 1800756000
         },
         {
           "episode": 442,
-          "duration": 7,
           "airingAt": 1801360800
         },
         {
           "episode": 443,
-          "duration": 7,
           "airingAt": 1801965600
         },
         {
           "episode": 444,
-          "duration": 7,
           "airingAt": 1802570400
         },
         {
           "episode": 445,
-          "duration": 7,
           "airingAt": 1803175200
         },
         {
           "episode": 446,
-          "duration": 7,
           "airingAt": 1803780000
         },
         {
           "episode": 447,
-          "duration": 7,
           "airingAt": 1804384800
         },
         {
           "episode": 448,
-          "duration": 7,
           "airingAt": 1804989600
         },
         {
           "episode": 449,
-          "duration": 7,
           "airingAt": 1805594400
         },
         {
           "episode": 450,
-          "duration": 7,
           "airingAt": 1806199200
         },
         {
           "episode": 451,
-          "duration": 7,
           "airingAt": 1806804000
         },
         {
           "episode": 452,
-          "duration": 7,
           "airingAt": 1807408800
         },
         {
           "episode": 453,
-          "duration": 7,
           "airingAt": 1808013600
         },
         {
           "episode": 454,
-          "duration": 7,
           "airingAt": 1808618400
         },
         {
           "episode": 455,
-          "duration": 7,
           "airingAt": 1809223200
         },
         {
           "episode": 456,
-          "duration": 7,
           "airingAt": 1809828000
         },
         {
           "episode": 457,
-          "duration": 7,
           "airingAt": 1810432800
         },
         {
           "episode": 458,
-          "duration": 7,
           "airingAt": 1811037600
         },
         {
           "episode": 459,
-          "duration": 7,
           "airingAt": 1811642400
         },
         {
           "episode": 460,
-          "duration": 7,
           "airingAt": 1812247200
         },
         {
           "episode": 461,
-          "duration": 7,
           "airingAt": 1812852000
         }
       ]
@@ -1002,7 +818,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797872400
         }
       ]
@@ -1014,12 +829,10 @@
       "raw": [
         {
           "episode": 9,
-          "duration": 16,
           "airingAt": 1802358000
         },
         {
           "episode": 10,
-          "duration": 16,
           "airingAt": 1802358000
         }
       ]
@@ -1031,97 +844,78 @@
       "raw": [
         {
           "episode": 146,
-          "duration": 22,
           "airingAt": 1798192800
         },
         {
           "episode": 147,
-          "duration": 22,
           "airingAt": 1798797600
         },
         {
           "episode": 148,
-          "duration": 22,
           "airingAt": 1799402400
         },
         {
           "episode": 149,
-          "duration": 22,
           "airingAt": 1800007200
         },
         {
           "episode": 150,
-          "duration": 22,
           "airingAt": 1800612000
         },
         {
           "episode": 151,
-          "duration": 22,
           "airingAt": 1801216800
         },
         {
           "episode": 152,
-          "duration": 22,
           "airingAt": 1801821600
         },
         {
           "episode": 153,
-          "duration": 22,
           "airingAt": 1802426400
         },
         {
           "episode": 154,
-          "duration": 22,
           "airingAt": 1803031200
         },
         {
           "episode": 155,
-          "duration": 22,
           "airingAt": 1803636000
         },
         {
           "episode": 156,
-          "duration": 22,
           "airingAt": 1804240800
         },
         {
           "episode": 157,
-          "duration": 22,
           "airingAt": 1804845600
         },
         {
           "episode": 158,
-          "duration": 22,
           "airingAt": 1805450400
         },
         {
           "episode": 159,
-          "duration": 22,
           "airingAt": 1806055200
         },
         {
           "episode": 160,
-          "duration": 22,
           "airingAt": 1806660000
         },
         {
           "episode": 161,
-          "duration": 22,
           "airingAt": 1807264800
         },
         {
           "episode": 162,
-          "duration": 22,
           "airingAt": 1807869600
         },
         {
           "episode": 163,
-          "duration": 22,
           "airingAt": 1808474400
         },
         {
           "episode": 164,
-          "duration": 22,
           "airingAt": 1809079200
         }
       ]
@@ -1133,7 +927,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798682400
         }
       ]
@@ -1145,62 +938,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799847000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800451800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1801056600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801661400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802266200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802871000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803475800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1804080600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804685400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805290200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805895000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806499800
         }
       ]
@@ -1212,37 +993,30 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 43,
           "airingAt": 1801728000
         },
         {
           "episode": 2,
-          "duration": 43,
           "airingAt": 1801728000
         },
         {
           "episode": 3,
-          "duration": 43,
           "airingAt": 1801728000
         },
         {
           "episode": 4,
-          "duration": 43,
           "airingAt": 1801728000
         },
         {
           "episode": 5,
-          "duration": 43,
           "airingAt": 1801728000
         },
         {
           "episode": 6,
-          "duration": 43,
           "airingAt": 1801728000
         },
         {
           "episode": 7,
-          "duration": 43,
           "airingAt": 1801728000
         }
       ]
@@ -1254,7 +1028,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798040700
         }
       ]
@@ -1266,62 +1039,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 5,
           "airingAt": 1799196840
         },
         {
           "episode": 2,
-          "duration": 5,
           "airingAt": 1799801640
         },
         {
           "episode": 3,
-          "duration": 5,
           "airingAt": 1800406440
         },
         {
           "episode": 4,
-          "duration": 5,
           "airingAt": 1801011240
         },
         {
           "episode": 5,
-          "duration": 5,
           "airingAt": 1801616040
         },
         {
           "episode": 6,
-          "duration": 5,
           "airingAt": 1802220840
         },
         {
           "episode": 7,
-          "duration": 5,
           "airingAt": 1802825640
         },
         {
           "episode": 8,
-          "duration": 5,
           "airingAt": 1803430440
         },
         {
           "episode": 9,
-          "duration": 5,
           "airingAt": 1804035240
         },
         {
           "episode": 10,
-          "duration": 5,
           "airingAt": 1804640040
         },
         {
           "episode": 11,
-          "duration": 5,
           "airingAt": 1805244840
         },
         {
           "episode": 12,
-          "duration": 5,
           "airingAt": 1805849640
         }
       ]
@@ -1333,62 +1094,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798819200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799424000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800028800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800633600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801238400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1801843200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802448000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803052800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803657600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804262400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1804867200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805472000
         }
       ]
@@ -1400,7 +1149,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798030800
         }
       ]
@@ -1412,62 +1160,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799506800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800111600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800716400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801321200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801926000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802530800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803135600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803740400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804345200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804950000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805554800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806159600
         }
       ]
@@ -1479,7 +1215,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1798215780
         }
       ]
@@ -1491,52 +1226,42 @@
       "raw": [
         {
           "episode": 11,
-          "duration": 23,
           "airingAt": 1799246700
         },
         {
           "episode": 12,
-          "duration": 23,
           "airingAt": 1799851500
         },
         {
           "episode": 13,
-          "duration": 23,
           "airingAt": 1800456300
         },
         {
           "episode": 14,
-          "duration": 23,
           "airingAt": 1801061100
         },
         {
           "episode": 15,
-          "duration": 23,
           "airingAt": 1801665900
         },
         {
           "episode": 16,
-          "duration": 23,
           "airingAt": 1802270700
         },
         {
           "episode": 17,
-          "duration": 23,
           "airingAt": 1802875500
         },
         {
           "episode": 18,
-          "duration": 23,
           "airingAt": 1803480300
         },
         {
           "episode": 19,
-          "duration": 23,
           "airingAt": 1804085100
         },
         {
           "episode": 20,
-          "duration": 23,
           "airingAt": 1804689900
         }
       ]
@@ -1548,7 +1273,6 @@
       "raw": [
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1797957900
         }
       ]
@@ -1560,7 +1284,6 @@
       "raw": [
         {
           "episode": 26,
-          "duration": 24,
           "airingAt": 1798125960
         }
       ]
@@ -1572,62 +1295,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799852400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800457200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1801062000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801666800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802271600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802876400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803481200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1804086000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804690800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805295600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805900400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806505200
         }
       ]
@@ -1639,57 +1350,46 @@
       "raw": [
         {
           "episode": 38,
-          "duration": 1,
           "airingAt": 1798244760
         },
         {
           "episode": 39,
-          "duration": 1,
           "airingAt": 1798849560
         },
         {
           "episode": 40,
-          "duration": 1,
           "airingAt": 1799454360
         },
         {
           "episode": 41,
-          "duration": 1,
           "airingAt": 1800059160
         },
         {
           "episode": 42,
-          "duration": 1,
           "airingAt": 1800663960
         },
         {
           "episode": 43,
-          "duration": 1,
           "airingAt": 1801268760
         },
         {
           "episode": 44,
-          "duration": 1,
           "airingAt": 1801873560
         },
         {
           "episode": 45,
-          "duration": 1,
           "airingAt": 1802478360
         },
         {
           "episode": 46,
-          "duration": 1,
           "airingAt": 1803083160
         },
         {
           "episode": 47,
-          "duration": 1,
           "airingAt": 1803687960
         },
         {
           "episode": 48,
-          "duration": 1,
           "airingAt": 1804292760
         }
       ]
@@ -1701,7 +1401,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 90,
           "airingAt": 1799938800
         }
       ]
@@ -1713,62 +1412,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799335800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799940600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800545400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801150200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801755000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802359800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802964600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803569400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804174200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804779000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805383800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805988600
         }
       ]
@@ -1780,72 +1467,58 @@
       "raw": [
         {
           "episode": 90,
-          "duration": 2,
           "airingAt": 1798326000
         },
         {
           "episode": 91,
-          "duration": 2,
           "airingAt": 1798930800
         },
         {
           "episode": 92,
-          "duration": 2,
           "airingAt": 1799535600
         },
         {
           "episode": 93,
-          "duration": 2,
           "airingAt": 1800140400
         },
         {
           "episode": 94,
-          "duration": 2,
           "airingAt": 1800745200
         },
         {
           "episode": 95,
-          "duration": 2,
           "airingAt": 1801350000
         },
         {
           "episode": 96,
-          "duration": 2,
           "airingAt": 1801954800
         },
         {
           "episode": 97,
-          "duration": 2,
           "airingAt": 1802559600
         },
         {
           "episode": 98,
-          "duration": 2,
           "airingAt": 1803164400
         },
         {
           "episode": 99,
-          "duration": 2,
           "airingAt": 1803769200
         },
         {
           "episode": 100,
-          "duration": 2,
           "airingAt": 1804374000
         },
         {
           "episode": 101,
-          "duration": 2,
           "airingAt": 1804978800
         },
         {
           "episode": 102,
-          "duration": 2,
           "airingAt": 1805583600
         },
         {
           "episode": 103,
-          "duration": 2,
           "airingAt": 1806188400
         }
       ]
@@ -1857,62 +1530,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799512200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800117000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800721800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801326600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801931400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802536200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803141000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803745800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804350600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804955400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805560200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806165000
         }
       ]
@@ -1924,62 +1585,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799569800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800174600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800779400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801384200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801989000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802593800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803198600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803803400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804408200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805013000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805617800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806222600
         }
       ]
@@ -1991,7 +1640,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1798374600
         }
       ]
@@ -2003,7 +1651,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 90,
           "airingAt": 1801753200
         }
       ]
@@ -2015,62 +1662,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798986600
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799591400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800196200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800801000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801405800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802010600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802615400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803220200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803825000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804429800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805034600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805639400
         }
       ]
@@ -2082,7 +1717,6 @@
       "raw": [
         {
           "episode": 11,
-          "duration": 23,
           "airingAt": 1798205400
         }
       ]
@@ -2094,62 +1728,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799419500
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800021600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800626400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801231200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801836000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802440800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803045600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803650400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804255200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804860000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805464800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806069600
         }
       ]
@@ -2161,62 +1783,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799685000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800289800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800894600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801499400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802104200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802709000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803313800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803918600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804523400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805128200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805733000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806337800
         }
       ]
@@ -2228,62 +1838,50 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1797949800
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1798554600
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1799159400
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1799764200
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1800369000
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1800973800
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1801578600
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1802183400
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1802788200
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1803393000
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1803997800
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1804602600
         }
       ]
@@ -2295,12 +1893,10 @@
       "raw": [
         {
           "episode": 11,
-          "duration": 24,
           "airingAt": 1797948000
         },
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798552800
         }
       ]
@@ -2312,7 +1908,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798122600
         }
       ]
@@ -2324,62 +1919,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799586000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800190800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800795600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801400400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802005200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802610000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803214800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803819600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804424400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805029200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805634000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806238800
         }
       ]
@@ -2391,22 +1974,18 @@
       "raw": [
         {
           "episode": 21,
-          "duration": 1,
           "airingAt": 1798686000
         },
         {
           "episode": 22,
-          "duration": 1,
           "airingAt": 1801364400
         },
         {
           "episode": 23,
-          "duration": 1,
           "airingAt": 1803783600
         },
         {
           "episode": 24,
-          "duration": 1,
           "airingAt": 1806462000
         }
       ]
@@ -2418,62 +1997,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799161200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799766000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800370800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800975600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801580400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802185200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802790000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803394800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803999600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804604400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805209200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805814000
         }
       ]
@@ -2485,62 +2052,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799421300
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800023400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800628200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801233000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801837800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802442600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803047400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803652200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804257000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804861800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805466600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806071400
         }
       ]
@@ -2552,7 +2107,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798356600
         }
       ]
@@ -2564,122 +2118,98 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1800172800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800777600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1801382400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801987200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802592000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1803196800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803801600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1804406400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1805011200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805616000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1806220800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806825600
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1807430400
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1808035200
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1808640000
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1809244800
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1809849600
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1810454400
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1811059200
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1811664000
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1812268800
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1812873600
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1813478400
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1814083200
         }
       ]
@@ -2691,7 +2221,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 90,
           "airingAt": 1805986800
         }
       ]
@@ -2703,7 +2232,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798299000
         }
       ]
@@ -2715,62 +2243,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799324700
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799929500
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800534300
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801139100
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801743900
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802348700
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802953500
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803558300
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804163100
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804767900
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805372700
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805977500
         }
       ]
@@ -2782,7 +2298,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 9,
           "airingAt": 1798191600
         }
       ]
@@ -2794,7 +2309,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 90,
           "airingAt": 1802271600
         }
       ]
@@ -2806,7 +2320,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 5,
           "airingAt": 1798718400
         }
       ]
@@ -2818,7 +2331,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798273800
         }
       ]
@@ -2830,7 +2342,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1798293600
         }
       ]
@@ -2842,62 +2353,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799505900
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800110700
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800715500
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801320300
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801925100
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802529900
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803134700
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803739500
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804344300
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804949100
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805553900
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806158700
         }
       ]
@@ -2909,62 +2408,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799566200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800171000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800775800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801380600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801985400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802590200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803195000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803799800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804404600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805009400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805614200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806219000
         }
       ]
@@ -2976,62 +2463,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799244000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799848800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800453600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801058400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801663200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802268000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802872800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803477600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804082400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804687200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805292000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805896800
         }
       ]
@@ -3043,7 +2518,6 @@
       "raw": [
         {
           "episode": 2,
-          "duration": 30,
           "airingAt": 1801753200
         }
       ]
@@ -3055,7 +2529,6 @@
       "raw": [
         {
           "episode": 11,
-          "duration": 24,
           "airingAt": 1797948000
         }
       ]
@@ -3067,67 +2540,54 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799591400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800196200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800801000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801405800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802010600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802615400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803220200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803825000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804429800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805034600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805639400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806244200
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1806849000
         }
       ]
@@ -3139,7 +2599,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 23,
           "airingAt": 1798295400
         }
       ]
@@ -3151,7 +2610,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1798038000
         }
       ]
@@ -3163,122 +2621,98 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799483400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800088200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800693000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801297800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801902600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802507400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803112200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803717000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804321800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804926600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805531400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806136200
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1806741000
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1807345800
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1807950600
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1808555400
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1809160200
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1809765000
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1810369800
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1810974600
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1811579400
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1812184200
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1812789000
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1813393800
         }
       ]
@@ -3290,112 +2724,90 @@
       "raw": [
         {
           "episode": 25,
-          "duration": 25,
           "airingAt": 1797991200
         },
         {
           "episode": 26,
-          "duration": 25,
           "airingAt": 1798596000
         },
         {
           "episode": 27,
-          "duration": 25,
           "airingAt": 1799200800
         },
         {
           "episode": 28,
-          "duration": 25,
           "airingAt": 1799805600
         },
         {
           "episode": 29,
-          "duration": 25,
           "airingAt": 1800410400
         },
         {
           "episode": 30,
-          "duration": 25,
           "airingAt": 1801015200
         },
         {
           "episode": 31,
-          "duration": 25,
           "airingAt": 1801620000
         },
         {
           "episode": 32,
-          "duration": 25,
           "airingAt": 1802224800
         },
         {
           "episode": 33,
-          "duration": 25,
           "airingAt": 1802829600
         },
         {
           "episode": 34,
-          "duration": 25,
           "airingAt": 1803434400
         },
         {
           "episode": 35,
-          "duration": 25,
           "airingAt": 1804039200
         },
         {
           "episode": 36,
-          "duration": 25,
           "airingAt": 1804644000
         },
         {
           "episode": 37,
-          "duration": 25,
           "airingAt": 1805248800
         },
         {
           "episode": 38,
-          "duration": 25,
           "airingAt": 1805853600
         },
         {
           "episode": 39,
-          "duration": 25,
           "airingAt": 1806458400
         },
         {
           "episode": 40,
-          "duration": 25,
           "airingAt": 1807063200
         },
         {
           "episode": 41,
-          "duration": 25,
           "airingAt": 1807668000
         },
         {
           "episode": 42,
-          "duration": 25,
           "airingAt": 1808272800
         },
         {
           "episode": 43,
-          "duration": 25,
           "airingAt": 1808877600
         },
         {
           "episode": 44,
-          "duration": 25,
           "airingAt": 1809482400
         },
         {
           "episode": 45,
-          "duration": 25,
           "airingAt": 1810087200
         },
         {
           "episode": 46,
-          "duration": 25,
           "airingAt": 1810692000
         }
       ]
@@ -3407,7 +2819,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 23,
           "airingAt": 1798382700
         }
       ]
@@ -3419,62 +2830,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799157600
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799762400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800367200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800972000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801576800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802181600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802786400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803391200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803996000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804600800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805205600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805810400
         }
       ]
@@ -3486,7 +2885,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1798124400
         }
       ]
@@ -3498,7 +2896,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797948000
         }
       ]
@@ -3510,62 +2907,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799325000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799929800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800534600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801139400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801744200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802349000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802953800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803558600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804163400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804768200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805373000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805977800
         }
       ]
@@ -3577,62 +2962,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798642800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799247600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1799852400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800457200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801062000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1801666800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802271600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1802876400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803481200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804086000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1804690800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805295600
         }
       ]
@@ -3644,62 +3017,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799422200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800027000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800631800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801236600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801841400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802446200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803051000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803655800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804260600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804865400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805470200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806075000
         }
       ]
@@ -3711,127 +3072,102 @@
       "raw": [
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1798167600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1798772400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1799377200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1799982000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1800586800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1801191600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1801796400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1802401200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1803006000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1803610800
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1804215600
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1804820400
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1805425200
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1806030000
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1806634800
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1807239600
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1807844400
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1808449200
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1809054000
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1809658800
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1810263600
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1810868400
         },
         {
           "episode": 25,
-          "duration": 25,
           "airingAt": 1811473200
         },
         {
           "episode": 26,
-          "duration": 25,
           "airingAt": 1812078000
         },
         {
           "episode": 27,
-          "duration": 25,
           "airingAt": 1812682800
         }
       ]
@@ -3843,117 +3179,94 @@
       "raw": [
         {
           "episode": 30,
-          "duration": 20,
           "airingAt": 1798254000
         },
         {
           "episode": 31,
-          "duration": 20,
           "airingAt": 1798858800
         },
         {
           "episode": 32,
-          "duration": 20,
           "airingAt": 1799463600
         },
         {
           "episode": 33,
-          "duration": 20,
           "airingAt": 1800068400
         },
         {
           "episode": 34,
-          "duration": 20,
           "airingAt": 1800673200
         },
         {
           "episode": 35,
-          "duration": 20,
           "airingAt": 1801278000
         },
         {
           "episode": 36,
-          "duration": 20,
           "airingAt": 1801882800
         },
         {
           "episode": 37,
-          "duration": 20,
           "airingAt": 1802487600
         },
         {
           "episode": 38,
-          "duration": 20,
           "airingAt": 1803092400
         },
         {
           "episode": 39,
-          "duration": 20,
           "airingAt": 1803697200
         },
         {
           "episode": 40,
-          "duration": 20,
           "airingAt": 1804302000
         },
         {
           "episode": 41,
-          "duration": 20,
           "airingAt": 1804906800
         },
         {
           "episode": 42,
-          "duration": 20,
           "airingAt": 1805511600
         },
         {
           "episode": 43,
-          "duration": 20,
           "airingAt": 1806116400
         },
         {
           "episode": 44,
-          "duration": 20,
           "airingAt": 1806721200
         },
         {
           "episode": 45,
-          "duration": 20,
           "airingAt": 1807326000
         },
         {
           "episode": 46,
-          "duration": 20,
           "airingAt": 1807930800
         },
         {
           "episode": 47,
-          "duration": 20,
           "airingAt": 1808535600
         },
         {
           "episode": 48,
-          "duration": 20,
           "airingAt": 1809140400
         },
         {
           "episode": 49,
-          "duration": 20,
           "airingAt": 1809745200
         },
         {
           "episode": 50,
-          "duration": 20,
           "airingAt": 1810350000
         },
         {
           "episode": 51,
-          "duration": 20,
           "airingAt": 1810954800
         },
         {
           "episode": 52,
-          "duration": 20,
           "airingAt": 1811559600
         }
       ]
@@ -3965,27 +3278,22 @@
       "raw": [
         {
           "episode": 47,
-          "duration": 24,
           "airingAt": 1798327800
         },
         {
           "episode": 48,
-          "duration": 24,
           "airingAt": 1798932600
         },
         {
           "episode": 49,
-          "duration": 24,
           "airingAt": 1799537400
         },
         {
           "episode": 50,
-          "duration": 24,
           "airingAt": 1800142200
         },
         {
           "episode": 51,
-          "duration": 24,
           "airingAt": 1800747000
         }
       ]
@@ -3997,62 +3305,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799333760
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799938560
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800543360
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801148160
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801752960
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802357760
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802962560
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803567360
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804172160
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804776960
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805381760
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805986560
         }
       ]
@@ -4064,62 +3360,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 5,
           "airingAt": 1799853960
         },
         {
           "episode": 2,
-          "duration": 5,
           "airingAt": 1800458760
         },
         {
           "episode": 3,
-          "duration": 5,
           "airingAt": 1801063560
         },
         {
           "episode": 4,
-          "duration": 5,
           "airingAt": 1801668360
         },
         {
           "episode": 5,
-          "duration": 5,
           "airingAt": 1802273160
         },
         {
           "episode": 6,
-          "duration": 5,
           "airingAt": 1802877960
         },
         {
           "episode": 7,
-          "duration": 5,
           "airingAt": 1803482760
         },
         {
           "episode": 8,
-          "duration": 5,
           "airingAt": 1804087560
         },
         {
           "episode": 9,
-          "duration": 5,
           "airingAt": 1804692360
         },
         {
           "episode": 10,
-          "duration": 5,
           "airingAt": 1805297160
         },
         {
           "episode": 11,
-          "duration": 5,
           "airingAt": 1805901960
         },
         {
           "episode": 12,
-          "duration": 5,
           "airingAt": 1806506760
         }
       ]
@@ -4131,27 +3415,22 @@
       "raw": [
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1798200000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1798804800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1799409600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1800014400
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1800619200
         }
       ]
@@ -4163,7 +3442,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1798296300
         }
       ]
@@ -4175,22 +3453,18 @@
       "raw": [
         {
           "episode": 9,
-          "duration": 24,
           "airingAt": 1797861600
         },
         {
           "episode": 10,
-          "duration": 24,
           "airingAt": 1798466400
         },
         {
           "episode": 11,
-          "duration": 24,
           "airingAt": 1799071200
         },
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1799676000
         }
       ]
@@ -4202,117 +3476,94 @@
       "raw": [
         {
           "episode": 38,
-          "duration": 2,
           "airingAt": 1798322400
         },
         {
           "episode": 39,
-          "duration": 2,
           "airingAt": 1798927200
         },
         {
           "episode": 40,
-          "duration": 2,
           "airingAt": 1799532000
         },
         {
           "episode": 41,
-          "duration": 2,
           "airingAt": 1800136800
         },
         {
           "episode": 42,
-          "duration": 2,
           "airingAt": 1800741600
         },
         {
           "episode": 43,
-          "duration": 2,
           "airingAt": 1801346400
         },
         {
           "episode": 44,
-          "duration": 2,
           "airingAt": 1801951200
         },
         {
           "episode": 45,
-          "duration": 2,
           "airingAt": 1802556000
         },
         {
           "episode": 46,
-          "duration": 2,
           "airingAt": 1803160800
         },
         {
           "episode": 47,
-          "duration": 2,
           "airingAt": 1803765600
         },
         {
           "episode": 48,
-          "duration": 2,
           "airingAt": 1804370400
         },
         {
           "episode": 49,
-          "duration": 2,
           "airingAt": 1804975200
         },
         {
           "episode": 50,
-          "duration": 2,
           "airingAt": 1805580000
         },
         {
           "episode": 51,
-          "duration": 2,
           "airingAt": 1806184800
         },
         {
           "episode": 52,
-          "duration": 2,
           "airingAt": 1806789600
         },
         {
           "episode": 53,
-          "duration": 2,
           "airingAt": 1807394400
         },
         {
           "episode": 54,
-          "duration": 2,
           "airingAt": 1807999200
         },
         {
           "episode": 55,
-          "duration": 2,
           "airingAt": 1808604000
         },
         {
           "episode": 56,
-          "duration": 2,
           "airingAt": 1809208800
         },
         {
           "episode": 57,
-          "duration": 2,
           "airingAt": 1809813600
         },
         {
           "episode": 58,
-          "duration": 2,
           "airingAt": 1810418400
         },
         {
           "episode": 59,
-          "duration": 2,
           "airingAt": 1811023200
         },
         {
           "episode": 60,
-          "duration": 2,
           "airingAt": 1811628000
         }
       ]
@@ -4324,62 +3575,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1800284400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800284400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800889200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801494000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802098800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802703600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803308400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803913200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804518000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805122800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805727600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806332400
         }
       ]
@@ -4391,62 +3630,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799335560
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799940360
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800545160
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801149960
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801754760
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802359560
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802964360
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803569160
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804173960
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804778760
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805383560
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805988360
         }
       ]
@@ -4458,32 +3685,26 @@
       "raw": [
         {
           "episode": 51,
-          "duration": 1,
           "airingAt": 1797945900
         },
         {
           "episode": 52,
-          "duration": 1,
           "airingAt": 1798550700
         },
         {
           "episode": 53,
-          "duration": 1,
           "airingAt": 1799155500
         },
         {
           "episode": 54,
-          "duration": 1,
           "airingAt": 1799760300
         },
         {
           "episode": 55,
-          "duration": 1,
           "airingAt": 1800365100
         },
         {
           "episode": 56,
-          "duration": 1,
           "airingAt": 1800969900
         }
       ]
@@ -4495,62 +3716,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799503200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800108000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800712800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801317600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801922400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802527200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803132000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803736800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804341600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804946400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805551200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806156000
         }
       ]
@@ -4562,62 +3771,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799425380
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799425380
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800030180
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800634980
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801239780
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1801844580
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802449380
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803054180
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803658980
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804263780
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1804868580
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805473380
         }
       ]
@@ -4629,62 +3826,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799334000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799938800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800543600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801148400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801753200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802358000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802962800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803567600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804172400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804777200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805382000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805986800
         }
       ]
@@ -4696,7 +3881,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1798381800
         }
       ]
@@ -4708,67 +3892,54 @@
       "raw": [
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1798279200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1798884000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1799488800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1800093600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1800698400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1801303200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1801908000
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1802512800
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1803117600
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1803722400
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1804327200
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1804932000
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1805536800
         }
       ]
@@ -4780,7 +3951,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 23,
           "airingAt": 1798209000
         }
       ]
@@ -4792,92 +3962,74 @@
       "raw": [
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1798336800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1798941600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1799546400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1800151200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1800756000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1801360800
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1801965600
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1802570400
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1803175200
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1803780000
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1804384800
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1804989600
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1805594400
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1806199200
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1806804000
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1807408800
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1808013600
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1808618400
         }
       ]
@@ -4889,127 +4041,102 @@
       "raw": [
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1798081200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1798686000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1799290800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1799895600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1800500400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1801105200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1801710000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1802314800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1802919600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1803524400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1804129200
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1804734000
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1805338800
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1805943600
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1806548400
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1807153200
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1807758000
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1808362800
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1808967600
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1809572400
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1810177200
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1810782000
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1811386800
         },
         {
           "episode": 25,
-          "duration": 25,
           "airingAt": 1811991600
         },
         {
           "episode": 26,
-          "duration": 25,
           "airingAt": 1812596400
         }
       ]
@@ -5021,7 +4148,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 90,
           "airingAt": 1802962800
         }
       ]
@@ -5033,67 +4159,54 @@
       "raw": [
         {
           "episode": 39,
-          "duration": 25,
           "airingAt": 1798331400
         },
         {
           "episode": 40,
-          "duration": 25,
           "airingAt": 1798936200
         },
         {
           "episode": 41,
-          "duration": 25,
           "airingAt": 1799541000
         },
         {
           "episode": 42,
-          "duration": 25,
           "airingAt": 1800145800
         },
         {
           "episode": 43,
-          "duration": 25,
           "airingAt": 1800750600
         },
         {
           "episode": 44,
-          "duration": 25,
           "airingAt": 1801355400
         },
         {
           "episode": 45,
-          "duration": 25,
           "airingAt": 1801960200
         },
         {
           "episode": 46,
-          "duration": 25,
           "airingAt": 1802565000
         },
         {
           "episode": 47,
-          "duration": 25,
           "airingAt": 1803169800
         },
         {
           "episode": 48,
-          "duration": 25,
           "airingAt": 1803774600
         },
         {
           "episode": 49,
-          "duration": 25,
           "airingAt": 1804379400
         },
         {
           "episode": 50,
-          "duration": 25,
           "airingAt": 1804984200
         },
         {
           "episode": 51,
-          "duration": 25,
           "airingAt": 1805589000
         }
       ]
@@ -5105,62 +4218,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798992300
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799597100
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800201900
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800806700
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801411500
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802016300
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802621100
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803225900
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803830700
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804435500
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805040300
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805645100
         }
       ]
@@ -5172,7 +4273,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 23,
           "airingAt": 1798380900
         }
       ]
@@ -5184,72 +4284,58 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797942300
         },
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1798547100
         },
         {
           "episode": 14,
-          "duration": 24,
           "airingAt": 1799151900
         },
         {
           "episode": 15,
-          "duration": 24,
           "airingAt": 1799756700
         },
         {
           "episode": 16,
-          "duration": 24,
           "airingAt": 1800361500
         },
         {
           "episode": 17,
-          "duration": 24,
           "airingAt": 1800966300
         },
         {
           "episode": 18,
-          "duration": 24,
           "airingAt": 1801571100
         },
         {
           "episode": 19,
-          "duration": 24,
           "airingAt": 1802175900
         },
         {
           "episode": 20,
-          "duration": 24,
           "airingAt": 1802780700
         },
         {
           "episode": 21,
-          "duration": 24,
           "airingAt": 1803385500
         },
         {
           "episode": 22,
-          "duration": 24,
           "airingAt": 1803990300
         },
         {
           "episode": 23,
-          "duration": 24,
           "airingAt": 1804595100
         },
         {
           "episode": 24,
-          "duration": 24,
           "airingAt": 1805199900
         },
         {
           "episode": 25,
-          "duration": 24,
           "airingAt": 1805804700
         }
       ]
@@ -5261,7 +4347,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797856200
         }
       ]
@@ -5273,62 +4358,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799071200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799676000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800280800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800885600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801490400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802095200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802700000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803304800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803909600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804514400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805119200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805724000
         }
       ]
@@ -5340,62 +4413,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799499600
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800104400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800709200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801314000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801918800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802523600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803128400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803733200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804338000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804942800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805547600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806152400
         }
       ]
@@ -5407,7 +4468,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797951600
         }
       ]
@@ -5419,62 +4479,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798810200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799415000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800019800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800624600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801229400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1801834200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802439000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803043800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803648600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804253400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1804858200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805463000
         }
       ]
@@ -5486,62 +4534,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799418600
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800023400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800628200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801233000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801837800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802442600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803047400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803652200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804257000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804861800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805466600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806071400
         }
       ]
@@ -5553,7 +4589,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797858000
         }
       ]
@@ -5565,62 +4600,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799240400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799845200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800450000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801054800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801659600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802264400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802869200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803474000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804078800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804683600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805288400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805893200
         }
       ]
@@ -5632,62 +4655,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799515800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800120600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800725400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801330200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801935000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802539800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803144600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803749400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804354200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804959000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805563800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806168600
         }
       ]
@@ -5699,62 +4710,50 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1798988400
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1799593200
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1800198000
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1800802800
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1801407600
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1802012400
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1802617200
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1803222000
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1803826800
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1804431600
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1805036400
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1805641200
         }
       ]
@@ -5766,7 +4765,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1797944400
         }
       ]
@@ -5778,62 +4776,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799767800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800372600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800977400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801582200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802187000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802791800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803396600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1804001400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804606200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805211000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805815800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806420600
         }
       ]
@@ -5845,37 +4831,30 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799587800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800192600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800797400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801402200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802007000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802611800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803216600
         }
       ]
@@ -5887,62 +4866,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799510100
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800114900
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800719700
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801324500
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801929300
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802534100
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803138900
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803743700
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804348500
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804953300
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805558100
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806162900
         }
       ]
@@ -5954,7 +4921,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 87,
           "airingAt": 1805382000
         }
       ]
@@ -5966,62 +4932,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799510400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800115200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800720000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801324800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801929600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802534400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803139200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803744000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804348800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804953600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805558400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806163200
         }
       ]
@@ -6033,62 +4987,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799065800
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799670600
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800275400
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800880200
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801485000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802089800
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802694600
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803299400
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803904200
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804509000
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805113800
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805718600
         }
       ]
@@ -6100,7 +5042,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798030800
         }
       ]
@@ -6112,7 +5053,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798133280
         }
       ]
@@ -6124,47 +5064,38 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1798277100
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1798881900
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1799486700
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1800091500
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1800696300
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1801301100
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1801905900
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1802510700
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1803115500
         }
       ]
@@ -6176,7 +5107,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1804172400
         }
       ]
@@ -6188,122 +5118,98 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799505000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800109800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800714600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801319400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801924200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802529000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803133800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803738600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804343400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804948200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805553000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806157800
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1806762600
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1807367400
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1807972200
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1808577000
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1809181800
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1809786600
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1810391400
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1810996200
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1811601000
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1812205800
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1812810600
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1813415400
         }
       ]
@@ -6315,7 +5221,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798039800
         }
       ]
@@ -6327,127 +5232,102 @@
       "raw": [
         {
           "episode": 29,
-          "duration": 10,
           "airingAt": 1797904800
         },
         {
           "episode": 30,
-          "duration": 10,
           "airingAt": 1798509600
         },
         {
           "episode": 31,
-          "duration": 10,
           "airingAt": 1799114400
         },
         {
           "episode": 32,
-          "duration": 10,
           "airingAt": 1799719200
         },
         {
           "episode": 33,
-          "duration": 10,
           "airingAt": 1800324000
         },
         {
           "episode": 34,
-          "duration": 10,
           "airingAt": 1800928800
         },
         {
           "episode": 35,
-          "duration": 10,
           "airingAt": 1801533600
         },
         {
           "episode": 36,
-          "duration": 10,
           "airingAt": 1802138400
         },
         {
           "episode": 37,
-          "duration": 10,
           "airingAt": 1802743200
         },
         {
           "episode": 38,
-          "duration": 10,
           "airingAt": 1803348000
         },
         {
           "episode": 39,
-          "duration": 10,
           "airingAt": 1803952800
         },
         {
           "episode": 40,
-          "duration": 10,
           "airingAt": 1804557600
         },
         {
           "episode": 41,
-          "duration": 10,
           "airingAt": 1805162400
         },
         {
           "episode": 42,
-          "duration": 10,
           "airingAt": 1805767200
         },
         {
           "episode": 43,
-          "duration": 10,
           "airingAt": 1806372000
         },
         {
           "episode": 44,
-          "duration": 10,
           "airingAt": 1806976800
         },
         {
           "episode": 45,
-          "duration": 10,
           "airingAt": 1807581600
         },
         {
           "episode": 46,
-          "duration": 10,
           "airingAt": 1808186400
         },
         {
           "episode": 47,
-          "duration": 10,
           "airingAt": 1808791200
         },
         {
           "episode": 48,
-          "duration": 10,
           "airingAt": 1809396000
         },
         {
           "episode": 49,
-          "duration": 10,
           "airingAt": 1810000800
         },
         {
           "episode": 50,
-          "duration": 10,
           "airingAt": 1810605600
         },
         {
           "episode": 51,
-          "duration": 10,
           "airingAt": 1811210400
         },
         {
           "episode": 52,
-          "duration": 10,
           "airingAt": 1811815200
         },
         {
           "episode": 53,
-          "duration": 10,
           "airingAt": 1812420000
         }
       ]
@@ -6459,127 +5339,102 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 2,
           "airingAt": 1798322400
         },
         {
           "episode": 14,
-          "duration": 2,
           "airingAt": 1798927200
         },
         {
           "episode": 15,
-          "duration": 2,
           "airingAt": 1799532000
         },
         {
           "episode": 16,
-          "duration": 2,
           "airingAt": 1800136800
         },
         {
           "episode": 17,
-          "duration": 2,
           "airingAt": 1800741600
         },
         {
           "episode": 18,
-          "duration": 2,
           "airingAt": 1801346400
         },
         {
           "episode": 19,
-          "duration": 2,
           "airingAt": 1801951200
         },
         {
           "episode": 20,
-          "duration": 2,
           "airingAt": 1802556000
         },
         {
           "episode": 21,
-          "duration": 2,
           "airingAt": 1803160800
         },
         {
           "episode": 22,
-          "duration": 2,
           "airingAt": 1803765600
         },
         {
           "episode": 23,
-          "duration": 2,
           "airingAt": 1804370400
         },
         {
           "episode": 24,
-          "duration": 2,
           "airingAt": 1804975200
         },
         {
           "episode": 25,
-          "duration": 2,
           "airingAt": 1805580000
         },
         {
           "episode": 26,
-          "duration": 2,
           "airingAt": 1806184800
         },
         {
           "episode": 27,
-          "duration": 2,
           "airingAt": 1806789600
         },
         {
           "episode": 28,
-          "duration": 2,
           "airingAt": 1807394400
         },
         {
           "episode": 29,
-          "duration": 2,
           "airingAt": 1807999200
         },
         {
           "episode": 30,
-          "duration": 2,
           "airingAt": 1808604000
         },
         {
           "episode": 31,
-          "duration": 2,
           "airingAt": 1809208800
         },
         {
           "episode": 32,
-          "duration": 2,
           "airingAt": 1809813600
         },
         {
           "episode": 33,
-          "duration": 2,
           "airingAt": 1810418400
         },
         {
           "episode": 34,
-          "duration": 2,
           "airingAt": 1811023200
         },
         {
           "episode": 35,
-          "duration": 2,
           "airingAt": 1811628000
         },
         {
           "episode": 36,
-          "duration": 2,
           "airingAt": 1812232800
         },
         {
           "episode": 37,
-          "duration": 2,
           "airingAt": 1812837600
         }
       ]
@@ -6591,127 +5446,102 @@
       "raw": [
         {
           "episode": 28,
-          "duration": 25,
           "airingAt": 1798336800
         },
         {
           "episode": 29,
-          "duration": 25,
           "airingAt": 1798941600
         },
         {
           "episode": 30,
-          "duration": 25,
           "airingAt": 1799546400
         },
         {
           "episode": 31,
-          "duration": 25,
           "airingAt": 1800151200
         },
         {
           "episode": 32,
-          "duration": 25,
           "airingAt": 1800756000
         },
         {
           "episode": 33,
-          "duration": 25,
           "airingAt": 1801360800
         },
         {
           "episode": 34,
-          "duration": 25,
           "airingAt": 1801965600
         },
         {
           "episode": 35,
-          "duration": 25,
           "airingAt": 1802570400
         },
         {
           "episode": 36,
-          "duration": 25,
           "airingAt": 1803175200
         },
         {
           "episode": 37,
-          "duration": 25,
           "airingAt": 1803780000
         },
         {
           "episode": 38,
-          "duration": 25,
           "airingAt": 1804384800
         },
         {
           "episode": 39,
-          "duration": 25,
           "airingAt": 1804989600
         },
         {
           "episode": 40,
-          "duration": 25,
           "airingAt": 1805594400
         },
         {
           "episode": 41,
-          "duration": 25,
           "airingAt": 1806199200
         },
         {
           "episode": 42,
-          "duration": 25,
           "airingAt": 1806804000
         },
         {
           "episode": 43,
-          "duration": 25,
           "airingAt": 1807408800
         },
         {
           "episode": 44,
-          "duration": 25,
           "airingAt": 1808013600
         },
         {
           "episode": 45,
-          "duration": 25,
           "airingAt": 1808618400
         },
         {
           "episode": 46,
-          "duration": 25,
           "airingAt": 1809223200
         },
         {
           "episode": 47,
-          "duration": 25,
           "airingAt": 1809828000
         },
         {
           "episode": 48,
-          "duration": 25,
           "airingAt": 1810432800
         },
         {
           "episode": 49,
-          "duration": 25,
           "airingAt": 1811037600
         },
         {
           "episode": 50,
-          "duration": 25,
           "airingAt": 1811642400
         },
         {
           "episode": 51,
-          "duration": 25,
           "airingAt": 1812247200
         },
         {
           "episode": 52,
-          "duration": 25,
           "airingAt": 1812852000
         }
       ]
@@ -6723,62 +5553,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799505000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800109800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800714600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801319400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801924200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802529000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803133800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803738600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804343400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804948200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805553000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806157800
         }
       ]
@@ -6790,62 +5608,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799069400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799674200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800279000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800883800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801488600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802093400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802698200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803303000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803907800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804512600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805117400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805722200
         }
       ]
@@ -6857,62 +5663,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799598540
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800203340
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800808140
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801412940
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802017740
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802622540
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803227340
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803832140
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804436940
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805041740
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805646540
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806251340
         }
       ]
@@ -6924,7 +5718,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 24,
           "airingAt": 1798358400
         }
       ]
@@ -6936,7 +5729,6 @@
       "raw": [
         {
           "episode": 12,
-          "duration": 23,
           "airingAt": 1798360200
         }
       ]
@@ -6948,62 +5740,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799157600
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799762400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800367200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800972000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801576800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802181600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802786400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803391200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803996000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804600800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805205600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805810400
         }
       ]
@@ -7015,7 +5795,6 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1798124160
         }
       ]
@@ -7027,7 +5806,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 90,
           "airingAt": 1800543600
         }
       ]
@@ -7039,62 +5817,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799501400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800106200
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800711000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801315800
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801920600
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802525400
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803130200
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803735000
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804339800
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804944600
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805549400
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806154200
         }
       ]
@@ -7106,62 +5872,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799514000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800118800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800723600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801328400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801933200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802538000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803142800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803747600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804352400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804957200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805562000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806166800
         }
       ]
@@ -7173,62 +5927,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799332200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799937000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800541800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801146600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801751400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802356200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802961000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803565800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804170600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804775400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805380200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805985000
         }
       ]
@@ -7240,27 +5982,22 @@
       "raw": [
         {
           "episode": 26,
-          "duration": 20,
           "airingAt": 1798246800
         },
         {
           "episode": 27,
-          "duration": 20,
           "airingAt": 1798851600
         },
         {
           "episode": 28,
-          "duration": 20,
           "airingAt": 1799456400
         },
         {
           "episode": 29,
-          "duration": 20,
           "airingAt": 1800061200
         },
         {
           "episode": 30,
-          "duration": 20,
           "airingAt": 1800666000
         }
       ]
@@ -7272,7 +6009,6 @@
       "raw": [
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1798124400
         }
       ]
@@ -7284,62 +6020,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799589600
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800194400
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800799200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801404000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802008800
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802613600
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803218400
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803823200
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804428000
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805032800
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805637600
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806242400
         }
       ]
@@ -7351,62 +6075,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799449200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800054000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800658800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801263600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801868400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802473200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803078000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803682800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804287600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804892400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805497200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806102000
         }
       ]
@@ -7418,7 +6130,6 @@
       "raw": [
         {
           "episode": 24,
-          "duration": 1,
           "airingAt": 1798124400
         }
       ]
@@ -7430,7 +6141,6 @@
       "raw": [
         {
           "episode": 14,
-          "duration": 2,
           "airingAt": 1798239600
         }
       ]
@@ -7442,62 +6152,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799899200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800504000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1801108800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801713600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802318400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802923200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803528000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1804132800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804737600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805342400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805947200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806552000
         }
       ]
@@ -7509,62 +6207,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799676000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800280800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800885600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801490400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802095200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802700000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803304800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803909600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804514400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805119200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805724000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806328800
         }
       ]
@@ -7576,127 +6262,102 @@
       "raw": [
         {
           "episode": 27,
-          "duration": 25,
           "airingAt": 1797991200
         },
         {
           "episode": 28,
-          "duration": 25,
           "airingAt": 1798077600
         },
         {
           "episode": 29,
-          "duration": 25,
           "airingAt": 1798596000
         },
         {
           "episode": 30,
-          "duration": 25,
           "airingAt": 1798682400
         },
         {
           "episode": 31,
-          "duration": 25,
           "airingAt": 1799200800
         },
         {
           "episode": 32,
-          "duration": 25,
           "airingAt": 1799287200
         },
         {
           "episode": 33,
-          "duration": 25,
           "airingAt": 1799805600
         },
         {
           "episode": 34,
-          "duration": 25,
           "airingAt": 1799892000
         },
         {
           "episode": 35,
-          "duration": 25,
           "airingAt": 1800410400
         },
         {
           "episode": 36,
-          "duration": 25,
           "airingAt": 1800496800
         },
         {
           "episode": 37,
-          "duration": 25,
           "airingAt": 1801015200
         },
         {
           "episode": 38,
-          "duration": 25,
           "airingAt": 1801101600
         },
         {
           "episode": 39,
-          "duration": 25,
           "airingAt": 1801620000
         },
         {
           "episode": 40,
-          "duration": 25,
           "airingAt": 1801706400
         },
         {
           "episode": 41,
-          "duration": 25,
           "airingAt": 1802224800
         },
         {
           "episode": 42,
-          "duration": 25,
           "airingAt": 1802311200
         },
         {
           "episode": 43,
-          "duration": 25,
           "airingAt": 1802829600
         },
         {
           "episode": 44,
-          "duration": 25,
           "airingAt": 1802916000
         },
         {
           "episode": 45,
-          "duration": 25,
           "airingAt": 1803434400
         },
         {
           "episode": 46,
-          "duration": 25,
           "airingAt": 1803520800
         },
         {
           "episode": 47,
-          "duration": 25,
           "airingAt": 1804039200
         },
         {
           "episode": 48,
-          "duration": 25,
           "airingAt": 1804125600
         },
         {
           "episode": 49,
-          "duration": 25,
           "airingAt": 1804644000
         },
         {
           "episode": 50,
-          "duration": 25,
           "airingAt": 1804730400
         },
         {
           "episode": 51,
-          "duration": 25,
           "airingAt": 1805248800
         }
       ]
@@ -7708,12 +6369,10 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 20,
           "airingAt": 1798124400
         },
         {
           "episode": 2,
-          "duration": 20,
           "airingAt": 1803567600
         }
       ]
@@ -7725,62 +6384,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799532000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800136800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800741600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801346400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801951200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802556000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803160800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803765600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804370400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804975200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805580000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806184800
         }
       ]
@@ -7792,72 +6439,58 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 3,
           "airingAt": 1798372800
         },
         {
           "episode": 14,
-          "duration": 3,
           "airingAt": 1798977600
         },
         {
           "episode": 15,
-          "duration": 3,
           "airingAt": 1799582400
         },
         {
           "episode": 16,
-          "duration": 3,
           "airingAt": 1800187200
         },
         {
           "episode": 17,
-          "duration": 3,
           "airingAt": 1800792000
         },
         {
           "episode": 18,
-          "duration": 3,
           "airingAt": 1801396800
         },
         {
           "episode": 19,
-          "duration": 3,
           "airingAt": 1802001600
         },
         {
           "episode": 20,
-          "duration": 3,
           "airingAt": 1802606400
         },
         {
           "episode": 21,
-          "duration": 3,
           "airingAt": 1803211200
         },
         {
           "episode": 22,
-          "duration": 3,
           "airingAt": 1803816000
         },
         {
           "episode": 23,
-          "duration": 3,
           "airingAt": 1804420800
         },
         {
           "episode": 24,
-          "duration": 3,
           "airingAt": 1805025600
         },
         {
           "episode": 25,
-          "duration": 3,
           "airingAt": 1805630400
         },
         {
           "episode": 26,
-          "duration": 3,
           "airingAt": 1806235200
         }
       ]
@@ -7869,7 +6502,6 @@
       "raw": [
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1801148400
         }
       ]
@@ -7881,62 +6513,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799341200
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799946000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800550800
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801155600
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801760400
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802365200
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802970000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803574800
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804179600
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804784400
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805389200
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805994000
         }
       ]
@@ -7948,62 +6568,50 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 24,
           "airingAt": 1799454600
         },
         {
           "episode": 14,
-          "duration": 24,
           "airingAt": 1800059400
         },
         {
           "episode": 15,
-          "duration": 24,
           "airingAt": 1800664200
         },
         {
           "episode": 16,
-          "duration": 24,
           "airingAt": 1801269000
         },
         {
           "episode": 17,
-          "duration": 24,
           "airingAt": 1801873800
         },
         {
           "episode": 18,
-          "duration": 24,
           "airingAt": 1802478600
         },
         {
           "episode": 19,
-          "duration": 24,
           "airingAt": 1803083400
         },
         {
           "episode": 20,
-          "duration": 24,
           "airingAt": 1803688200
         },
         {
           "episode": 21,
-          "duration": 24,
           "airingAt": 1804293000
         },
         {
           "episode": 22,
-          "duration": 24,
           "airingAt": 1804897800
         },
         {
           "episode": 23,
-          "duration": 24,
           "airingAt": 1805502600
         },
         {
           "episode": 24,
-          "duration": 24,
           "airingAt": 1806107400
         }
       ]
@@ -8015,12 +6623,10 @@
       "raw": [
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1801753200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801753200
         }
       ]
@@ -8032,62 +6638,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799250300
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799855100
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800459900
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801064700
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801669500
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802274300
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802879100
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803483900
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804088700
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804693500
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805298300
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805903100
         }
       ]
@@ -8099,62 +6693,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 5,
           "airingAt": 1799067360
         },
         {
           "episode": 2,
-          "duration": 5,
           "airingAt": 1799672160
         },
         {
           "episode": 3,
-          "duration": 5,
           "airingAt": 1800276960
         },
         {
           "episode": 4,
-          "duration": 5,
           "airingAt": 1800881760
         },
         {
           "episode": 5,
-          "duration": 5,
           "airingAt": 1801486560
         },
         {
           "episode": 6,
-          "duration": 5,
           "airingAt": 1802091360
         },
         {
           "episode": 7,
-          "duration": 5,
           "airingAt": 1802696160
         },
         {
           "episode": 8,
-          "duration": 5,
           "airingAt": 1803300960
         },
         {
           "episode": 9,
-          "duration": 5,
           "airingAt": 1803905760
         },
         {
           "episode": 10,
-          "duration": 5,
           "airingAt": 1804510560
         },
         {
           "episode": 11,
-          "duration": 5,
           "airingAt": 1805115360
         },
         {
           "episode": 12,
-          "duration": 5,
           "airingAt": 1805720160
         }
       ]
@@ -8166,72 +6748,58 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 12,
           "airingAt": 1798330560
         },
         {
           "episode": 14,
-          "duration": 12,
           "airingAt": 1798935360
         },
         {
           "episode": 15,
-          "duration": 12,
           "airingAt": 1799540160
         },
         {
           "episode": 16,
-          "duration": 12,
           "airingAt": 1800144960
         },
         {
           "episode": 17,
-          "duration": 12,
           "airingAt": 1800749760
         },
         {
           "episode": 18,
-          "duration": 12,
           "airingAt": 1801354560
         },
         {
           "episode": 19,
-          "duration": 12,
           "airingAt": 1801959360
         },
         {
           "episode": 20,
-          "duration": 12,
           "airingAt": 1802564160
         },
         {
           "episode": 21,
-          "duration": 12,
           "airingAt": 1803168960
         },
         {
           "episode": 22,
-          "duration": 12,
           "airingAt": 1803773760
         },
         {
           "episode": 23,
-          "duration": 12,
           "airingAt": 1804378560
         },
         {
           "episode": 24,
-          "duration": 12,
           "airingAt": 1804983360
         },
         {
           "episode": 25,
-          "duration": 12,
           "airingAt": 1805588160
         },
         {
           "episode": 26,
-          "duration": 12,
           "airingAt": 1806192960
         }
       ]
@@ -8243,62 +6811,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799082000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799686800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800291600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800896400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801501200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802106000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802710800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803315600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803920400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804525200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805130000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805734800
         }
       ]
@@ -8310,62 +6866,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799496000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800100800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800705600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801310400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801915200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802520000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803124800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803729600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804334400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804939200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805544000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806148800
         }
       ]
@@ -8377,62 +6921,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799592300
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800197100
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800801900
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801406700
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1802011500
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802616300
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803221100
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803825900
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804430700
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1805035500
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805640300
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806245100
         }
       ]
@@ -8444,7 +6976,6 @@
       "raw": [
         {
           "episode": 10,
-          "duration": 5,
           "airingAt": 1798030440
         }
       ]
@@ -8456,62 +6987,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799154000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799758800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800363600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800968400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801573200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802178000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802782800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803387600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803992400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804597200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805202000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805806800
         }
       ]
@@ -8523,7 +7042,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798124400
         }
       ]
@@ -8535,12 +7053,10 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798124400
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1803567600
         }
       ]
@@ -8552,77 +7068,62 @@
       "raw": [
         {
           "episode": 13,
-          "duration": 1,
           "airingAt": 1798104600
         },
         {
           "episode": 14,
-          "duration": 1,
           "airingAt": 1798709400
         },
         {
           "episode": 15,
-          "duration": 1,
           "airingAt": 1799314200
         },
         {
           "episode": 16,
-          "duration": 1,
           "airingAt": 1799919000
         },
         {
           "episode": 17,
-          "duration": 1,
           "airingAt": 1800523800
         },
         {
           "episode": 18,
-          "duration": 1,
           "airingAt": 1801128600
         },
         {
           "episode": 19,
-          "duration": 1,
           "airingAt": 1801733400
         },
         {
           "episode": 20,
-          "duration": 1,
           "airingAt": 1802338200
         },
         {
           "episode": 21,
-          "duration": 1,
           "airingAt": 1802943000
         },
         {
           "episode": 22,
-          "duration": 1,
           "airingAt": 1803547800
         },
         {
           "episode": 23,
-          "duration": 1,
           "airingAt": 1804152600
         },
         {
           "episode": 24,
-          "duration": 1,
           "airingAt": 1804757400
         },
         {
           "episode": 25,
-          "duration": 1,
           "airingAt": 1805362200
         },
         {
           "episode": 26,
-          "duration": 1,
           "airingAt": 1805967000
         },
         {
           "episode": 27,
-          "duration": 1,
           "airingAt": 1806571800
         }
       ]
@@ -8634,7 +7135,6 @@
       "raw": [
         {
           "episode": 2,
-          "duration": 20,
           "airingAt": 1802358000
         }
       ]
@@ -8646,42 +7146,34 @@
       "raw": [
         {
           "episode": 20,
-          "duration": 3,
           "airingAt": 1797977160
         },
         {
           "episode": 21,
-          "duration": 3,
           "airingAt": 1799186760
         },
         {
           "episode": 22,
-          "duration": 3,
           "airingAt": 1800396360
         },
         {
           "episode": 23,
-          "duration": 3,
           "airingAt": 1801605960
         },
         {
           "episode": 24,
-          "duration": 3,
           "airingAt": 1802815560
         },
         {
           "episode": 25,
-          "duration": 3,
           "airingAt": 1804025160
         },
         {
           "episode": 26,
-          "duration": 3,
           "airingAt": 1805234760
         },
         {
           "episode": 27,
-          "duration": 3,
           "airingAt": 1806444360
         }
       ]
@@ -8693,7 +7185,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1801148400
         }
       ]
@@ -8705,7 +7196,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1801148400
         }
       ]
@@ -8717,12 +7207,10 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 16,
           "airingAt": 1798124400
         },
         {
           "episode": 2,
-          "duration": 16,
           "airingAt": 1798124400
         }
       ]
@@ -8734,12 +7222,10 @@
       "raw": [
         {
           "episode": 11,
-          "duration": 1,
           "airingAt": 1797843600
         },
         {
           "episode": 12,
-          "duration": 1,
           "airingAt": 1798448400
         }
       ]
@@ -8751,7 +7237,6 @@
       "raw": [
         {
           "episode": 3,
-          "duration": 5,
           "airingAt": 1800975600
         }
       ]
@@ -8763,12 +7248,10 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 20,
           "airingAt": 1801148400
         },
         {
           "episode": 2,
-          "duration": 20,
           "airingAt": 1803567600
         }
       ]
@@ -8780,7 +7263,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 60,
           "airingAt": 1801148400
         }
       ]
@@ -8792,127 +7274,102 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799532000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1800136800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800741600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801346400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801951200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802556000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1803160800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803765600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804370400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804975200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805580000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1806184800
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1806789600
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1807394400
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1807999200
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1808604000
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1809208800
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1809813600
         },
         {
           "episode": 19,
-          "duration": 25,
           "airingAt": 1810418400
         },
         {
           "episode": 20,
-          "duration": 25,
           "airingAt": 1811023200
         },
         {
           "episode": 21,
-          "duration": 25,
           "airingAt": 1811628000
         },
         {
           "episode": 22,
-          "duration": 25,
           "airingAt": 1812232800
         },
         {
           "episode": 23,
-          "duration": 25,
           "airingAt": 1812837600
         },
         {
           "episode": 24,
-          "duration": 25,
           "airingAt": 1813442400
         },
         {
           "episode": 25,
-          "duration": 25,
           "airingAt": 1814047200
         }
       ]
@@ -8924,92 +7381,74 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1798362000
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1799418600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1800023400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1800628200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1801233000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1801837800
         },
         {
           "episode": 13,
-          "duration": 25,
           "airingAt": 1802442600
         },
         {
           "episode": 14,
-          "duration": 25,
           "airingAt": 1803047400
         },
         {
           "episode": 15,
-          "duration": 25,
           "airingAt": 1803652200
         },
         {
           "episode": 16,
-          "duration": 25,
           "airingAt": 1804257000
         },
         {
           "episode": 17,
-          "duration": 25,
           "airingAt": 1804861800
         },
         {
           "episode": 18,
-          "duration": 25,
           "airingAt": 1805466600
         }
       ]
@@ -9021,62 +7460,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 5,
           "airingAt": 1798992000
         },
         {
           "episode": 2,
-          "duration": 5,
           "airingAt": 1799596800
         },
         {
           "episode": 3,
-          "duration": 5,
           "airingAt": 1800201600
         },
         {
           "episode": 4,
-          "duration": 5,
           "airingAt": 1800806400
         },
         {
           "episode": 5,
-          "duration": 5,
           "airingAt": 1801411200
         },
         {
           "episode": 6,
-          "duration": 5,
           "airingAt": 1802016000
         },
         {
           "episode": 7,
-          "duration": 5,
           "airingAt": 1802620800
         },
         {
           "episode": 8,
-          "duration": 5,
           "airingAt": 1803225600
         },
         {
           "episode": 9,
-          "duration": 5,
           "airingAt": 1803830400
         },
         {
           "episode": 10,
-          "duration": 5,
           "airingAt": 1804435200
         },
         {
           "episode": 11,
-          "duration": 5,
           "airingAt": 1805040000
         },
         {
           "episode": 12,
-          "duration": 5,
           "airingAt": 1805644800
         }
       ]
@@ -9088,62 +7515,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798992300
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799597100
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800201900
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1800806700
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801411500
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802016300
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802621100
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803225900
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1803830700
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804435500
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805040300
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805645100
         }
       ]
@@ -9155,62 +7570,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799334000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799938800
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800543600
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801148400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801753200
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802358000
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802962800
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803567600
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804172400
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804777200
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805382000
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805986800
         }
       ]
@@ -9222,27 +7625,22 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1798794000
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1801818000
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1804237200
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1806656400
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1809075600
         }
       ]
@@ -9254,62 +7652,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 5,
           "airingAt": 1799542800
         },
         {
           "episode": 2,
-          "duration": 5,
           "airingAt": 1800147600
         },
         {
           "episode": 3,
-          "duration": 5,
           "airingAt": 1800752400
         },
         {
           "episode": 4,
-          "duration": 5,
           "airingAt": 1801357200
         },
         {
           "episode": 5,
-          "duration": 5,
           "airingAt": 1801962000
         },
         {
           "episode": 6,
-          "duration": 5,
           "airingAt": 1802566800
         },
         {
           "episode": 7,
-          "duration": 5,
           "airingAt": 1803171600
         },
         {
           "episode": 8,
-          "duration": 5,
           "airingAt": 1803776400
         },
         {
           "episode": 9,
-          "duration": 5,
           "airingAt": 1804381200
         },
         {
           "episode": 10,
-          "duration": 5,
           "airingAt": 1804986000
         },
         {
           "episode": 11,
-          "duration": 5,
           "airingAt": 1805590800
         },
         {
           "episode": 12,
-          "duration": 5,
           "airingAt": 1806195600
         }
       ]
@@ -9321,7 +7707,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1803567600
         }
       ]
@@ -9333,7 +7718,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1803567600
         }
       ]
@@ -9345,12 +7729,10 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 16,
           "airingAt": 1801148400
         },
         {
           "episode": 2,
-          "duration": 16,
           "airingAt": 1801148400
         }
       ]
@@ -9362,62 +7744,50 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1799326500
         },
         {
           "episode": 2,
-          "duration": 25,
           "airingAt": 1799931300
         },
         {
           "episode": 3,
-          "duration": 25,
           "airingAt": 1800536100
         },
         {
           "episode": 4,
-          "duration": 25,
           "airingAt": 1801140900
         },
         {
           "episode": 5,
-          "duration": 25,
           "airingAt": 1801745700
         },
         {
           "episode": 6,
-          "duration": 25,
           "airingAt": 1802350500
         },
         {
           "episode": 7,
-          "duration": 25,
           "airingAt": 1802955300
         },
         {
           "episode": 8,
-          "duration": 25,
           "airingAt": 1803560100
         },
         {
           "episode": 9,
-          "duration": 25,
           "airingAt": 1804164900
         },
         {
           "episode": 10,
-          "duration": 25,
           "airingAt": 1804769700
         },
         {
           "episode": 11,
-          "duration": 25,
           "airingAt": 1805374500
         },
         {
           "episode": 12,
-          "duration": 25,
           "airingAt": 1805979300
         }
       ]
@@ -9429,7 +7799,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 20,
           "airingAt": 1804777200
         }
       ]
@@ -9441,7 +7810,6 @@
       "raw": [
         {
           "episode": 1,
-          "duration": 25,
           "airingAt": 1805986800
         }
       ]

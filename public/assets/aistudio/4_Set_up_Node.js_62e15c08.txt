@@ -1,0 +1,15 @@
+﻿2026-12-21T09:52:31.7073748Z ##[group]Run actions/setup-node@v6
+2026-12-21T09:52:31.7074019Z with:
+2026-12-21T09:52:31.7074192Z   node-version: 24
+2026-12-21T09:52:31.7074382Z   check-latest: false
+2026-12-21T09:52:31.7076280Z   token: ***
+2026-12-21T09:52:31.7076488Z   package-manager-cache: true
+2026-12-21T09:52:31.7076700Z env:
+2026-12-21T09:52:31.7076908Z   PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin
+2026-12-21T09:52:31.7077167Z ##[endgroup]
+2026-12-21T09:52:31.8234363Z Found in cache @ /opt/hostedtoolcache/node/24.24.0/x64
+2026-12-21T09:52:31.8237963Z ##[group]Environment details
+2026-12-21T09:52:32.2278460Z node: v24.24.0
+2026-12-21T09:52:32.2282803Z npm: 11.21.3
+2026-12-21T09:52:32.2283079Z yarn: 1.22.22
+2026-12-21T09:52:32.2283666Z ##[endgroup]

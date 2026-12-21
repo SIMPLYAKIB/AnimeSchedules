@@ -6,7 +6,6 @@ import {
     checkThreshold,
     daysAgo,
     delay,
-    durationMap,
     fixTime,
     getWeeksInYear,
     mediaTypeMap,
@@ -108,10 +107,9 @@ function delayKey(entry) {
     return String(from)
 }
 
-function formatEpisodeNode(node, duration) {
+function formatEpisodeNode(node) {
     const formatted = {
-        episode: node.episode,
-        duration
+        episode: node.episode
     }
     if (node.delayedIndefinitely) {
         formatted.delayedIndefinitely = true
@@ -124,7 +122,7 @@ function formatEpisodeNode(node, duration) {
 
 /**
  * Builds simplified schedule entries in the format:
- * { id, schedule: { [airType]: [{ episode, duration, airingAt }] } }
+ * { id, schedule: { [airType]: [{ episode, airingAt }] } }
  */
 export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = resolvedEntries.map(entry => entry.route)) {
     const rowsByRoute = new Map()
@@ -148,9 +146,8 @@ export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = r
         if (!media?.id) continue
         if (!mediaById.has(media.id)) {
             const format = media.format || mediaTypeMap(entry.mediaTypes?.[0]?.route)
-            const duration = media.duration ?? entry.lengthMin ?? durationMap[format]
             mediaById.set(media.id, {
-                media: { ...media, format, duration },
+                media: { ...media, format },
                 explicit: new Map(),
                 predictionNodes: new Set(),
                 total: 0,
@@ -256,7 +253,7 @@ export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = r
         const filteredNodes = nodes
             .filter(node => node.delayedIndefinitely || (currentIds.has(media.id) && node.airingAt > now))
             .sort((a, b) => (a.airingAt ?? Infinity) - (b.airingAt ?? Infinity) || a.episode - b.episode)
-            .map(node => formatEpisodeNode(node, media.duration))
+            .map(node => formatEpisodeNode(node))
 
         if (!filteredNodes.length) continue
         result.push({
