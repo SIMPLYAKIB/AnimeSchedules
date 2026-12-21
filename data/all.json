@@ -489,35 +489,35 @@
       "raw": [
         {
           "episode": 173,
-          "airingAt": 1798336800
+          "airingAt": 1798365600
         },
         {
           "episode": 174,
-          "airingAt": 1798941600
+          "airingAt": 1798970400
         },
         {
           "episode": 175,
-          "airingAt": 1799546400
+          "airingAt": 1799575200
         },
         {
           "episode": 176,
-          "airingAt": 1800151200
+          "airingAt": 1800180000
         },
         {
           "episode": 177,
-          "airingAt": 1800756000
+          "airingAt": 1800784800
         },
         {
           "episode": 178,
-          "airingAt": 1801360800
+          "airingAt": 1801389600
         },
         {
           "episode": 179,
-          "airingAt": 1801965600
+          "airingAt": 1801994400
         },
         {
           "episode": 180,
-          "airingAt": 1802570400
+          "airingAt": 1802599200
         }
       ]
     }
@@ -3720,10 +3720,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 9,
-          "airingAt": 1797861600
-        },
-        {
           "episode": 10,
           "airingAt": 1798466400
         },
@@ -6637,6 +6633,6 @@
     }
   },
   {
-    "lastUpdated": 1797860895
+    "lastUpdated": 1797861849
   }
 ]
