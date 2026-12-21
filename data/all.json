@@ -2662,6 +2662,26 @@
           "episode": 2,
           "airingAt": 1799848800
         }
+      ],
+      "sub": [
+        {
+          "episode": 1,
+          "airingAt": 1799244000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799848800
+        }
+      ],
+      "dub": [
+        {
+          "episode": 1,
+          "airingAt": 1799244000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799848800
+        }
       ]
     }
   },
@@ -6600,6 +6620,6 @@
     }
   },
   {
-    "lastUpdated": 1797888797
+    "lastUpdated": 1797894252
   }
 ]

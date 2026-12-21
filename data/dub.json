@@ -560,6 +560,21 @@
     }
   },
   {
+    "id": 197619,
+    "schedule": {
+      "dub": [
+        {
+          "episode": 1,
+          "airingAt": 1799244000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799848800
+        }
+      ]
+    }
+  },
+  {
     "id": 199007,
     "schedule": {
       "dub": [
@@ -1152,6 +1167,6 @@
     }
   },
   {
-    "lastUpdated": 1797878905
+    "lastUpdated": 1797894252
   }
 ]
