@@ -4,7 +4,6 @@ import Bottleneck from 'bottleneck'
 import {
     calculateWeeksToFetch,
     cadence,
-    checkThreshold,
     daysAgo,
     delay,
     fixTime,
@@ -50,18 +49,42 @@ function readScheduleFile(filePath) {
     }
 }
 
+function toUnixSeconds(value) {
+    if (typeof value === 'number' && Number.isFinite(value)) return Math.floor(value)
+    if (typeof value === 'string') return toSeconds(value)
+    return null
+}
+
+function nowUnixSeconds() {
+    return Math.floor(Date.now() / 1_000)
+}
+
 function readLastUpdated() {
-    const defaults = { raw: null, sub: null, dub: null, all: null }
+    const defaults = { all: null, raw: null, sub: null, dub: null }
     if (!fs.existsSync(LAST_UPDATED_PATH)) return defaults
     try {
         const data = JSON.parse(fs.readFileSync(LAST_UPDATED_PATH, 'utf8'))
         if (data && typeof data === 'object' && !Array.isArray(data)) {
-            return { ...defaults, ...data }
+            return {
+                all: toUnixSeconds(data.all),
+                raw: toUnixSeconds(data.raw),
+                sub: toUnixSeconds(data.sub),
+                dub: toUnixSeconds(data.dub)
+            }
         }
         return defaults
     } catch {
         return defaults
     }
+}
+
+function writeLastUpdated(values) {
+    saveJSON(LAST_UPDATED_PATH, {
+        all: values.all ?? null,
+        raw: values.raw ?? null,
+        sub: values.sub ?? null,
+        dub: values.dub ?? null
+    }, true)
 }
 
 // AnimeSchedule rate limiter kept safely under 120 requests/minute.
@@ -392,13 +415,13 @@ export function rebuildAllSchedule(updateManifest = true) {
     const changed = JSON.stringify(allSchedule) !== JSON.stringify(existingAll)
     saveJSON(ALL_SCHEDULE_PATH, allSchedule, true)
 
-    if (changed && updateManifest) {
+    if (updateManifest) {
         const lastUpdated = readLastUpdated()
-        lastUpdated.all = past(new Date(), 0, true)
-        saveJSON(LAST_UPDATED_PATH, lastUpdated, true)
+        lastUpdated.all = nowUnixSeconds()
+        writeLastUpdated(lastUpdated)
     }
 
-    console.log(`Rebuilt ${ALL_SCHEDULE_PATH} with ${allSchedule.length} anime entries${changed ? ' (updated).' : ' (no changes).'}`)
+    console.log(`Rebuilt ${ALL_SCHEDULE_PATH} with ${allSchedule.length} anime entries${changed ? ' (updated).' : ' (overwritten).'}`)
     return changed
 }
 
@@ -428,7 +451,6 @@ export async function fetchScheduleByType(airType) {
     }
 
     fs.mkdirSync(DATA_DIR, { recursive: true })
-    const existingSchedule = readScheduleFile(schedulePath)
 
     let airingLists = []
     const fetchedWeeks = []
@@ -560,37 +582,22 @@ export async function fetchScheduleByType(airType) {
 
     const schedule = buildSchedule(airType, fetchedWeeks, resolvedEntries, airingLists.map(entry => entry.route))
 
-    // Retain existing indefinitely delayed entries if omitted from current fetch.
-    for (const prev of existingSchedule) {
-        const prevNodes = prev?.schedule?.[airType]
-        if (!Array.isArray(prevNodes)) continue
-        const hasSuspended = prevNodes.some(node => node.delayedIndefinitely)
-        if (hasSuspended && !schedule.some(entry => entry.id === prev.id)) {
-            schedule.push({ id: prev.id, schedule: { [airType]: prevNodes } })
-        }
+    if (schedule.length === 0) {
+        console.error(`(${label}) Error: Fetched schedule is empty, aborting to avoid overwriting ${schedulePath} with empty data.`)
+        process.exit(1)
     }
-    schedule.sort((a, b) => a.id - b.id)
 
-    const scheduleWarning = checkThreshold(schedule, existingSchedule)
-    if (scheduleWarning) changes.push(scheduleWarning)
-
-    const scheduleChanged = JSON.stringify(schedule) !== JSON.stringify(existingSchedule)
-    console.log(`(${label}) Saving ${schedule.length} anime entries to ${schedulePath}...`)
+    console.log(`(${label}) Replacing ${schedulePath} with ${schedule.length} anime entries...`)
     saveJSON(schedulePath, schedule, true)
+    changes.push(`(${label}) Replaced schedule (${schedule.length} anime)`)
 
-    if (scheduleChanged) {
-        changes.push(`(${label}) Updated schedule (${schedule.length} anime)`)
-    }
+    rebuildAllSchedule(false)
 
-    const allChanged = rebuildAllSchedule(false)
-
-    if (scheduleChanged || allChanged) {
-        const lastUpdated = readLastUpdated()
-        const updatedAt = past(new Date(), 0, true)
-        if (scheduleChanged) lastUpdated[airType] = updatedAt
-        if (allChanged) lastUpdated.all = updatedAt
-        saveJSON(LAST_UPDATED_PATH, lastUpdated, true)
-    }
+    const lastUpdated = readLastUpdated()
+    const updatedAt = nowUnixSeconds()
+    lastUpdated[airType] = updatedAt
+    lastUpdated.all = updatedAt
+    writeLastUpdated(lastUpdated)
 
     return changes
 }

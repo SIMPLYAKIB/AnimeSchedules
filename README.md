@@ -17,7 +17,7 @@ All generated outputs live in the `data/` folder:
 - `data/raw.json` — Original Japanese broadcast (raw) schedules only.
 - `data/sub.json` — English subtitled (sub) schedules only.
 - `data/dub.json` — English dubbed (dub) schedules only.
-- `data/last-updated.json` — Last updated UTC timestamps for `raw`, `sub`, `dub`, and `all`.
+- `data/last-updated.json` — Last updated Unix timestamps (in seconds) with `all` on top, followed by `raw`, `sub`, and `dub`.
 
 ## JSON Format
 
@@ -79,10 +79,10 @@ Each schedule file is an array sorted by AniList `id`, with only the `id` and a 
 
 ```json
 {
-  "raw": "2026-12-21T03:12:06Z",
-  "sub": "2026-12-21T03:15:02Z",
-  "dub": "2026-12-21T03:00:18Z",
-  "all": "2026-12-21T03:15:02Z"
+  "all": 1797822726,
+  "raw": 1797822726,
+  "sub": 1797822726,
+  "dub": 1797822018
 }
 ```
 
