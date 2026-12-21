@@ -9,7 +9,6 @@ import {
     durationMap,
     fixTime,
     getWeeksInYear,
-    loadJSON,
     mediaTypeMap,
     omitNullish,
     past,
@@ -127,9 +126,8 @@ function formatEpisodeNode(node, duration) {
  * Builds simplified schedule entries in the format:
  * { id, schedule: { [airType]: [{ episode, duration, airingAt }] } }
  */
-export function buildSchedule(airType, weeks, resolvedEntries, customRoutes = [], currentRoutes = resolvedEntries.map(entry => entry.route)) {
+export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = resolvedEntries.map(entry => entry.route)) {
     const rowsByRoute = new Map()
-    const customRouteSet = new Set(customRoutes)
     const dubOverrides = airType === 'dub' ? currentWeekOnlyDubEpisodes : []
     const { startYear, startWeek } = calculateWeeksToFetch()
     const currentWeekRows = new Set(weeks.filter(week => week.year === startYear && week.week === startWeek).flatMap(week => week.entries || []))
@@ -157,18 +155,16 @@ export function buildSchedule(airType, weeks, resolvedEntries, customRoutes = []
                 predictionNodes: new Set(),
                 total: 0,
                 zeroOffset: media.zeroEpisode ? 1 : 0,
-                predict: false,
-                custom: false
+                predict: false
             })
         }
         const group = mediaById.get(media.id)
         if (currentRoutes.includes(entry.route)) group.predict = true
-        if (customRouteSet.has(entry.route)) group.custom = true
-        const rows = customRouteSet.has(entry.route) ? [] : [...(rowsByRoute.get(entry.route) || [])]
+        const rows = [...(rowsByRoute.get(entry.route) || [])]
         const zeroOffset = media.zeroEpisode ? 1 : 0
-        if (!rows.length || customRouteSet.has(entry.route)) rows.push(entry)
+        if (!rows.length) rows.push(entry)
         const rowEpisodes = row => episodeRange(row).map(episode => episode - zeroOffset)
-        const isBeforeDelay = row => !customRouteSet.has(entry.route) && toSeconds(row.episodeDate) !== null && toSeconds(row.episodeDate) < toSeconds(row.delayedFrom)
+        const isBeforeDelay = row => toSeconds(row.episodeDate) !== null && toSeconds(row.episodeDate) < toSeconds(row.delayedFrom)
         const indefiniteFirst = Math.min(...rows.filter(row => row.delayedIndefinitely && !isBeforeDelay(row)).flatMap(rowEpisodes))
         const delayedGroups = new Map()
 
@@ -204,7 +200,7 @@ export function buildSchedule(airType, weeks, resolvedEntries, customRoutes = []
     const currentIds = new Set(resolvedEntries.filter(entry => currentRoutes.includes(entry.route)).map(entry => entry.media.id))
     const result = []
 
-    for (const { media, explicit, predictionNodes, total, zeroOffset, predict, custom } of mediaById.values()) {
+    for (const { media, explicit, predictionNodes, total, zeroOffset, predict } of mediaById.values()) {
         const lastEpisode = Math.min(
             Number(media.episodes) > 0 ? Number(media.episodes) : Infinity,
             total > 0 ? total - zeroOffset : Infinity
@@ -240,8 +236,8 @@ export function buildSchedule(airType, weeks, resolvedEntries, customRoutes = []
         nodes.sort((a, b) => a.episode - b.episode)
 
         const latest = nodes[nodes.length - 1]
-        const canPredict = predict && (custom || new Set(nodes.filter(node => predictionNodes.has(node) && Number.isFinite(node.airingAt))
-            .map(node => node.airingAt)).size >= 2)
+        const canPredict = predict && new Set(nodes.filter(node => predictionNodes.has(node) && Number.isFinite(node.airingAt))
+            .map(node => node.airingAt)).size >= 2
         if (canPredict && total > 0 && lastEpisode > latest.episode && !nodes.some(node => node.delayedIndefinitely)) {
             const step = cadence(nodes)
             const weekAgo = nodes.findLast(node => node.airingAt === latest.airingAt - week && !node.delayed)
@@ -377,48 +373,6 @@ export async function fetchScheduleByType(airType) {
         }
     }
 
-    // Preserve custom dub overrides exclusively for dub schedule.
-    let customDubs = []
-    let exactCustomDubs = []
-    const customHistory = []
-    if (airType === 'dub') {
-        customDubs = loadJSON(path.join('./custom/custom-dubs.json'))
-        exactCustomDubs = structuredClone(customDubs)
-        if (customDubs?.length) {
-            console.log(`Detected ${customDubs.length} custom dubs, handling...`)
-            for (const dub of customDubs) {
-                const episodeDate = new Date(dub.episodeDate)
-                const delayedUntil = new Date(dub.delayedUntil)
-                const releaseDate = delayedUntil >= episodeDate ? delayedUntil : episodeDate
-                if (!dub.delayedIndefinitely && releaseDate < new Date()) {
-                    customHistory.push(structuredClone(dub))
-                    console.log(`Custom dub ${dub.route} has passed its release date ${releaseDate.toISOString()}, updating to reflect the next episode's air date.`)
-                    dub.episodeDate = past(releaseDate, 1, true)
-                    dub.episodeNumber = dub.episodeNumber + 1
-                    delete dub.subtractedEpisodeNumber
-                    dub.airingStatus = 'aired'
-                    if (delayedUntil >= episodeDate) {
-                        dub.delayedFrom = '0001-01-01T00:00:00Z'
-                        dub.delayedUntil = '0001-01-01T00:00:00Z'
-                        delete dub.delayedIndefinitely
-                        delete dub.delayedText
-                    }
-                }
-            }
-        }
-        customDubs = customDubs.filter(dub => {
-            if (dub.episodes && dub.episodeNumber > dub.episodes) {
-                console.log(`Removing ${dub.route} as it has exceeded the episode count (${dub.episodeNumber}/${dub.episodes}).`)
-                return false
-            }
-            return true
-        })
-        const customSources = [...customDubs, ...customHistory]
-        airingLists = [...airingLists.filter(entry => !customSources.some(dub => dub.route === entry.route)), ...customDubs]
-    }
-
-    const customSources = [...customDubs, ...customHistory]
-
     // Strictly keep only entries matching the requested airType (raw / sub / dub).
     airingLists = airingLists
         .filter(item => !item.airType || item.airType === airType)
@@ -432,12 +386,10 @@ export async function fetchScheduleByType(airType) {
             .map(entry => [entry.route, entry])
     ).values()]
 
-    let airing = [
+    const airing = [
         ...airingLists,
         ...previousEntries.filter(entry => (!entry.airType || entry.airType === airType)
-            && !airingLists.some(current => current.route === entry.route)
-            && !customSources.some(dub => dub.route === entry.route)),
-        ...customHistory.filter(entry => !airingLists.some(current => current.route === entry.route))
+            && !airingLists.some(current => current.route === entry.route))
     ]
 
     const mediaID = /(?:https?:\/\/)?(?:www\.)?(?:myanimelist\.net\/anime\/|anilist\.co\/anime\/)(\d+)/
@@ -482,28 +434,17 @@ export async function fetchScheduleByType(airType) {
         }
     }
 
-    if (airType === 'dub' && customSources.length) {
-        const customMedia = order.filter(entry => customSources.some(dub => dub.route === entry.route)).map(entry => entry.media)
-        const overriddenRoutes = new Set(order.filter(entry => customMedia.some(media =>
-            (media.id && media.id === entry.media.id) || (media.idMal && media.idMal === entry.media.idMal)
-        )).map(entry => entry.route))
-        airing = airing.filter(entry => customSources.includes(entry) || !overriddenRoutes.has(entry.route))
-        for (const w of fetchedWeeks) w.entries = w.entries.filter(entry => !overriddenRoutes.has(entry.route))
-    }
-
     const scheduleDetailsMap = new Map(scheduleDetails.filter(Boolean).map(detail => [detail.route, detail]))
 
     for (const entry of [...fetchedWeeks.flatMap(w => w.entries), ...airing]) {
         const detail = scheduleDetailsMap.get(entry.route)
         if (detail?.dubEpisodeOverride?.overrideDate) entry.overrideDate = detail.dubEpisodeOverride.overrideDate
 
-        if (!customSources.includes(entry)) {
-            const episodeDate = new Date(entry.episodeDate)
-            episodeDate.setMinutes(Math.floor((episodeDate.getMinutes() + 1) / 5) * 5, 0)
-            if (Number.isFinite(episodeDate.getTime())) entry.episodeDate = past(episodeDate, 0, true)
-            if (entry.delayedFrom && toSeconds(entry.episodeDate) !== null) entry.delayedFrom = fixTime(entry.delayedFrom, entry.episodeDate)
-            if (entry.delayedUntil && toSeconds(entry.episodeDate) !== null) entry.delayedUntil = fixTime(entry.delayedUntil, entry.episodeDate)
-        }
+        const episodeDate = new Date(entry.episodeDate)
+        episodeDate.setMinutes(Math.floor((episodeDate.getMinutes() + 1) / 5) * 5, 0)
+        if (Number.isFinite(episodeDate.getTime())) entry.episodeDate = past(episodeDate, 0, true)
+        if (entry.delayedFrom && toSeconds(entry.episodeDate) !== null) entry.delayedFrom = fixTime(entry.delayedFrom, entry.episodeDate)
+        if (entry.delayedUntil && toSeconds(entry.episodeDate) !== null) entry.delayedUntil = fixTime(entry.delayedUntil, entry.episodeDate)
         entry.unaired = ((entry.episodeNumber <= 1 || (entry.subtractedEpisodeNumber <= 1 && entry.episodeNumber > 1)) && Math.floor(new Date(entry.episodeDate).getTime()) > Math.floor(Date.now()))
         const openEndedDelay = new Date(entry.delayedFrom).getUTCFullYear() > 1
             && new Date(entry.delayedFrom) < new Date()
@@ -525,15 +466,7 @@ export async function fetchScheduleByType(airType) {
         })
     }
 
-    const customRoutes = customSources.map(dub => dub.route)
-    const references = customHistory
-        .filter(entry => customDubs.some(dub => dub.route === entry.route))
-        .map(entry => ({
-            ...entry,
-            media: resolvedEntries.find(resolved => resolved.route === entry.route)?.media
-        }))
-
-    const schedule = buildSchedule(airType, fetchedWeeks, [...resolvedEntries, ...references], customRoutes, airingLists.map(entry => entry.route))
+    const schedule = buildSchedule(airType, fetchedWeeks, resolvedEntries, airingLists.map(entry => entry.route))
 
     // Retain existing indefinitely delayed entries if omitted from current fetch.
     for (const prev of existingSchedule) {
@@ -548,11 +481,6 @@ export async function fetchScheduleByType(airType) {
 
     const scheduleWarning = checkThreshold(schedule, existingSchedule)
     if (scheduleWarning) changes.push(scheduleWarning)
-
-    if (airType === 'dub' && JSON.stringify(customDubs) !== JSON.stringify(exactCustomDubs)) {
-        console.log('Changes detected in custom dubs list... saved!')
-        saveJSON(path.join('./custom/custom-dubs.json'), customDubs, true)
-    }
 
     const scheduleChanged = JSON.stringify(schedule) !== JSON.stringify(existingSchedule)
     console.log(`(${label}) Saving ${schedule.length} anime entries to ${schedulePath}...`)

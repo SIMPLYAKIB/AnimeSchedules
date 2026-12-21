@@ -99,7 +99,7 @@ Three separate workflows run every 4 hours (and can also be triggered manually):
 
 - `.github/workflows/update-raw.yaml` — Runs `pnpm run update-raw` and commits `data/raw.json`, `data/all.json`, and `data/last-updated.json`.
 - `.github/workflows/update-sub.yaml` — Runs `pnpm run update-sub` and commits `data/sub.json`, `data/all.json`, and `data/last-updated.json`.
-- `.github/workflows/update-dub.yaml` — Runs `pnpm run update-dub` and commits `data/dub.json`, `data/all.json`, `data/last-updated.json`, and `custom/custom-dubs.json`.
+- `.github/workflows/update-dub.yaml` — Runs `pnpm run update-dub` and commits `data/dub.json`, `data/all.json`, and `data/last-updated.json`.
 
 ### Required Secrets
 
