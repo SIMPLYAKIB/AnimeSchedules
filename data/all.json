@@ -927,12 +927,6 @@
   {
     "id": 160803,
     "schedule": {
-      "raw": [
-        {
-          "episode": 12,
-          "airingAt": 1797872400
-        }
-      ],
       "sub": [
         {
           "episode": 12,
@@ -6629,6 +6623,6 @@
     }
   },
   {
-    "lastUpdated": 1797871695
+    "lastUpdated": 1797872630
   }
 ]
