@@ -1617,10 +1617,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 11,
-          "airingAt": 1797948000
-        },
-        {
           "episode": 12,
           "airingAt": 1798552800
         },
@@ -1925,17 +1921,6 @@
     }
   },
   {
-    "id": 198727,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 11,
-          "airingAt": 1797948000
-        }
-      ]
-    }
-  },
-  {
     "id": 198728,
     "schedule": {
       "raw": [
@@ -2199,17 +2184,6 @@
         {
           "episode": 12,
           "airingAt": 1798124400
-        }
-      ]
-    }
-  },
-  {
-    "id": 200294,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 12,
-          "airingAt": 1797948000
         }
       ]
     }
@@ -4869,6 +4843,6 @@
     }
   },
   {
-    "lastUpdated": 1797942809
+    "lastUpdated": 1797948227
   }
 ]

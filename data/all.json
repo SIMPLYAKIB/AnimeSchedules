@@ -3456,10 +3456,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 11,
-          "airingAt": 1797948000
-        },
-        {
           "episode": 12,
           "airingAt": 1798552800
         },
@@ -4184,7 +4180,7 @@
       "raw": [
         {
           "episode": 11,
-          "airingAt": 1797948000
+          "airingAt": 1797957000
         }
       ],
       "sub": [
@@ -4769,7 +4765,7 @@
       "raw": [
         {
           "episode": 12,
-          "airingAt": 1797948000
+          "airingAt": 1797949800
         }
       ],
       "sub": [
@@ -10223,6 +10219,6 @@
     }
   },
   {
-    "lastUpdated": 1797946414
+    "lastUpdated": 1797948227
   }
 ]
