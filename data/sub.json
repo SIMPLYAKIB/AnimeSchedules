@@ -155,17 +155,6 @@
     }
   },
   {
-    "id": 179876,
-    "schedule": {
-      "sub": [
-        {
-          "episode": 11,
-          "airingAt": 1797961500
-        }
-      ]
-    }
-  },
-  {
     "id": 180136,
     "schedule": {
       "sub": [
@@ -880,6 +869,6 @@
     }
   },
   {
-    "lastUpdated": 1797957219
+    "lastUpdated": 1797962644
   }
 ]
