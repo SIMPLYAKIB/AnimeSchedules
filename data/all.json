@@ -7391,29 +7391,6 @@
     }
   },
   {
-    "id": 207329,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 12,
-          "airingAt": 1797953400
-        }
-      ],
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1797953400
-        }
-      ],
-      "dub": [
-        {
-          "episode": 12,
-          "airingAt": 1797953400
-        }
-      ]
-    }
-  },
-  {
     "id": 207782,
     "schedule": {
       "raw": [
@@ -10189,6 +10166,6 @@
     }
   },
   {
-    "lastUpdated": 1797951829
+    "lastUpdated": 1797953629
   }
 ]
