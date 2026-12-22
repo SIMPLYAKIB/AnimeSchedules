@@ -6,10 +6,6 @@
       "sub": null,
       "dub": [
         {
-          "episode": 1165,
-          "airingAt": 1797958800
-        },
-        {
           "episode": 1166,
           "airingAt": 1798563600
         },
@@ -1954,7 +1950,7 @@
       "raw": [
         {
           "episode": 11,
-          "airingAt": 1797957900
+          "airingAt": 1797961500
         }
       ],
       "sub": [
@@ -10144,6 +10140,6 @@
     }
   },
   {
-    "lastUpdated": 1797957219
+    "lastUpdated": 1797959032
   }
 ]
