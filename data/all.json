@@ -3309,10 +3309,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 12,
-          "airingAt": 1797949800
-        },
-        {
           "episode": 13,
           "airingAt": 1798554600
         },
@@ -3358,10 +3354,6 @@
         }
       ],
       "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1797949800
-        },
         {
           "episode": 13,
           "airingAt": 1798554600
@@ -3469,10 +3461,6 @@
         }
       ],
       "sub": [
-        {
-          "episode": 11,
-          "airingAt": 1797949800
-        },
         {
           "episode": 12,
           "airingAt": 1798554600
@@ -4757,24 +4745,6 @@
           "airingAt": 1804093200
         }
       ]
-    }
-  },
-  {
-    "id": 200294,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 12,
-          "airingAt": 1797949800
-        }
-      ],
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1797949800
-        }
-      ],
-      "dub": null
     }
   },
   {
@@ -10219,6 +10189,6 @@
     }
   },
   {
-    "lastUpdated": 1797948227
+    "lastUpdated": 1797950016
   }
 ]
