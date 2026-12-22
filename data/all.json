@@ -4395,10 +4395,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 25,
-          "airingAt": 1797933600
-        },
-        {
           "episode": 26,
           "airingAt": 1798538400
         },
@@ -4484,10 +4480,6 @@
         }
       ],
       "sub": [
-        {
-          "episode": 25,
-          "airingAt": 1797933600
-        },
         {
           "episode": 26,
           "airingAt": 1798538400
@@ -10257,6 +10249,6 @@
     }
   },
   {
-    "lastUpdated": 1797908630
+    "lastUpdated": 1797933828
   }
 ]
