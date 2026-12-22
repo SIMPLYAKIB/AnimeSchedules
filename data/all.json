@@ -1427,24 +1427,6 @@
     }
   },
   {
-    "id": 155723,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 224,
-          "airingAt": 1797904800
-        }
-      ],
-      "sub": [
-        {
-          "episode": 224,
-          "airingAt": 1797904800
-        }
-      ],
-      "dub": null
-    }
-  },
-  {
     "id": 159042,
     "schedule": {
       "raw": null,
@@ -1512,10 +1494,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 405,
-          "airingAt": 1797904800
-        },
-        {
           "episode": 406,
           "airingAt": 1798250400
         },
@@ -1577,10 +1555,6 @@
         }
       ],
       "sub": [
-        {
-          "episode": 405,
-          "airingAt": 1797904800
-        },
         {
           "episode": 406,
           "airingAt": 1798250400
@@ -2831,10 +2805,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 237,
-          "airingAt": 1797904800
-        },
-        {
           "episode": 238,
           "airingAt": 1798250400
         },
@@ -3008,10 +2978,6 @@
         }
       ],
       "sub": [
-        {
-          "episode": 237,
-          "airingAt": 1797904800
-        },
         {
           "episode": 238,
           "airingAt": 1798250400
@@ -4126,7 +4092,16 @@
           "airingAt": 1799848800
         }
       ],
-      "dub": null
+      "dub": [
+        {
+          "episode": 1,
+          "airingAt": 1799244000
+        },
+        {
+          "episode": 2,
+          "airingAt": 1799848800
+        }
+      ]
     }
   },
   {
@@ -8591,21 +8566,29 @@
       "raw": [
         {
           "episode": 1,
-          "airingAt": 1799073000
+          "airingAt": 1798727400
         },
         {
           "episode": 2,
-          "airingAt": 1799677800
+          "airingAt": 1799332200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1799937000
         }
       ],
       "sub": [
         {
           "episode": 1,
-          "airingAt": 1799073000
+          "airingAt": 1798727400
         },
         {
           "episode": 2,
-          "airingAt": 1799677800
+          "airingAt": 1799332200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1799937000
         }
       ],
       "dub": null
@@ -10274,6 +10257,6 @@
     }
   },
   {
-    "lastUpdated": 1797888398
+    "lastUpdated": 1797908630
   }
 ]
