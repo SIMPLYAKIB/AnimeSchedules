@@ -53,14 +53,15 @@ function nowUnixSeconds() {
 }
 
 function stripMetadata(entries) {
-    return entries.filter(entry => entry && typeof entry === 'object' && 'id' in entry && entry.schedule)
+    return entries.filter(entry => entry && typeof entry === 'object' && 'id' in entry && entry.schedule && typeof entry.schedule === 'object')
 }
 
 /**
- * Writes a schedule file with { lastUpdated } at the end only if the file
- * is missing/empty or its anime schedule entries actually changed.
+ * Compares new schedule entries against existing file contents (ignoring { lastUpdated }).
+ * If the file is missing, empty, or differs in any way, empties the file first
+ * and writes the new entries with a fresh { lastUpdated } Unix timestamp at the end.
  */
-function writeScheduleIfChanged(filePath, scheduleEntries) {
+export function writeScheduleIfChanged(filePath, scheduleEntries) {
     const existingEntries = stripMetadata(readScheduleFile(filePath))
     const isEmpty = existingEntries.length === 0
     const hasChanges = isEmpty || JSON.stringify(scheduleEntries) !== JSON.stringify(existingEntries)
@@ -69,7 +70,8 @@ function writeScheduleIfChanged(filePath, scheduleEntries) {
         return false
     }
 
-    fs.rmSync(filePath, { force: true })
+    fs.mkdirSync(path.dirname(filePath), { recursive: true })
+    fs.writeFileSync(filePath, '')
     saveJSON(filePath, [...scheduleEntries, { lastUpdated: nowUnixSeconds() }], true)
     return true
 }
@@ -372,14 +374,19 @@ export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = r
 }
 
 /**
- * Merges data/raw.json, data/sub.json, and data/dub.json into data/all.json grouped by AniList id.
+ * Builds the combined all-schedule entries from raw, sub, and dub arrays.
+ * Always keeps raw, sub, and dub keys on every entry:
+ * - if sub is missing and raw exists, sub gets an exact copy of raw
+ * - if raw is missing and sub exists, raw gets an exact copy of sub
+ * - otherwise any missing field (including dub) stays null
  */
-export function rebuildAllSchedule() {
-    fs.mkdirSync(DATA_DIR, { recursive: true })
+export function buildAllScheduleData(entriesByType = {}) {
     const merged = new Map()
 
     for (const type of SCHEDULE_TYPES) {
-        const entries = readScheduleFile(getSchedulePath(type))
+        const entries = Array.isArray(entriesByType[type])
+            ? stripMetadata(entriesByType[type])
+            : stripMetadata(readScheduleFile(getSchedulePath(type)))
         for (const entry of entries) {
             const episodes = entry?.schedule?.[type]
             if (!entry?.id || !Array.isArray(episodes) || episodes.length === 0) continue
@@ -388,15 +395,26 @@ export function rebuildAllSchedule() {
         }
     }
 
-    const allSchedule = [...merged.entries()]
+    return [...merged.entries()]
         .sort(([idA], [idB]) => idA - idB)
         .map(([id, groups]) => {
-            const schedule = {}
-            for (const type of SCHEDULE_TYPES) {
-                if (groups[type]) schedule[type] = groups[type]
+            const raw = groups.raw ?? (groups.sub ? structuredClone(groups.sub) : null)
+            const sub = groups.sub ?? (groups.raw ? structuredClone(groups.raw) : null)
+            const dub = groups.dub ?? null
+            return {
+                id,
+                schedule: { raw, sub, dub }
             }
-            return { id, schedule }
         })
+}
+
+/**
+ * Merges data/raw.json, data/sub.json, and data/dub.json (or provided prepared arrays)
+ * into data/all.json grouped by AniList id, writing only when missing/empty or changed.
+ */
+export function rebuildAllSchedule(entriesByType = {}) {
+    fs.mkdirSync(DATA_DIR, { recursive: true })
+    const allSchedule = buildAllScheduleData(entriesByType)
 
     const updated = writeScheduleIfChanged(ALL_SCHEDULE_PATH, allSchedule)
     if (updated) {
@@ -408,10 +426,10 @@ export function rebuildAllSchedule() {
 }
 
 /**
- * Fetches data/{raw|sub|dub}.json from AnimeSchedule API v3 and writes it
- * (with { lastUpdated } at the end) only if empty or changed, then rebuilds data/all.json.
+ * Fetches and prepares schedule entries for one airType (raw | sub | dub)
+ * without modifying any file on disk yet.
  */
-export async function fetchScheduleByType(airType) {
+export async function prepareScheduleByType(airType) {
     if (!SCHEDULE_TYPES.includes(airType)) {
         throw new Error(`Unsupported schedule type: ${airType}`)
     }
@@ -569,6 +587,17 @@ export async function fetchScheduleByType(airType) {
         process.exit(1)
     }
 
+    return { label, schedulePath, schedule, notes: changes }
+}
+
+/**
+ * Fetches data/{raw|sub|dub}.json from AnimeSchedule API v3 and writes it
+ * (with { lastUpdated } at the end) only if missing/empty or changed, then updates data/all.json.
+ */
+export async function fetchScheduleByType(airType) {
+    const { label, schedulePath, schedule, notes } = await prepareScheduleByType(airType)
+    const changes = [...notes]
+
     const updated = writeScheduleIfChanged(schedulePath, schedule)
     if (updated) {
         console.log(`(${label}) Updated ${schedulePath} with ${schedule.length} anime entries and new lastUpdated timestamp.`)
@@ -577,7 +606,10 @@ export async function fetchScheduleByType(airType) {
         console.log(`(${label}) No changes for ${schedulePath}; leaving file and lastUpdated unchanged.`)
     }
 
-    rebuildAllSchedule()
+    const allUpdated = rebuildAllSchedule()
+    if (allUpdated) {
+        changes.push('(All) Updated combined schedule')
+    }
 
     return changes
 }

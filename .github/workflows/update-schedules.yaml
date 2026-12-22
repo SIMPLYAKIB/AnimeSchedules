@@ -46,13 +46,18 @@ jobs:
           git config --local user.name "GitHub Action"
 
           git rm -f --ignore-unmatch './data/last-updated.json'
-          git add './data/raw.json' './data/sub.json' './data/dub.json' './data/all.json'
+          git add -A './data'
+
+          if git diff --cached --quiet; then
+            echo "No changes in raw, sub, dub, or all schedules. Skipping commit."
+            exit 0
+          fi
 
           title="Updated Airing Schedules (Raw/Sub/Dub)"
           if [ -f changes.txt ] && [ -s changes.txt ]; then
-            git commit -m "$title" -m "$(cat changes.txt)" || exit 0
+            git commit -m "$title" -m "$(cat changes.txt)"
           else
-            git commit -m "$title" || exit 0
+            git commit -m "$title"
           fi
 
           for i in 1 2 3; do
