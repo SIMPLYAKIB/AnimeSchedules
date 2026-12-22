@@ -160,7 +160,7 @@
         },
         {
           "episode": 2885,
-          "airingAt": 1798968600
+          "airingAt": 1798966800
         },
         {
           "episode": 2886,
@@ -178,7 +178,7 @@
         },
         {
           "episode": 2885,
-          "airingAt": 1798968600
+          "airingAt": 1798966800
         },
         {
           "episode": 2886,
@@ -7396,7 +7396,7 @@
       "raw": [
         {
           "episode": 12,
-          "airingAt": 1797951600
+          "airingAt": 1797953400
         }
       ],
       "sub": [
@@ -10189,6 +10189,6 @@
     }
   },
   {
-    "lastUpdated": 1797950016
+    "lastUpdated": 1797951829
   }
 ]

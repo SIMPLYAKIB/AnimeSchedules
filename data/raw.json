@@ -78,7 +78,7 @@
         },
         {
           "episode": 2885,
-          "airingAt": 1798968600
+          "airingAt": 1798966800
         },
         {
           "episode": 2886,
@@ -3450,17 +3450,6 @@
     }
   },
   {
-    "id": 207329,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 12,
-          "airingAt": 1797951600
-        }
-      ]
-    }
-  },
-  {
     "id": 207782,
     "schedule": {
       "raw": [
@@ -4839,6 +4828,6 @@
     }
   },
   {
-    "lastUpdated": 1797950016
+    "lastUpdated": 1797951829
   }
 ]
