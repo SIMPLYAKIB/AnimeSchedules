@@ -1186,10 +1186,6 @@
       ],
       "dub": [
         {
-          "episode": 36,
-          "airingAt": 1797976800
-        },
-        {
           "episode": 37,
           "airingAt": 1798236000
         },
@@ -10148,6 +10144,6 @@
     }
   },
   {
-    "lastUpdated": 1797975218
+    "lastUpdated": 1797977027
   }
 ]
