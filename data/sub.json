@@ -664,10 +664,6 @@
     "schedule": {
       "sub": [
         {
-          "episode": 12,
-          "airingAt": 1797944100
-        },
-        {
           "episode": 13,
           "airingAt": 1799153700,
           "delayed": true
@@ -936,6 +932,6 @@
     }
   },
   {
-    "lastUpdated": 1797894242
+    "lastUpdated": 1797944630
   }
 ]
