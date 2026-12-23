@@ -104,10 +104,6 @@
     "schedule": {
       "dub": [
         {
-          "episode": 1,
-          "airingAt": 1798045200
-        },
-        {
           "episode": 2,
           "airingAt": 1798650000
         },
@@ -202,10 +198,6 @@
     "id": 159042,
     "schedule": {
       "dub": [
-        {
-          "episode": 10,
-          "airingAt": 1798045200
-        },
         {
           "episode": 11,
           "airingAt": 1798650000
@@ -581,10 +573,6 @@
     "schedule": {
       "dub": [
         {
-          "episode": 2,
-          "airingAt": 1798045200
-        },
-        {
           "episode": 3,
           "airingAt": 1798650000
         },
@@ -819,10 +807,6 @@
     "id": 206949,
     "schedule": {
       "dub": [
-        {
-          "episode": 6,
-          "airingAt": 1798045200
-        },
         {
           "episode": 7,
           "airingAt": 1798650000
@@ -1120,6 +1104,6 @@
     }
   },
   {
-    "lastUpdated": 1798041827
+    "lastUpdated": 1798045439
   }
 ]
