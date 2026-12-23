@@ -1675,7 +1675,7 @@
       "raw": [
         {
           "episode": 12,
-          "airingAt": 1798040700
+          "airingAt": 1798046100
         }
       ],
       "sub": [
@@ -4184,23 +4184,9 @@
   {
     "id": 199068,
     "schedule": {
-      "raw": [
-        {
-          "episode": 13,
-          "airingAt": 1798041600
-        }
-      ],
-      "sub": [
-        {
-          "episode": 13,
-          "airingAt": 1798041600
-        }
-      ],
+      "raw": null,
+      "sub": null,
       "dub": [
-        {
-          "episode": 11,
-          "airingAt": 1798041600
-        },
         {
           "episode": 12,
           "airingAt": 1798646400
@@ -10022,6 +10008,6 @@
     }
   },
   {
-    "lastUpdated": 1798040010
+    "lastUpdated": 1798041827
   }
 ]
