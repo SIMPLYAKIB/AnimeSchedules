@@ -1845,10 +1845,6 @@
       ],
       "dub": [
         {
-          "episode": 10,
-          "airingAt": 1798038900
-        },
-        {
           "episode": 11,
           "airingAt": 1800458100,
           "delayed": true
@@ -8019,7 +8015,7 @@
       "raw": [
         {
           "episode": 12,
-          "airingAt": 1798039800
+          "airingAt": 1798045200
         }
       ],
       "sub": [
@@ -10026,6 +10022,6 @@
     }
   },
   {
-    "lastUpdated": 1798038229
+    "lastUpdated": 1798040010
   }
 ]
