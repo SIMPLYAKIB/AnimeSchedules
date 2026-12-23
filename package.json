@@ -20,7 +20,6 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "update-raw": "node index.js update-raw",
     "update-sub": "node index.js update-sub",
     "update-dub": "node index.js update-dub",
     "update-all": "node index.js update-all",
@@ -31,7 +30,6 @@
     "schedule",
     "dub",
     "sub",
-    "raw",
     "dataset",
     "automation"
   ],

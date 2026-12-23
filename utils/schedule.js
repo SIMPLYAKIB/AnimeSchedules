@@ -20,7 +20,7 @@ import path from 'path'
 
 export const DATA_DIR = './data'
 export const ALL_SCHEDULE_PATH = path.join(DATA_DIR, 'all.json')
-export const SCHEDULE_TYPES = ['raw', 'sub', 'dub']
+export const SCHEDULE_TYPES = ['sub', 'dub']
 
 // Temporary: frozen API weeks still contain these incorrect dub episodes.
 const currentWeekOnlyDubEpisodes = [
@@ -29,7 +29,6 @@ const currentWeekOnlyDubEpisodes = [
 ]
 
 const typeLabels = {
-    raw: 'Raw',
     sub: 'Sub',
     dub: 'Dub'
 }
@@ -174,7 +173,7 @@ async function fetchAnimeScheduleAPI(opts, maxRetries = 5) {
     }
 }
 
-// Reuse anime route details across raw, sub, and dub within the same run and deduplicate in-flight requests.
+// Reuse anime route details across sub and dub within the same run and deduplicate in-flight requests.
 async function getAnimeRouteDetail(entry, token) {
     if (entry.websites) {
         return { route: entry.route, websites: entry.websites, dubEpisodeOverride: { overrideDate: entry.overrideDate } }
@@ -230,7 +229,7 @@ function formatEpisodeNode(node) {
  * Builds simplified schedule entries in the format:
  * { id, schedule: { [airType]: [{ episode, airingAt }] } }
  */
-export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = resolvedEntries.map(entry => entry.route)) {
+export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = resolvedEntries.map(entry => entry.route), sourceAirType = airType) {
     const rowsByRoute = new Map()
     const dubOverrides = airType === 'dub' ? currentWeekOnlyDubEpisodes : []
     const { startYear, startWeek } = calculateWeeksToFetch()
@@ -240,7 +239,7 @@ export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = r
 
     for (const week of weeks) {
         for (const entry of week.entries || []) {
-            if (!entry.route || (entry.airType && entry.airType !== airType)) continue
+            if (!entry.route || (entry.airType && entry.airType !== sourceAirType)) continue
             if (!rowsByRoute.has(entry.route)) rowsByRoute.set(entry.route, [])
             rowsByRoute.get(entry.route).push(entry)
         }
@@ -374,11 +373,8 @@ export function buildSchedule(airType, weeks, resolvedEntries, currentRoutes = r
 }
 
 /**
- * Builds the combined all-schedule entries from raw, sub, and dub arrays.
- * Always keeps raw, sub, and dub keys on every entry:
- * - if sub is missing and raw exists, sub gets an exact copy of raw
- * - if raw is missing and sub exists, raw gets an exact copy of sub
- * - otherwise any missing field (including dub) stays null
+ * Builds the combined all-schedule entries from sub and dub arrays.
+ * Always keeps sub and dub keys on every entry (null if missing).
  */
 export function buildAllScheduleData(entriesByType = {}) {
     const merged = new Map()
@@ -397,19 +393,17 @@ export function buildAllScheduleData(entriesByType = {}) {
 
     return [...merged.entries()]
         .sort(([idA], [idB]) => idA - idB)
-        .map(([id, groups]) => {
-            const raw = groups.raw ?? (groups.sub ? structuredClone(groups.sub) : null)
-            const sub = groups.sub ?? (groups.raw ? structuredClone(groups.raw) : null)
-            const dub = groups.dub ?? null
-            return {
-                id,
-                schedule: { raw, sub, dub }
+        .map(([id, groups]) => ({
+            id,
+            schedule: {
+                sub: groups.sub ?? null,
+                dub: groups.dub ?? null
             }
-        })
+        }))
 }
 
 /**
- * Merges data/raw.json, data/sub.json, and data/dub.json (or provided prepared arrays)
+ * Merges data/sub.json and data/dub.json (or provided prepared arrays)
  * into data/all.json grouped by AniList id, writing only when missing/empty or changed.
  */
 export function rebuildAllSchedule(entriesByType = {}) {
@@ -426,14 +420,16 @@ export function rebuildAllSchedule(entriesByType = {}) {
 }
 
 /**
- * Fetches and prepares schedule entries for one airType (raw | sub | dub)
+ * Fetches and prepares schedule entries for one airType (sub | dub)
  * without modifying any file on disk yet.
+ * Note: 'sub' pulls from AnimeSchedule's 'raw' timetable because it has accurate airing times.
  */
 export async function prepareScheduleByType(airType) {
     if (!SCHEDULE_TYPES.includes(airType)) {
         throw new Error(`Unsupported schedule type: ${airType}`)
     }
 
+    const apiAirType = airType === 'sub' ? 'raw' : airType
     const label = typeLabels[airType]
     const changes = []
     const schedulePath = getSchedulePath(airType)
@@ -455,7 +451,7 @@ export async function prepareScheduleByType(airType) {
     let airingLists = []
     const fetchedWeeks = []
 
-    console.log(`Getting ${airType} airing schedule from AnimeSchedule...`)
+    console.log(`Getting ${airType} airing schedule from AnimeSchedule (${apiAirType} timetable)...`)
 
     const { startYear, startWeek, endYear, endWeek } = calculateWeeksToFetch()
     let year = startYear
@@ -465,8 +461,8 @@ export async function prepareScheduleByType(airType) {
     }
 
     while (year < endYear || (year === endYear && week <= endWeek)) {
-        console.log(`Fetching ${airType} timetables for Year ${year}, Week ${week}...`)
-        let fetchedData = await fetchAnimeScheduleAPI({ type: 'timetables', airType, year, week, token: BEARER_TOKEN })
+        console.log(`Fetching ${apiAirType} timetables for ${airType} (Year ${year}, Week ${week})...`)
+        let fetchedData = await fetchAnimeScheduleAPI({ type: 'timetables', airType: apiAirType, year, week, token: BEARER_TOKEN })
         if (airType === 'dub' && fetchedData && (year !== startYear || week !== startWeek)) {
             fetchedData = fetchedData.filter(entry => !currentWeekOnlyDubEpisodes.some(override => override.route === entry.route && override.episode === entry.episodeNumber))
         }
@@ -485,9 +481,9 @@ export async function prepareScheduleByType(airType) {
         }
     }
 
-    // Strictly keep only entries matching the requested airType (raw / sub / dub).
+    // Strictly keep only entries matching the source API airType (raw for sub, dub for dub).
     airingLists = airingLists
-        .filter(item => !item.airType || item.airType === airType)
+        .filter(item => !item.airType || item.airType === apiAirType)
         .sort((a, b) => a.title.localeCompare(b.title))
     console.log(`Retrieved ${airingLists.length} current/future ${airType} entries across ${new Set(airingLists.map(entry => entry.route)).size} routes.`)
 
@@ -500,7 +496,7 @@ export async function prepareScheduleByType(airType) {
 
     const airing = [
         ...airingLists,
-        ...previousEntries.filter(entry => (!entry.airType || entry.airType === airType)
+        ...previousEntries.filter(entry => (!entry.airType || entry.airType === apiAirType)
             && !airingLists.some(current => current.route === entry.route))
     ]
 
@@ -580,7 +576,7 @@ export async function prepareScheduleByType(airType) {
         })
     }
 
-    const schedule = buildSchedule(airType, fetchedWeeks, resolvedEntries, airingLists.map(entry => entry.route))
+    const schedule = buildSchedule(airType, fetchedWeeks, resolvedEntries, airingLists.map(entry => entry.route), apiAirType)
 
     if (schedule.length === 0) {
         console.error(`(${label}) Error: Fetched schedule is empty, aborting to avoid overwriting ${schedulePath} with empty data.`)
@@ -591,7 +587,7 @@ export async function prepareScheduleByType(airType) {
 }
 
 /**
- * Fetches data/{raw|sub|dub}.json from AnimeSchedule API v3 and writes it
+ * Fetches data/{sub|dub}.json from AnimeSchedule API v3 and writes it
  * (with { lastUpdated } at the end) only if missing/empty or changed, then updates data/all.json.
  */
 export async function fetchScheduleByType(airType) {

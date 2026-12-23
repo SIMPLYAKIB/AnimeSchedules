@@ -2,13 +2,12 @@
 
 A clean, lightweight anime airing schedule JSON dataset created and maintained by **SIMPLYAKIB**.
 
-It provides separate **raw** (original Japanese broadcast), **sub** (English subtitled), and **dub** (English dubbed) episode schedules fetched from [AnimeSchedule.net](https://www.animeschedule.net) API v3 and mapped to [AniList](https://anilist.co) IDs.
+It provides **sub** (using AnimeSchedule's accurate Japanese broadcast/raw airing schedule) and **dub** (English dubbed) episode schedules fetched from [AnimeSchedule.net](https://www.animeschedule.net) API v3 and mapped to [AniList](https://anilist.co) IDs.
 
 ## What We Provide (`data/`)
 
-- **`data/all.json`** — Combined schedules with `raw`, `sub`, and `dub` groups merged by AniList `id`.
-- **`data/raw.json`** — Original Japanese broadcast (raw) schedules only.
-- **`data/sub.json`** — English subtitled (sub) schedules only.
+- **`data/all.json`** — Combined schedules with `sub` and `dub` fields (`null` when unavailable) merged by AniList `id`.
+- **`data/sub.json`** — Sub schedules (sourced from AnimeSchedule's raw broadcast timetable) only.
 - **`data/dub.json`** — English dubbed (dub) schedules only.
 
 Every file is checked automatically via an external scheduler triggering GitHub Actions (`workflow_dispatch`). A file is only replaced (with a fresh `{ "lastUpdated": <unix_seconds> }` entry at the end) when it is empty or when its schedule data actually changes—unchanged files keep their existing data and `lastUpdated` timestamp.
@@ -21,7 +20,6 @@ You can fetch the JSON files directly from GitHub Raw URLs:
 
 ```text
 https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/all.json
-https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/raw.json
 https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/sub.json
 https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/dub.json
 ```
@@ -67,18 +65,7 @@ Each file is an array sorted by AniList `id`, containing only `id` and a `schedu
   {
     "id": 21,
     "schedule": {
-      "raw": [
-        {
-          "episode": 1181,
-          "airingAt": 1798985760
-        }
-      ],
-      "sub": [
-        {
-          "episode": 1181,
-          "airingAt": 1798985760
-        }
-      ],
+      "sub": null,
       "dub": [
         {
           "episode": 1165,
@@ -149,15 +136,14 @@ This workflow does **not** use GitHub's built-in `cron` schedule — it only use
 
 ```bash
 pnpm install
-pnpm run update-all   # Fetch raw, sub, and dub and rebuild data/all.json
-pnpm run update-raw   # Fetch raw schedule only and rebuild data/all.json
-pnpm run update-sub   # Fetch sub schedule only and rebuild data/all.json
+pnpm run update-all   # Fetch sub (from raw timetable) and dub and rebuild data/all.json
+pnpm run update-sub   # Fetch sub schedule only (from raw timetable) and rebuild data/all.json
 pnpm run update-dub   # Fetch dub schedule only and rebuild data/all.json
-pnpm run rebuild-all  # Rebuild data/all.json from existing raw/sub/dub files
+pnpm run rebuild-all  # Rebuild data/all.json from existing sub/dub files
 ```
 
 ### Smart Rate Limiting
-The script uses `Bottleneck` to stay safely under 120 requests/minute, respects `Retry-After` and `X-RateLimit-Reset` headers with exponential backoff on HTTP `429`/`5xx` errors, and caches anime route details across `raw`, `sub`, and `dub` within each run.
+The script uses `Bottleneck` to stay safely under 120 requests/minute, respects `Retry-After` and `X-RateLimit-Reset` headers with exponential backoff on HTTP `429`/`5xx` errors, and caches anime route details across `sub` and `dub` within each run.
 
 ---
 

@@ -7,11 +7,9 @@ const DATA_DIR = path.resolve('./data')
 
 const ALLOWED_FILES = new Map([
     ['/all.json', 'all.json'],
-    ['/raw.json', 'raw.json'],
     ['/sub.json', 'sub.json'],
     ['/dub.json', 'dub.json'],
     ['/data/all.json', 'all.json'],
-    ['/data/raw.json', 'raw.json'],
     ['/data/sub.json', 'sub.json'],
     ['/data/dub.json', 'dub.json']
 ])
@@ -28,7 +26,6 @@ const server = http.createServer((req, res) => {
             repository: 'https://github.com/SIMPLYAKIB/AnimeSchedules',
             endpoints: [
                 '/data/all.json',
-                '/data/raw.json',
                 '/data/sub.json',
                 '/data/dub.json'
             ]

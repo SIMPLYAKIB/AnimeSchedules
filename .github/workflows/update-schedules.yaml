@@ -33,7 +33,7 @@ jobs:
         run: pnpm install
         timeout-minutes: 1
 
-      - name: Fetch raw, sub, and dub schedules
+      - name: Fetch sub and dub schedules
         env:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
         run: pnpm run update-all
@@ -45,15 +45,15 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
 
-          git rm -f --ignore-unmatch './data/last-updated.json'
+          git rm -f --ignore-unmatch './data/last-updated.json' './data/raw.json'
           git add -A './data'
 
           if git diff --cached --quiet; then
-            echo "No changes in raw, sub, dub, or all schedules. Skipping commit."
+            echo "No changes in sub, dub, or all schedules. Skipping commit."
             exit 0
           fi
 
-          title="Updated Airing Schedules (Raw/Sub/Dub)"
+          title="Updated Airing Schedules (Sub/Dub)"
           if [ -f changes.txt ] && [ -s changes.txt ]; then
             git commit -m "$title" -m "$(cat changes.txt)"
           else

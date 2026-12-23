@@ -1,7 +1,6 @@
 // noinspection JSUnresolvedReference,NpmUsedModulesInstalled
 
 import fs from 'fs'
-import { fetchRawSchedule } from './raw-schedule.js'
 import { fetchSubSchedule } from './sub-schedule.js'
 import { fetchDubSchedule } from './dub-schedule.js'
 import {
@@ -22,7 +21,7 @@ const changes = []
 const runAll = process.argv.includes('update-all')
 
 if (runAll) {
-    // 1. Prepare all 4 datasets first without modifying any files on disk.
+    // 1. Prepare all 3 datasets (sub, dub, all) first without modifying any files on disk.
     const prepared = {}
     for (const type of SCHEDULE_TYPES) {
         const result = await prepareScheduleByType(type)
@@ -30,12 +29,11 @@ if (runAll) {
         changes.push(...result.notes)
     }
     const preparedAll = buildAllScheduleData({
-        raw: prepared.raw.schedule,
         sub: prepared.sub.schedule,
         dub: prepared.dub.schedule
     })
 
-    // 2. Compare each of the 4 against disk (ignoring lastUpdated) and empty+rewrite only if missing or changed.
+    // 2. Compare each file against disk (ignoring lastUpdated) and empty+rewrite only if missing or changed.
     for (const type of SCHEDULE_TYPES) {
         const { label, schedulePath, schedule } = prepared[type]
         const updated = writeScheduleIfChanged(schedulePath, schedule)
@@ -55,11 +53,6 @@ if (runAll) {
         console.log(`No changes for ${ALL_SCHEDULE_PATH}; leaving file and lastUpdated unchanged.`)
     }
 } else {
-    if (process.argv.includes('update-raw')) {
-        const rawChanges = await fetchRawSchedule()
-        changes.push(...rawChanges)
-    }
-
     if (process.argv.includes('update-sub')) {
         const subChanges = await fetchSubSchedule()
         changes.push(...subChanges)
