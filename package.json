@@ -1,1 +1,41 @@
-{"name":"anischedule","version":"1.3.0","main":"index.js","type":"module","description":"A fully automated tool that fetches and organizes schedules and episode feeds for current airing anime, including dubs, subs, and hentai.","author":"RockinChaos","license":"GPL-3.0-only","repository":{"type":"git","url":"https://github.com/RockinChaos/AniSchedule.git"},"bugs":{"url":"https://github.com/RockinChaos/AniSchedule/issues"},"homepage":"https://github.com/RockinChaos/AniSchedule#readme","engines":{"node":"\u003e\u003d24"},"scripts":{"dev":"node server.js","start":"node server.js","update-raw":"node index.js update-raw","update-sub":"node index.js update-sub","update-dub":"node index.js update-dub","update-all":"node index.js update-all","rebuild-all":"node index.js rebuild-all"},"keywords":["anime","schedule","episode-feed","dub","sub","hentai","automation"],"dependencies":{"bottleneck":"^2.19.5"}}
+{
+  "name": "anime-schedules",
+  "version": "1.3.0",
+  "main": "index.js",
+  "type": "module",
+  "description": "A clean, lightweight anime airing schedule JSON dataset.",
+  "author": "SIMPLYAKIB",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SIMPLYAKIB/AnimeSchedules.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SIMPLYAKIB/AnimeSchedules/issues"
+  },
+  "homepage": "https://github.com/SIMPLYAKIB/AnimeSchedules#readme",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "update-raw": "node index.js update-raw",
+    "update-sub": "node index.js update-sub",
+    "update-dub": "node index.js update-dub",
+    "update-all": "node index.js update-all",
+    "rebuild-all": "node index.js rebuild-all"
+  },
+  "keywords": [
+    "anime",
+    "schedule",
+    "dub",
+    "sub",
+    "raw",
+    "dataset",
+    "automation"
+  ],
+  "dependencies": {
+    "bottleneck": "^2.19.5"
+  }
+}

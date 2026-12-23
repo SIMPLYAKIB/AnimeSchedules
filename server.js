@@ -10,12 +10,10 @@ const ALLOWED_FILES = new Map([
     ['/raw.json', 'raw.json'],
     ['/sub.json', 'sub.json'],
     ['/dub.json', 'dub.json'],
-    ['/last-updated.json', 'last-updated.json'],
     ['/data/all.json', 'all.json'],
     ['/data/raw.json', 'raw.json'],
     ['/data/sub.json', 'sub.json'],
-    ['/data/dub.json', 'dub.json'],
-    ['/data/last-updated.json', 'last-updated.json']
+    ['/data/dub.json', 'dub.json']
 ])
 
 const server = http.createServer((req, res) => {
@@ -25,22 +23,15 @@ const server = http.createServer((req, res) => {
     res.setHeader('Content-Type', 'application/json; charset=utf-8')
 
     if (pathname === '/' || pathname === '/data' || pathname === '/data/') {
-        let lastUpdated = {}
-        try {
-            lastUpdated = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'last-updated.json'), 'utf8'))
-        } catch {
-            lastUpdated = {}
-        }
         res.writeHead(200)
         res.end(JSON.stringify({
+            repository: 'https://github.com/SIMPLYAKIB/AnimeSchedules',
             endpoints: [
                 '/data/all.json',
                 '/data/raw.json',
                 '/data/sub.json',
-                '/data/dub.json',
-                '/data/last-updated.json'
-            ],
-            lastUpdated
+                '/data/dub.json'
+            ]
         }, null, 2))
         return
     }
