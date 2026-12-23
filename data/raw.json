@@ -451,10 +451,6 @@
     "schedule": {
       "raw": [
         {
-          "episode": 195,
-          "airingAt": 1797991200
-        },
-        {
           "episode": 196,
           "airingAt": 1798596000
         },
@@ -1464,17 +1460,6 @@
         {
           "episode": 280,
           "airingAt": 1810951200
-        }
-      ]
-    }
-  },
-  {
-    "id": 185725,
-    "schedule": {
-      "raw": [
-        {
-          "episode": 240,
-          "airingAt": 1797991200
         }
       ]
     }
@@ -4820,6 +4805,6 @@
     }
   },
   {
-    "lastUpdated": 1797980623
+    "lastUpdated": 1797991444
   }
 ]
