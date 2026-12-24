@@ -2712,12 +2712,7 @@
   {
     "id": 199594,
     "schedule": {
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1798124400
-        }
-      ],
+      "sub": null,
       "dub": [
         {
           "episode": 3,
@@ -5070,12 +5065,7 @@
   {
     "id": 213805,
     "schedule": {
-      "sub": [
-        {
-          "episode": 13,
-          "airingAt": 1798124100
-        }
-      ],
+      "sub": null,
       "dub": [
         {
           "episode": 13,
@@ -5981,6 +5971,6 @@
     }
   },
   {
-    "lastUpdated": 1798121020
+    "lastUpdated": 1798124618
   }
 ]
