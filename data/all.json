@@ -723,16 +723,21 @@
       ],
       "dub": [
         {
-          "episode": 11,
-          "airingAt": 1798637400
+          "episode": 10,
+          "airingAt": 1798637400,
+          "delayed": true
         },
         {
-          "episode": 12,
+          "episode": 11,
           "airingAt": 1799242200
         },
         {
-          "episode": 13,
+          "episode": 12,
           "airingAt": 1799847000
+        },
+        {
+          "episode": 13,
+          "airingAt": 1800451800
         }
       ]
     }
@@ -1023,12 +1028,17 @@
       "sub": null,
       "dub": [
         {
+          "episode": 10,
+          "airingAt": 1798635600,
+          "delayed": true
+        },
+        {
           "episode": 11,
-          "airingAt": 1798635600
+          "airingAt": 1799240400
         },
         {
           "episode": 12,
-          "airingAt": 1799240400
+          "airingAt": 1799845200
         }
       ]
     }
@@ -1082,9 +1092,17 @@
       ],
       "dub": [
         {
-          "episode": 11,
-          "airingAt": 1800458100,
+          "episode": 10,
+          "airingAt": 1798643700,
           "delayed": true
+        },
+        {
+          "episode": 11,
+          "airingAt": 1799248500
+        },
+        {
+          "episode": 12,
+          "airingAt": 1799853300
         }
       ]
     }
@@ -2512,12 +2530,17 @@
       "sub": null,
       "dub": [
         {
+          "episode": 11,
+          "airingAt": 1798646400,
+          "delayed": true
+        },
+        {
           "episode": 12,
-          "airingAt": 1798646400
+          "airingAt": 1799251200
         },
         {
           "episode": 13,
-          "airingAt": 1799251200
+          "airingAt": 1799856000
         }
       ]
     }
@@ -4603,12 +4626,17 @@
       "sub": null,
       "dub": [
         {
+          "episode": 10,
+          "airingAt": 1798635600,
+          "delayed": true
+        },
+        {
           "episode": 11,
-          "airingAt": 1798635600
+          "airingAt": 1799240400
         },
         {
           "episode": 12,
-          "airingAt": 1799240400
+          "airingAt": 1799845200
         }
       ]
     }
@@ -5969,6 +5997,6 @@
     }
   },
   {
-    "lastUpdated": 1798058030
+    "lastUpdated": 1798070633
   }
 ]
