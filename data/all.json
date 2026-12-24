@@ -1349,10 +1349,6 @@
       "sub": null,
       "dub": [
         {
-          "episode": 24,
-          "airingAt": 1798128000
-        },
-        {
           "episode": 25,
           "airingAt": 1798732800
         },
@@ -4025,10 +4021,6 @@
       ],
       "dub": [
         {
-          "episode": 7,
-          "airingAt": 1798128000
-        },
-        {
           "episode": 8,
           "airingAt": 1798732800
         },
@@ -5954,6 +5946,6 @@
     }
   },
   {
-    "lastUpdated": 1798126416
+    "lastUpdated": 1798128221
   }
 ]
