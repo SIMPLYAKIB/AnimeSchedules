@@ -4694,12 +4694,7 @@
   {
     "id": 212503,
     "schedule": {
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1798129500
-        }
-      ],
+      "sub": null,
       "dub": [
         {
           "episode": 10,
@@ -5946,6 +5941,222 @@
     }
   },
   {
-    "lastUpdated": 1798128221
+    "id": 221557,
+    "schedule": {
+      "sub": [
+        {
+          "episode": 1,
+          "airingAt": 1798160400
+        },
+        {
+          "episode": 2,
+          "airingAt": 1798765200
+        },
+        {
+          "episode": 3,
+          "airingAt": 1799370000
+        },
+        {
+          "episode": 4,
+          "airingAt": 1799974800
+        },
+        {
+          "episode": 5,
+          "airingAt": 1800579600
+        },
+        {
+          "episode": 6,
+          "airingAt": 1801184400
+        },
+        {
+          "episode": 7,
+          "airingAt": 1801789200
+        },
+        {
+          "episode": 8,
+          "airingAt": 1802394000
+        },
+        {
+          "episode": 9,
+          "airingAt": 1802998800
+        },
+        {
+          "episode": 10,
+          "airingAt": 1803603600
+        },
+        {
+          "episode": 11,
+          "airingAt": 1804208400
+        },
+        {
+          "episode": 12,
+          "airingAt": 1804813200
+        },
+        {
+          "episode": 13,
+          "airingAt": 1805418000
+        },
+        {
+          "episode": 14,
+          "airingAt": 1806022800
+        },
+        {
+          "episode": 15,
+          "airingAt": 1806627600
+        },
+        {
+          "episode": 16,
+          "airingAt": 1807232400
+        },
+        {
+          "episode": 17,
+          "airingAt": 1807837200
+        },
+        {
+          "episode": 18,
+          "airingAt": 1808442000
+        },
+        {
+          "episode": 19,
+          "airingAt": 1809046800
+        },
+        {
+          "episode": 20,
+          "airingAt": 1809651600
+        },
+        {
+          "episode": 21,
+          "airingAt": 1810256400
+        },
+        {
+          "episode": 22,
+          "airingAt": 1810861200
+        },
+        {
+          "episode": 23,
+          "airingAt": 1811466000
+        },
+        {
+          "episode": 24,
+          "airingAt": 1812070800
+        },
+        {
+          "episode": 25,
+          "airingAt": 1812675600
+        },
+        {
+          "episode": 26,
+          "airingAt": 1813280400
+        },
+        {
+          "episode": 27,
+          "airingAt": 1813885200
+        },
+        {
+          "episode": 28,
+          "airingAt": 1814490000
+        },
+        {
+          "episode": 29,
+          "airingAt": 1815094800
+        },
+        {
+          "episode": 30,
+          "airingAt": 1815699600
+        },
+        {
+          "episode": 31,
+          "airingAt": 1816304400
+        },
+        {
+          "episode": 32,
+          "airingAt": 1816909200
+        },
+        {
+          "episode": 33,
+          "airingAt": 1817514000
+        },
+        {
+          "episode": 34,
+          "airingAt": 1818118800
+        },
+        {
+          "episode": 35,
+          "airingAt": 1818723600
+        },
+        {
+          "episode": 36,
+          "airingAt": 1819328400
+        },
+        {
+          "episode": 37,
+          "airingAt": 1819933200
+        },
+        {
+          "episode": 38,
+          "airingAt": 1820538000
+        },
+        {
+          "episode": 39,
+          "airingAt": 1821142800
+        },
+        {
+          "episode": 40,
+          "airingAt": 1821747600
+        },
+        {
+          "episode": 41,
+          "airingAt": 1822352400
+        },
+        {
+          "episode": 42,
+          "airingAt": 1822957200
+        },
+        {
+          "episode": 43,
+          "airingAt": 1823562000
+        },
+        {
+          "episode": 44,
+          "airingAt": 1824166800
+        },
+        {
+          "episode": 45,
+          "airingAt": 1824771600
+        },
+        {
+          "episode": 46,
+          "airingAt": 1825376400
+        },
+        {
+          "episode": 47,
+          "airingAt": 1825981200
+        },
+        {
+          "episode": 48,
+          "airingAt": 1826586000
+        },
+        {
+          "episode": 49,
+          "airingAt": 1827190800
+        },
+        {
+          "episode": 50,
+          "airingAt": 1827795600
+        },
+        {
+          "episode": 51,
+          "airingAt": 1828400400
+        },
+        {
+          "episode": 52,
+          "airingAt": 1829005200
+        }
+      ],
+      "dub": null
+    }
+  },
+  {
+    "lastUpdated": 1798130011
   }
 ]
