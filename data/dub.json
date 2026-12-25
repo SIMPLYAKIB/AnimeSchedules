@@ -740,10 +740,6 @@
     "schedule": {
       "dub": [
         {
-          "episode": 10,
-          "airingAt": 1798214400
-        },
-        {
           "episode": 11,
           "airingAt": 1798819200
         },
@@ -1092,6 +1088,6 @@
     }
   },
   {
-    "lastUpdated": 1798211021
+    "lastUpdated": 1798214634
   }
 ]
