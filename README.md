@@ -10,7 +10,7 @@ It provides **sub** (using AnimeSchedule's accurate Japanese broadcast/raw airin
 - **`data/sub.json`** — Sub schedules (sourced from AnimeSchedule's raw broadcast timetable) only.
 - **`data/dub.json`** — English dubbed (dub) schedules only.
 
-Every file is checked automatically via an external scheduler triggering GitHub Actions (`workflow_dispatch`), fetching **12 weeks (3 months)** ahead from AnimeSchedule and predicting remaining upcoming episodes for tracked shows. A file is only replaced (with a fresh `{ "lastUpdated": <unix_seconds> }` entry at the end) when it is empty or when its schedule data actually changes—unchanged files keep their existing data and `lastUpdated` timestamp.
+Every file is checked automatically via an external scheduler triggering GitHub Actions (`workflow_dispatch`), fetching **4 weeks (1 month)** ahead from AnimeSchedule and predicting remaining upcoming episodes for tracked shows. A file is only replaced (with a fresh `{ "lastUpdated": <unix_seconds> }` entry at the end) when it is empty or when its schedule data actually changes—unchanged files keep their existing data and `lastUpdated` timestamp.
 
 ---
 
