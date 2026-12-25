@@ -10,7 +10,7 @@ It provides **sub** (using AnimeSchedule's accurate Japanese broadcast/raw airin
 - **`data/sub.json`** — Sub schedules (sourced from AnimeSchedule's raw broadcast timetable) only.
 - **`data/dub.json`** — English dubbed (dub) schedules only.
 
-Every file is checked automatically via an external scheduler triggering GitHub Actions (`workflow_dispatch`). A file is only replaced (with a fresh `{ "lastUpdated": <unix_seconds> }` entry at the end) when it is empty or when its schedule data actually changes—unchanged files keep their existing data and `lastUpdated` timestamp.
+Every file is checked automatically via an external scheduler triggering GitHub Actions (`workflow_dispatch`), fetching **12 weeks (3 months)** ahead from AnimeSchedule and predicting remaining upcoming episodes for tracked shows. A file is only replaced (with a fresh `{ "lastUpdated": <unix_seconds> }` entry at the end) when it is empty or when its schedule data actually changes—unchanged files keep their existing data and `lastUpdated` timestamp.
 
 ---
 
@@ -92,7 +92,7 @@ Fork `SIMPLYAKIB/AnimeSchedules` to your GitHub account. You **must** keep the `
 3. Add:
    - **`ANIMESCHEDULE_TOKEN`** *(required)* — Paste **only** your AnimeSchedule API secret (token), not the ID.
 
-### 3. Set Up an External Schedule (e.g., Every 15 Minutes)
+### 3. Set Up an External Schedule (e.g., Every 4 Hours)
 This workflow does **not** use GitHub's built-in `cron` schedule — it only uses `workflow_dispatch`, so you can trigger it reliably from an external cron service like **[cron-job.org](https://cron-job.org)** (free).
 
 #### a. Create a GitHub Token
@@ -110,7 +110,7 @@ This workflow does **not** use GitHub's built-in `cron` schedule — it only use
      https://api.github.com/repos/YOUR_USERNAME/YOUR_REPO/actions/workflows/update-schedules.yaml/dispatches
      ```
      *(Replace `YOUR_USERNAME` and `YOUR_REPO` with your own.)*
-   - **Execution schedule:** Pick **every 15 minutes** (or **your desired interval**, such as every 30 minutes, 1 hour, 4 hours, etc.).
+   - **Execution schedule:** Pick **every 4 hours** *(recommended)*, or your desired interval (such as every 1 hour, 6 hours, or once a day).
 3. **Advanced** tab:
    - **Request method:** `POST`
    - **Headers** (exact spelling, one value per line):

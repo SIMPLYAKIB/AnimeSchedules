@@ -153,7 +153,7 @@ export function getWeeksInYear(year) {
 export function calculateWeeksToFetch() {
     const { year, week } = getCurrentYearAndWeek()
     const weeksInCurrentYear = getWeeksInYear(year)
-    const totalToFetch = 6
+    const totalToFetch = 12
     const endWeekRaw = week + (totalToFetch - 1)
     if (endWeekRaw <= weeksInCurrentYear) {
         return { startYear: year, startWeek: week, endYear: year, endWeek: endWeekRaw }
