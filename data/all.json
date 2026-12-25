@@ -73,14 +73,11 @@
       "sub": [
         {
           "episode": 1758,
-          "airingAt": 1798768500
+          "airingAt": 1799373300,
+          "delayed": true
         },
         {
           "episode": 1759,
-          "airingAt": 1799373300
-        },
-        {
-          "episode": 1760,
           "airingAt": 1799978100
         }
       ],
@@ -613,12 +610,21 @@
     "schedule": {
       "sub": [
         {
-          "episode": 384,
-          "airingAt": 1799966400
+          "episode": 383,
+          "airingAt": 1799188500,
+          "delayed": true
         },
         {
-          "episode": 383,
-          "delayedIndefinitely": true
+          "episode": 384,
+          "airingAt": 1799361300
+        },
+        {
+          "episode": 385,
+          "airingAt": 1799706900
+        },
+        {
+          "episode": 386,
+          "airingAt": 1799966100
         }
       ],
       "dub": [
@@ -6100,6 +6106,6 @@
     }
   },
   {
-    "lastUpdated": 1798200220
+    "lastUpdated": 1798202008
   }
 ]
