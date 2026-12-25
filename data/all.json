@@ -182,10 +182,6 @@
     "schedule": {
       "sub": [
         {
-          "episode": 544,
-          "airingAt": 1798230000
-        },
-        {
           "episode": 545,
           "airingAt": 1798834800
         },
@@ -2149,8 +2145,13 @@
       "sub": null,
       "dub": [
         {
+          "episode": 11,
+          "airingAt": 1798815600,
+          "delayed": true
+        },
+        {
           "episode": 12,
-          "airingAt": 1798815600
+          "airingAt": 1799420400
         }
       ]
     }
@@ -3546,12 +3547,17 @@
       "sub": null,
       "dub": [
         {
+          "episode": 10,
+          "airingAt": 1798819200,
+          "delayed": true
+        },
+        {
           "episode": 11,
-          "airingAt": 1798819200
+          "airingAt": 1799424000
         },
         {
           "episode": 12,
-          "airingAt": 1799424000
+          "airingAt": 1800028800
         }
       ]
     }
@@ -6064,6 +6070,6 @@
     }
   },
   {
-    "lastUpdated": 1798218222
+    "lastUpdated": 1798230805
   }
 ]
