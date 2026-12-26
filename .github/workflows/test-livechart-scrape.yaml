@@ -1,0 +1,94 @@
+name: Test LiveChart Scrape (datav2)
+
+on:
+  workflow_dispatch:
+    inputs:
+      months_back:
+        description: 'How many months back to include'
+        required: false
+        default: '3'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-livechart-scrape
+  cancel-in-progress: false
+
+jobs:
+  test-livechart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install scraper dependencies
+        timeout-minutes: 5
+        run: |
+          python -m pip install --upgrade pip
+          pip install curl_cffi beautifulsoup4 lxml requests patchright
+          patchright install chromium || true
+          patchright install-deps chromium || true
+          sudo apt-get update -y && sudo apt-get install -y xvfb || true
+
+      - name: Start FlareSolverr container
+        timeout-minutes: 3
+        run: |
+          docker run -d \
+            --name flaresolverr \
+            -p 8191:8191 \
+            -e LOG_LEVEL=info \
+            flaresolverr/flaresolverr:latest || true
+          for i in $(seq 1 20); do
+            if curl -sf http://127.0.0.1:8191/ >/dev/null 2>&1; then
+              echo "FlareSolverr is ready."
+              break
+            fi
+            sleep 2
+          done
+
+      - name: Run LiveChart test scraper
+        env:
+          MONTHS_BACK: ${{ inputs.months_back || '3' }}
+          FLARESOLVERR_URL: http://127.0.0.1:8191/v1
+        timeout-minutes: 10
+        run: xvfb-run -a python scripts/livechart-test.py
+
+      - name: Stop FlareSolverr container
+        if: always()
+        run: docker rm -f flaresolverr || true
+
+      - name: Upload datav2 artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: datav2-livechart-test
+          path: datav2/
+          if-no-files-found: warn
+
+      - name: Commit and push datav2 test results
+        timeout-minutes: 1
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+
+          git add -A './datav2'
+          if git diff --cached --quiet; then
+            echo "No changes in datav2. Skipping commit."
+            exit 0
+          fi
+
+          git commit -m "Test LiveChart scrape (datav2)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            echo "Push attempt $i failed, retrying in 5s..."
+            sleep 5
+          done
