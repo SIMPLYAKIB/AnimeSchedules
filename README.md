@@ -1,5 +1,12 @@
 # AnimeSchedules
 
+> [!WARNING]
+> # 🚧 UNDER MAINTENANCE 🚧
+> **This repository is currently under maintenance.** Some features, files, or APIs may be temporarily broken or unavailable. Please check back later.
+
+![Maintenance](https://img.shields.io/badge/Status-Under%20Maintenance-orange?style=for-the-badge&logo=github)
+
+
 A clean, lightweight anime airing schedule JSON dataset created and maintained by **SIMPLYAKIB**.
 
 It provides **sub** (using AnimeSchedule's accurate Japanese broadcast/raw airing schedule) and **dub** (English dubbed) episode schedules fetched from [AnimeSchedule.net](https://www.animeschedule.net) API v3 and mapped to [AniList](https://anilist.co) IDs.
