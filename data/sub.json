@@ -1582,17 +1582,6 @@
     }
   },
   {
-    "id": 191656,
-    "schedule": {
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1798299000
-        }
-      ]
-    }
-  },
-  {
     "id": 194030,
     "schedule": {
       "sub": [
@@ -1673,17 +1662,6 @@
         {
           "episode": 1,
           "airingAt": 1798718400
-        }
-      ]
-    }
-  },
-  {
-    "id": 195604,
-    "schedule": {
-      "sub": [
-        {
-          "episode": 13,
-          "airingAt": 1798294800
         }
       ]
     }
@@ -1827,17 +1805,6 @@
         {
           "episode": 13,
           "airingAt": 1806849000
-        }
-      ]
-    }
-  },
-  {
-    "id": 199007,
-    "schedule": {
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1798295400
         }
       ]
     }
@@ -2439,17 +2406,6 @@
         {
           "episode": 12,
           "airingAt": 1800014400
-        }
-      ]
-    }
-  },
-  {
-    "id": 203473,
-    "schedule": {
-      "sub": [
-        {
-          "episode": 12,
-          "airingAt": 1798296300
         }
       ]
     }
@@ -4832,6 +4788,6 @@
     }
   },
   {
-    "lastUpdated": 1798286619
+    "lastUpdated": 1798301018
   }
 ]
