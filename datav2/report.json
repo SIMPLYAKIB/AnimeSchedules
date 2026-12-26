@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-26T10:00:29.430777+00:00",
+  "monthsBack": 3,
+  "cutoffIso": "2026-09-27T10:00:29+00:00",
+  "seasonSlugs": [
+    "summer-2026",
+    "fall-2026",
+    "winter-2027"
+  ],
+  "pages": [
+    {
+      "url": "https://www.livechart.me/timetable",
+      "kind": "timetable",
+      "parsedCount": 73,
+      "solver": "curl_cffi",
+      "status": 200,
+      "htmlLength": 392575,
+      "attempts": [
+        {
+          "solver": "curl_cffi",
+          "ok": true,
+          "status": 200,
+          "htmlLength": 392575,
+          "error": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.livechart.me/schedule",
+      "kind": "timetable",
+      "parsedCount": 73,
+      "solver": "curl_cffi",
+      "status": 200,
+      "htmlLength": 392560,
+      "attempts": [
+        {
+          "solver": "curl_cffi",
+          "ok": true,
+          "status": 200,
+          "htmlLength": 392560,
+          "error": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.livechart.me/feeds/episodes",
+      "kind": "rss",
+      "parsedCount": 19,
+      "solver": "curl_cffi",
+      "status": 200,
+      "htmlLength": 12432,
+      "attempts": [
+        {
+          "solver": "curl_cffi",
+          "ok": true,
+          "status": 200,
+          "htmlLength": 12432,
+          "error": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.livechart.me/summer-2026/tv",
+      "kind": "season",
+      "parsedCount": 0,
+      "solver": "curl_cffi",
+      "status": 200,
+      "htmlLength": 870639,
+      "attempts": [
+        {
+          "solver": "curl_cffi",
+          "ok": true,
+          "status": 200,
+          "htmlLength": 870639,
+          "error": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.livechart.me/fall-2026/tv",
+      "kind": "season",
+      "parsedCount": 0,
+      "solver": "curl_cffi",
+      "status": 200,
+      "htmlLength": 858443,
+      "attempts": [
+        {
+          "solver": "curl_cffi",
+          "ok": true,
+          "status": 200,
+          "htmlLength": 858443,
+          "error": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.livechart.me/winter-2027/tv",
+      "kind": "season",
+      "parsedCount": 0,
+      "solver": "curl_cffi",
+      "status": 200,
+      "htmlLength": 784408,
+      "attempts": [
+        {
+          "solver": "curl_cffi",
+          "ok": true,
+          "status": 200,
+          "htmlLength": 784408,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "totalParsedEntries": 165,
+    "dedupedEntriesSinceCutoff": 92,
+    "resolvedWithTimestamp": 0,
+    "subAnimeCount": 0,
+    "dubAnimeCount": 0,
+    "allAnimeCount": 0,
+    "titleLookupsPerformed": 85,
+    "pagesSucceeded": 6,
+    "pagesTotal": 6
+  }
+}
