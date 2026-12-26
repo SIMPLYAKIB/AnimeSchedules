@@ -132,10 +132,6 @@
     "schedule": {
       "sub": [
         {
-          "episode": 756,
-          "airingAt": 1798241400
-        },
-        {
           "episode": 757,
           "airingAt": 1798846200
         },
@@ -582,10 +578,6 @@
     "id": 142274,
     "schedule": {
       "sub": [
-        {
-          "episode": 248,
-          "airingAt": 1798237800
-        },
         {
           "episode": 249,
           "airingAt": 1798842600
@@ -3568,10 +3560,6 @@
     "schedule": {
       "sub": [
         {
-          "episode": 26,
-          "airingAt": 1798241400
-        },
-        {
           "episode": 27,
           "airingAt": 1798846200
         },
@@ -3999,17 +3987,6 @@
         {
           "episode": 30,
           "airingAt": 1799978400
-        }
-      ]
-    }
-  },
-  {
-    "id": 214703,
-    "schedule": {
-      "sub": [
-        {
-          "episode": 14,
-          "airingAt": 1798239600
         }
       ]
     }
@@ -4918,6 +4895,6 @@
     }
   },
   {
-    "lastUpdated": 1798230805
+    "lastUpdated": 1798243419
   }
 ]
