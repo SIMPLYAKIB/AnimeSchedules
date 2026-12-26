@@ -167,17 +167,25 @@ def parse_timestamp(raw: str | int | None) -> int | None:
 def parse_episode_number(text: str | None) -> int | None:
     if not text:
         return None
+    # Match "EP13", "Episode 13", "EP23–24" (uses first episode), or RSS "#1225"
     match = re.search(r"\b(?:ep(?:isode)?\.?\s*#?\s*)(\d+)\b", text, re.IGNORECASE)
     if match:
         return int(match.group(1))
+    hash_match = re.search(r"(?:^|\s)#(\d+)(?:\b|$)", text)
+    if hash_match:
+        return int(hash_match.group(1))
     return None
 
 
-def detect_air_type(text: str | None) -> str:
+def detect_air_types(text: str | None) -> list[str]:
     lower = (text or "").lower()
-    if re.search(r"\b(english\s+dub|dubbed|dub)\b", lower):
-        return "dub"
-    return "sub"
+    has_dub = bool(re.search(r"\b(english\s+dub|dubbed|dub)\b", lower))
+    has_sub = bool(re.search(r"\b(subtitled|sub)\b", lower))
+    if has_dub and has_sub:
+        return ["sub", "dub"]
+    if has_dub:
+        return ["dub"]
+    return ["sub"]
 
 
 def extract_external_ids(container) -> tuple[int | None, int | None]:
@@ -196,37 +204,27 @@ def extract_external_ids(container) -> tuple[int | None, int | None]:
     return anilist_id, mal_id
 
 
-def parse_timetable_html(html: str, source_url: str) -> list[dict]:
-    soup = BeautifulSoup(html, "lxml")
-    entries = []
-    selectors = [
-        ".lc-timetable-anime-block",
-        "[data-schedule-anime-id]",
-        ".timetable-anime-block",
-    ]
-    blocks = []
-    for sel in selectors:
-        found = soup.select(sel)
-        if found:
-            blocks = found
-            break
+def parse_timetable_block(block, inherited_ts: int | None, source_url: str) -> list[dict]:
+    link = block.select_one("a.lc-timetable-anime-block__title, a[href*='/anime/']")
+    if not link:
+        return []
+    href = link.get("href", "")
+    id_attr = block.get("data-anime-item-id")
+    id_match = re.search(r"/anime/(\d+)", href)
+    lc_id = int(id_attr) if (id_attr and str(id_attr).isdigit()) else (int(id_match.group(1)) if id_match else None)
 
-    for block in blocks:
-        link = block.select_one("a[href*='/anime/']")
-        if not link:
-            continue
-        href = link.get("href", "")
-        id_match = re.search(r"/anime/(\d+)", href)
-        lc_id = int(id_match.group(1)) if id_match else None
-        title = (
-            (block.select_one(".lc-tt-anime-title, .main-title, h3, h4") or link)
-            .get_text(" ", strip=True)
-        )
-        if not title:
-            continue
+    title = (
+        link.get_text(" ", strip=True)
+        or block.get("data-anime-item-english-title")
+        or block.get("data-anime-item-romanized-native-title")
+        or ""
+    ).strip()
+    if not title:
+        return []
 
+    ts = inherited_ts
+    if ts is None:
         time_el = block.select_one("time[datetime], [data-timestamp], [data-airing-at]")
-        ts = None
         if time_el:
             ts = parse_timestamp(
                 time_el.get("datetime")
@@ -234,63 +232,113 @@ def parse_timetable_html(html: str, source_url: str) -> list[dict]:
                 or time_el.get("data-airing-at")
             )
 
-        text_all = block.get_text(" ", strip=True)
-        ep = parse_episode_number(text_all)
-        air_type = detect_air_type(text_all)
-        anilist_id, mal_id = extract_external_ids(block)
+    label_el = block.select_one(".lc-timetable-anime-block__label")
+    label_text = label_el.get_text(" ", strip=True) if label_el else block.get_text(" ", strip=True)
+    ep = parse_episode_number(label_text)
+    air_types = detect_air_types(label_text)
+    anilist_id, mal_id = extract_external_ids(block)
 
-        entries.append({
+    results = []
+    for air_type in air_types:
+        results.append({
             "livechartId": lc_id,
             "title": title,
             "url": urllib.parse.urljoin(BASE_URL, href),
             "episode": ep,
             "airingAt": ts,
             "airType": air_type,
+            "label": label_text,
             "anilistId": anilist_id,
             "malId": mal_id,
             "source": source_url,
         })
+    return results
+
+
+def parse_timetable_html(html: str, source_url: str) -> list[dict]:
+    soup = BeautifulSoup(html, "lxml")
+    entries = []
+
+    # Real LiveChart timetable places data-timestamp on the parent timeslot container.
+    timeslots = soup.select("[data-timetable-day-target='timeslot']")
+    if timeslots:
+        for slot in timeslots:
+            slot_ts = parse_timestamp(slot.get("data-timestamp"))
+            if slot_ts is None:
+                time_el = slot.select_one("time[datetime], time[data-timestamp]")
+                if time_el:
+                    slot_ts = parse_timestamp(time_el.get("datetime") or time_el.get("data-timestamp"))
+            for block in slot.select(".lc-timetable-anime-block"):
+                entries.extend(parse_timetable_block(block, slot_ts, source_url))
+        return entries
+
+    # Fallback if layout omits the timeslot wrapper.
+    for block in soup.select(".lc-timetable-anime-block, [data-schedule-anime-id], .timetable-anime-block"):
+        parent_ts = None
+        parent_slot = block.find_parent(attrs={"data-timestamp": True})
+        if parent_slot:
+            parent_ts = parse_timestamp(parent_slot.get("data-timestamp"))
+        entries.extend(parse_timetable_block(block, parent_ts, source_url))
     return entries
 
 
 def parse_season_html(html: str, source_url: str) -> list[dict]:
     soup = BeautifulSoup(html, "lxml")
     entries = []
-    cards = soup.select("article.anime, .anime-card, [data-anime-card-id]")
+    cards = soup.select("article.lc-anime-details-card, article[data-anime-id], article.anime, .anime-card")
     for card in cards:
-        link = card.select_one("h3.main-title a, a[href*='/anime/']")
+        link = card.select_one("a.lc-anime-details-card__title, h3.main-title a, a[href*='/anime/']")
         if not link:
             continue
         href = link.get("href", "")
+        id_attr = card.get("data-anime-id") or card.get("data-anime-item-id")
         id_match = re.search(r"/anime/(\d+)", href)
-        lc_id = int(id_match.group(1)) if id_match else None
-        title = link.get_text(" ", strip=True)
+        lc_id = int(id_attr) if (id_attr and str(id_attr).isdigit()) else (int(id_match.group(1)) if id_match else None)
+
+        title = (
+            link.get_text(" ", strip=True)
+            or card.get("data-anime-item-english-title")
+            or card.get("data-anime-item-romanized-native-title")
+            or ""
+        ).strip()
         if not title:
             continue
 
+        # Prefer upcoming episode countdown timestamp; fall back to season premiere timestamp.
         ts = None
-        time_el = card.select_one("[data-timestamp], time[datetime], .episode-countdown[data-timestamp]")
-        if time_el:
-            ts = parse_timestamp(
-                time_el.get("data-timestamp") or time_el.get("datetime")
-            )
+        ep = None
+        label_text = ""
+        countdown_el = card.select_one("time[data-timestamp]")
+        if countdown_el:
+            ts = parse_timestamp(countdown_el.get("data-timestamp"))
+            parent_a = countdown_el.find_parent("a")
+            if parent_a:
+                label_text = parent_a.get_text(" ", strip=True)
+                ep = parse_episode_number(label_text)
 
-        text_all = card.get_text(" ", strip=True)
-        ep = parse_episode_number(text_all)
-        air_type = detect_air_type(text_all)
+        if ts is None:
+            premiere_val = card.get("data-anime-item-premiere-value")
+            if premiere_val:
+                ts = parse_timestamp(premiere_val)
+                if ep is None:
+                    ep = 1
+
+        air_types = detect_air_types(label_text)
         anilist_id, mal_id = extract_external_ids(card)
 
-        entries.append({
-            "livechartId": lc_id,
-            "title": title,
-            "url": urllib.parse.urljoin(BASE_URL, href),
-            "episode": ep,
-            "airingAt": ts,
-            "airType": air_type,
-            "anilistId": anilist_id,
-            "malId": mal_id,
-            "source": source_url,
-        })
+        for air_type in air_types:
+            entries.append({
+                "livechartId": lc_id,
+                "title": title,
+                "url": urllib.parse.urljoin(BASE_URL, href),
+                "episode": ep,
+                "airingAt": ts,
+                "airType": air_type,
+                "label": label_text or None,
+                "anilistId": anilist_id,
+                "malId": mal_id,
+                "source": source_url,
+            })
     return entries
 
 
@@ -322,26 +370,28 @@ def parse_rss_xml(xml_text: str, source_url: str) -> list[dict]:
         id_match = re.search(r"/anime/(\d+)", link)
         lc_id = int(id_match.group(1)) if id_match else None
 
-        # RSS titles look like "Show Title Episode 5" or "Show Title - EP 5"
+        # LiveChart RSS titles look like "Meitantei Conan #1225" or "Show Title EP 5"
         ep = parse_episode_number(raw_title) or parse_episode_number(description)
         clean_title = re.sub(
-            r"\s*[-–]?\s*(?:ep(?:isode)?\.?\s*#?\s*\d+).*$",
+            r"\s*(?:[-–]?\s*(?:ep(?:isode)?\.?\s*#?\s*\d+)|#\d+).*$",
             "",
             raw_title,
             flags=re.IGNORECASE,
         ).strip() or raw_title
 
-        entries.append({
-            "livechartId": lc_id,
-            "title": clean_title,
-            "url": link,
-            "episode": ep,
-            "airingAt": parse_timestamp(pub_date),
-            "airType": detect_air_type(f"{raw_title} {description}"),
-            "anilistId": None,
-            "malId": None,
-            "source": source_url,
-        })
+        for air_type in detect_air_types(f"{raw_title} {description}"):
+            entries.append({
+                "livechartId": lc_id,
+                "title": clean_title,
+                "url": link,
+                "episode": ep,
+                "airingAt": parse_timestamp(pub_date),
+                "airType": air_type,
+                "label": raw_title,
+                "anilistId": None,
+                "malId": None,
+                "source": source_url,
+            })
     return entries
 
 
@@ -407,18 +457,57 @@ def resolve_anilist_id_by_title(title: str, cache: dict[str, int | None]) -> int
     return None
 
 
+def resolve_anilist_id_by_mal(mal_id: int, cache: dict[int, int | None]) -> int | None:
+    if mal_id in cache:
+        return cache[mal_id]
+    query = """
+    query($idMal: Int) {
+      Media(idMal: $idMal, type: ANIME) {
+        id
+      }
+    }
+    """
+    try:
+        resp = requests.post(
+            ANILIST_GQL_URL,
+            json={"query": query, "variables": {"idMal": mal_id}},
+            timeout=15,
+        )
+        if resp.status_code == 429:
+            wait = int(resp.headers.get("Retry-After", "30")) + 1
+            time.sleep(min(wait, 60))
+            resp = requests.post(
+                ANILIST_GQL_URL,
+                json={"query": query, "variables": {"idMal": mal_id}},
+                timeout=15,
+            )
+        if resp.ok:
+            media = (resp.json().get("data") or {}).get("Media")
+            aid = int(media["id"]) if media and media.get("id") else None
+            cache[mal_id] = aid
+            time.sleep(0.7)
+            return aid
+    except Exception:
+        pass
+    cache[mal_id] = None
+    return None
+
+
 def main() -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     min_ts = cutoff_unix(MONTHS_BACK)
     slugs = season_slugs_for_range(MONTHS_BACK)
 
-    targets = [
-        {"url": f"{BASE_URL}/timetable", "kind": "timetable"},
-        {"url": f"{BASE_URL}/schedule", "kind": "timetable"},
-        {"url": f"{BASE_URL}/feeds/episodes", "kind": "rss"},
-    ]
+    # Fetch season pages first so direct livechartId -> AniList/MAL mappings are ready
+    # before timetable and RSS entries are processed. Avoid duplicate /schedule fetch
+    # since /timetable redirects directly to /schedule?layout=timetable.
+    targets = []
     for slug in slugs:
         targets.append({"url": f"{BASE_URL}/{slug}/tv", "kind": "season"})
+    targets.extend([
+        {"url": f"{BASE_URL}/schedule?layout=timetable", "kind": "timetable"},
+        {"url": f"{BASE_URL}/feeds/episodes", "kind": "rss"},
+    ])
 
     report = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -430,6 +519,9 @@ def main() -> None:
     }
 
     all_entries = []
+    lc_id_to_anilist: dict[int, int] = {}
+    lc_id_to_mal: dict[int, int] = {}
+
     for target in targets:
         url = target["url"]
         kind = target["kind"]
@@ -445,11 +537,29 @@ def main() -> None:
                 parsed = parse_season_html(content, url)
             entry_report["parsedCount"] = len(parsed)
             print(f"  -> OK via {entry_report['solver']} ({len(parsed)} entries)")
+            for item in parsed:
+                lc_id = item.get("livechartId")
+                if lc_id is not None:
+                    if item.get("anilistId") is not None:
+                        lc_id_to_anilist[lc_id] = item["anilistId"]
+                    if item.get("malId") is not None:
+                        lc_id_to_mal[lc_id] = item["malId"]
             all_entries.extend(parsed)
         else:
-            print(f"  -> FAILED on all solvers")
+            print("  -> FAILED on all solvers")
         report["pages"].append(entry_report)
         time.sleep(1.0)
+
+    # Share direct ID mappings learned from season pages with timetable and RSS entries.
+    direct_mapped_count = 0
+    for item in all_entries:
+        lc_id = item.get("livechartId")
+        if lc_id is not None:
+            if item.get("anilistId") is None and lc_id in lc_id_to_anilist:
+                item["anilistId"] = lc_id_to_anilist[lc_id]
+                direct_mapped_count += 1
+            if item.get("malId") is None and lc_id in lc_id_to_mal:
+                item["malId"] = lc_id_to_mal[lc_id]
 
     # Filter to entries from `months_back` ago onward (keep entries missing airingAt in raw output only).
     deduped = {}
@@ -466,16 +576,25 @@ def main() -> None:
         key=lambda x: (x["airingAt"] is None, x["airingAt"] or 0, x["title"].lower()),
     )
 
-    # Resolve AniList IDs (direct link if found, otherwise AniList GraphQL search capped for test safety).
+    # Resolve AniList IDs (direct link / season map first, then MAL ID, then GraphQL title search).
+    mal_cache: dict[int, int | None] = {}
     title_cache: dict[str, int | None] = {}
     resolved_count = 0
     sub_map: dict[int, list[dict]] = {}
     dub_map: dict[int, list[dict]] = {}
 
+    mal_lookups = 0
     unique_titles_resolved = 0
     MAX_TITLE_LOOKUPS = 200
     for item in raw_list:
         aid = item.get("anilistId")
+        if aid is None and item.get("malId") is not None and mal_lookups < MAX_TITLE_LOOKUPS:
+            mid = item["malId"]
+            if mid not in mal_cache:
+                mal_lookups += 1
+            aid = resolve_anilist_id_by_mal(mid, mal_cache)
+            if aid is not None:
+                item["anilistId"] = aid
         if aid is None and unique_titles_resolved < MAX_TITLE_LOOKUPS:
             key = item["title"].strip().lower()
             if key not in title_cache:
@@ -519,10 +638,14 @@ def main() -> None:
     report["summary"] = {
         "totalParsedEntries": len(all_entries),
         "dedupedEntriesSinceCutoff": len(raw_list),
+        "directAnilistIdsInSeasonMap": len(lc_id_to_anilist),
+        "directMalIdsInSeasonMap": len(lc_id_to_mal),
+        "entriesBackfilledFromSeasonMap": direct_mapped_count,
         "resolvedWithTimestamp": resolved_count,
         "subAnimeCount": len(sub_out),
         "dubAnimeCount": len(dub_out),
         "allAnimeCount": len(all_out),
+        "malLookupsPerformed": mal_lookups,
         "titleLookupsPerformed": unique_titles_resolved,
         "pagesSucceeded": sum(1 for p in report["pages"] if p.get("solver")),
         "pagesTotal": len(report["pages"]),
