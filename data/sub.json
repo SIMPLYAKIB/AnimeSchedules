@@ -2638,11 +2638,11 @@
       "sub": [
         {
           "episode": 1,
-          "airingAt": 1799334000
+          "airingAt": 1799074800
         },
         {
           "episode": 2,
-          "airingAt": 1799938800
+          "airingAt": 1799679600
         }
       ]
     }
@@ -4788,6 +4788,6 @@
     }
   },
   {
-    "lastUpdated": 1798301018
+    "lastUpdated": 1798315426
   }
 ]
