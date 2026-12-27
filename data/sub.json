@@ -467,7 +467,7 @@
   },
   {
     "AniListId": 168102,
-    "MyAnimeListId": 62748,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 1,
@@ -2387,7 +2387,7 @@
   },
   {
     "AniListId": 203116,
-    "MyAnimeListId": 63038,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 1,
@@ -3897,7 +3897,7 @@
   },
   {
     "AniListId": 211258,
-    "MyAnimeListId": 63998,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 1,
@@ -5201,7 +5201,7 @@
   },
   {
     "AniListId": 216858,
-    "MyAnimeListId": 65223,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 1,
@@ -5255,7 +5255,7 @@
   },
   {
     "AniListId": 216860,
-    "MyAnimeListId": 63823,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 14,
@@ -5467,7 +5467,7 @@
   },
   {
     "AniListId": 217433,
-    "MyAnimeListId": 65078,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 1,
@@ -5609,7 +5609,7 @@
   },
   {
     "AniListId": 218008,
-    "MyAnimeListId": 64502,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 21,
@@ -6037,7 +6037,7 @@
   },
   {
     "AniListId": 220004,
-    "MyAnimeListId": 64744,
+    "MyAnimeListId": null,
     "Sub": [
       {
         "Episode": 1,
@@ -6204,6 +6204,6 @@
     ]
   },
   {
-    "LastUpdated": 1798395836
+    "LastUpdated": 1798401784
   }
 ]

@@ -32,14 +32,6 @@
     "MyAnimeListId": 50250,
     "Dub": [
       {
-        "Episode": 37,
-        "AiringAt": 1798236000
-      },
-      {
-        "Episode": 38,
-        "AiringAt": 1798390800
-      },
-      {
         "Episode": 39,
         "AiringAt": 1798563600
       },
@@ -92,10 +84,6 @@
       {
         "Episode": 12,
         "AiringAt": 1799847000
-      },
-      {
-        "Episode": 13,
-        "AiringAt": 1800451800
       }
     ]
   },
@@ -114,82 +102,6 @@
       {
         "Episode": 4,
         "AiringAt": 1799859600
-      },
-      {
-        "Episode": 5,
-        "AiringAt": 1800464400
-      },
-      {
-        "Episode": 6,
-        "AiringAt": 1801069200
-      },
-      {
-        "Episode": 7,
-        "AiringAt": 1801674000
-      },
-      {
-        "Episode": 8,
-        "AiringAt": 1802278800
-      },
-      {
-        "Episode": 9,
-        "AiringAt": 1802883600
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1803488400
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1804093200
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1804698000
-      },
-      {
-        "Episode": 13,
-        "AiringAt": 1805302800
-      },
-      {
-        "Episode": 14,
-        "AiringAt": 1805907600
-      },
-      {
-        "Episode": 15,
-        "AiringAt": 1806512400
-      },
-      {
-        "Episode": 16,
-        "AiringAt": 1807117200
-      },
-      {
-        "Episode": 17,
-        "AiringAt": 1807722000
-      },
-      {
-        "Episode": 18,
-        "AiringAt": 1808326800
-      },
-      {
-        "Episode": 19,
-        "AiringAt": 1808931600
-      },
-      {
-        "Episode": 20,
-        "AiringAt": 1809536400
-      },
-      {
-        "Episode": 21,
-        "AiringAt": 1810141200
-      },
-      {
-        "Episode": 22,
-        "AiringAt": 1810746000
-      },
-      {
-        "Episode": 23,
-        "AiringAt": 1811350800
       }
     ]
   },
@@ -266,10 +178,6 @@
     "MyAnimeListId": 60153,
     "Dub": [
       {
-        "Episode": 38,
-        "AiringAt": 1798250400
-      },
-      {
         "Episode": 39,
         "AiringAt": 1798855200
       },
@@ -289,17 +197,7 @@
     "Dub": [
       {
         "Episode": 12,
-        "AiringAt": 1798383600
-      }
-    ]
-  },
-  {
-    "AniListId": 186541,
-    "MyAnimeListId": 60948,
-    "Dub": [
-      {
-        "Episode": 13,
-        "AiringAt": 1798380000
+        "AiringAt": 1798988400
       }
     ]
   },
@@ -307,10 +205,6 @@
     "AniListId": 187331,
     "MyAnimeListId": 61142,
     "Dub": [
-      {
-        "Episode": 5,
-        "AiringAt": 1798250400
-      },
       {
         "Episode": 6,
         "AiringAt": 1798855200
@@ -322,32 +216,6 @@
       {
         "Episode": 8,
         "AiringAt": 1800064800
-      },
-      {
-        "Episode": 9,
-        "AiringAt": 1800669600
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1801274400
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1801879200
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1802484000
-      }
-    ]
-  },
-  {
-    "AniListId": 189123,
-    "MyAnimeListId": 61323,
-    "Dub": [
-      {
-        "Episode": 12,
-        "AiringAt": 1798358400
       }
     ]
   },
@@ -355,10 +223,6 @@
     "AniListId": 191656,
     "MyAnimeListId": 61578,
     "Dub": [
-      {
-        "Episode": 9,
-        "AiringAt": 1798308000
-      },
       {
         "Episode": 10,
         "AiringAt": 1798912800
@@ -377,10 +241,6 @@
     "AniListId": 191788,
     "MyAnimeListId": 61603,
     "Dub": [
-      {
-        "Episode": 10,
-        "AiringAt": 1798362000
-      },
       {
         "Episode": 11,
         "AiringAt": 1798966800
@@ -411,15 +271,15 @@
     "Dub": [
       {
         "Episode": 11,
-        "AiringAt": 1798297200
-      },
-      {
-        "Episode": 12,
         "AiringAt": 1798902000
       },
       {
-        "Episode": 13,
+        "Episode": 12,
         "AiringAt": 1799506800
+      },
+      {
+        "Episode": 13,
+        "AiringAt": 1800111600
       }
     ]
   },
@@ -438,66 +298,6 @@
       {
         "Episode": 9,
         "AiringAt": 1799769600
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1800374400
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1800979200
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1801584000
-      },
-      {
-        "Episode": 13,
-        "AiringAt": 1802188800
-      },
-      {
-        "Episode": 14,
-        "AiringAt": 1802793600
-      },
-      {
-        "Episode": 15,
-        "AiringAt": 1803398400
-      },
-      {
-        "Episode": 16,
-        "AiringAt": 1804003200
-      },
-      {
-        "Episode": 17,
-        "AiringAt": 1804608000
-      },
-      {
-        "Episode": 18,
-        "AiringAt": 1805212800
-      },
-      {
-        "Episode": 19,
-        "AiringAt": 1805817600
-      },
-      {
-        "Episode": 20,
-        "AiringAt": 1806422400
-      },
-      {
-        "Episode": 21,
-        "AiringAt": 1807027200
-      },
-      {
-        "Episode": 22,
-        "AiringAt": 1807632000
-      },
-      {
-        "Episode": 23,
-        "AiringAt": 1808236800
-      },
-      {
-        "Episode": 24,
-        "AiringAt": 1808841600
       }
     ]
   },
@@ -512,16 +312,6 @@
       {
         "Episode": 2,
         "AiringAt": 1799848800
-      }
-    ]
-  },
-  {
-    "AniListId": 199007,
-    "MyAnimeListId": 62524,
-    "Dub": [
-      {
-        "Episode": 12,
-        "AiringAt": 1798297200
       }
     ]
   },
@@ -558,34 +348,6 @@
       {
         "Episode": 5,
         "AiringAt": 1799859600
-      },
-      {
-        "Episode": 6,
-        "AiringAt": 1800464400
-      },
-      {
-        "Episode": 7,
-        "AiringAt": 1801069200
-      },
-      {
-        "Episode": 8,
-        "AiringAt": 1801674000
-      },
-      {
-        "Episode": 9,
-        "AiringAt": 1802278800
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1802883600
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1803488400
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1804093200
       }
     ]
   },
@@ -604,22 +366,6 @@
       {
         "Episode": 4,
         "AiringAt": 1799827200
-      },
-      {
-        "Episode": 5,
-        "AiringAt": 1800432000
-      },
-      {
-        "Episode": 6,
-        "AiringAt": 1801036800
-      },
-      {
-        "Episode": 7,
-        "AiringAt": 1801641600
-      },
-      {
-        "Episode": 8,
-        "AiringAt": 1802246400
       }
     ]
   },
@@ -647,15 +393,15 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798305300
-      },
-      {
-        "Episode": 11,
         "AiringAt": 1798910100
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799514900
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1800119700
       }
     ]
   },
@@ -683,15 +429,15 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798381800
-      },
-      {
-        "Episode": 11,
         "AiringAt": 1798986600
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799591400
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1800196200
       }
     ]
   },
@@ -728,14 +474,6 @@
       {
         "Episode": 10,
         "AiringAt": 1799899200
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1800504000
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1801108800
       }
     ]
   },
@@ -772,70 +510,6 @@
       {
         "Episode": 9,
         "AiringAt": 1799859600
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1800464400
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1801069200
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1801674000
-      },
-      {
-        "Episode": 13,
-        "AiringAt": 1802278800
-      },
-      {
-        "Episode": 14,
-        "AiringAt": 1802883600
-      },
-      {
-        "Episode": 15,
-        "AiringAt": 1803488400
-      },
-      {
-        "Episode": 16,
-        "AiringAt": 1804093200
-      },
-      {
-        "Episode": 17,
-        "AiringAt": 1804698000
-      },
-      {
-        "Episode": 18,
-        "AiringAt": 1805302800
-      },
-      {
-        "Episode": 19,
-        "AiringAt": 1805907600
-      },
-      {
-        "Episode": 20,
-        "AiringAt": 1806512400
-      },
-      {
-        "Episode": 21,
-        "AiringAt": 1807117200
-      },
-      {
-        "Episode": 22,
-        "AiringAt": 1807722000
-      },
-      {
-        "Episode": 23,
-        "AiringAt": 1808326800
-      },
-      {
-        "Episode": 24,
-        "AiringAt": 1808931600
-      },
-      {
-        "Episode": 25,
-        "AiringAt": 1809536400
       }
     ]
   },
@@ -854,42 +528,6 @@
       {
         "Episode": 3,
         "AiringAt": 1799859600
-      },
-      {
-        "Episode": 4,
-        "AiringAt": 1800464400
-      },
-      {
-        "Episode": 5,
-        "AiringAt": 1801069200
-      },
-      {
-        "Episode": 6,
-        "AiringAt": 1801674000
-      },
-      {
-        "Episode": 7,
-        "AiringAt": 1802278800
-      },
-      {
-        "Episode": 8,
-        "AiringAt": 1802883600
-      },
-      {
-        "Episode": 9,
-        "AiringAt": 1803488400
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1804093200
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1804698000
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1805302800
       }
     ]
   },
@@ -916,10 +554,6 @@
     "MyAnimeListId": 64131,
     "Dub": [
       {
-        "Episode": 2,
-        "AiringAt": 1798252200
-      },
-      {
         "Episode": 3,
         "AiringAt": 1798857000
       },
@@ -930,34 +564,6 @@
       {
         "Episode": 5,
         "AiringAt": 1800066600
-      },
-      {
-        "Episode": 6,
-        "AiringAt": 1800671400
-      },
-      {
-        "Episode": 7,
-        "AiringAt": 1801276200
-      },
-      {
-        "Episode": 8,
-        "AiringAt": 1801881000
-      },
-      {
-        "Episode": 9,
-        "AiringAt": 1802485800
-      },
-      {
-        "Episode": 10,
-        "AiringAt": 1803090600
-      },
-      {
-        "Episode": 11,
-        "AiringAt": 1803695400
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1804300200
       }
     ]
   },
@@ -984,40 +590,12 @@
     "MyAnimeListId": 64326,
     "Dub": [
       {
-        "Episode": 12,
-        "AiringAt": 1798297200
-      },
-      {
         "Episode": 13,
-        "AiringAt": 1798902000
-      },
-      {
-        "Episode": 14,
         "AiringAt": 1799506800
       },
       {
-        "Episode": 15,
+        "Episode": 14,
         "AiringAt": 1800111600
-      },
-      {
-        "Episode": 16,
-        "AiringAt": 1800716400
-      },
-      {
-        "Episode": 17,
-        "AiringAt": 1801321200
-      },
-      {
-        "Episode": 18,
-        "AiringAt": 1801926000
-      },
-      {
-        "Episode": 19,
-        "AiringAt": 1802530800
-      },
-      {
-        "Episode": 20,
-        "AiringAt": 1803135600
       }
     ]
   },
@@ -1040,6 +618,6 @@
     ]
   },
   {
-    "LastUpdated": 1798230805
+    "LastUpdated": 1798401784
   }
 ]
