@@ -1,0 +1,28 @@
+{
+  "name": "animeschedules",
+  "version": "1.2.0",
+  "main": "update-schedules.js",
+  "type": "module",
+  "description": "A clean, automated anime airing schedule JSON dataset created and maintained by SIMPLYAKIB.",
+  "author": "SIMPLYAKIB",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SIMPLYAKIB/AnimeSchedules.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SIMPLYAKIB/AnimeSchedules/issues"
+  },
+  "homepage": "https://github.com/SIMPLYAKIB/AnimeSchedules#readme",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --input-type=module -e 'import http from \"http\"; const p = Number(process.env.PORT) || 3000; http.createServer((_req, res) => { res.writeHead(200, {\"Content-Type\": \"text/plain; charset=utf-8\"}); res.end(\"AnimeSchedules GitHub workflow repository (no UI or online API).\\n\"); }).listen(p, \"0.0.0.0\", () => console.log(\"Listening on \" + p));'",
+    "update-schedules": "node update-schedules.js"
+  },
+  "keywords": ["anime", "schedule", "sub", "dub", "dataset", "automation"],
+  "dependencies": {
+    "bottleneck": "^2.19.5"
+  }
+}
