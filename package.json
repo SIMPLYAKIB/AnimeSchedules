@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A clean, automated anime airing schedule JSON dataset created and maintained by SIMPLYAKIB.",
   "author": "SIMPLYAKIB",
-  "license": "GPL-3.0-only",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/SIMPLYAKIB/AnimeSchedules.git"
