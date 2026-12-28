@@ -14,7 +14,7 @@ An automated anime airing schedule JSON dataset maintained by **SIMPLYAKIB**, sa
 - `Sub`, `Dub`
 - `Episode`, `AiringAt`
 
-## Examples
+## How to Use
 
 ```js
 const Res = await fetch('https://raw.githubusercontent.com/SIMPLYAKIB/AnimeSchedules/main/data/all.json')
@@ -24,6 +24,8 @@ const Entries = Schedules.filter(Item => !('LastUpdated' in Item))
 const Show = Entries.find(Item => Item.AniListId === 152677)
 console.log(Show)
 ```
+
+## Examples
 
 ### 1. All
 
@@ -41,7 +43,7 @@ console.log(Show)
 }
 ```
 
-### 2. Sub
+### 2. Sub (3 months ahead)
 
 ```json
 {
@@ -53,7 +55,7 @@ console.log(Show)
 }
 ```
 
-### 3. Dub
+### 3. Dub (4 weeks ahead)
 
 ```json
 {
