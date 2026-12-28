@@ -18,7 +18,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "dev": "node --input-type=module -e 'import http from \"http\"; const p = Number(process.env.PORT) || 3000; http.createServer((_req, res) => { res.writeHead(200, {\"Content-Type\": \"text/plain; charset=utf-8\"}); res.end(\"AnimeSchedules GitHub workflow repository (no UI or online API).\\n\"); }).listen(p, \"0.0.0.0\", () => console.log(\"Listening on \" + p));'",
+    "dev": "node --input-type=module -e 'import Http from \"http\"; const Port = Number(process.env.PORT) || 3000; Http.createServer((_Req, Res) => { Res.writeHead(200, {\"Content-Type\": \"text/plain; charset=utf-8\"}); Res.end(\"AnimeSchedules GitHub workflow repository (no UI or online API).\\n\"); }).listen(Port, \"0.0.0.0\", () => console.log(\"Listening on \" + Port));'",
     "update-schedules": "node update-schedules.js"
   },
   "keywords": ["anime", "schedule", "sub", "dub", "dataset", "automation"],

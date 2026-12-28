@@ -53,12 +53,8 @@ jobs:
             exit 0
           fi
 
-          title="Updated Airing Schedules (Sub/Dub)"
-          if [ -f changes.txt ] && [ -s changes.txt ]; then
-            git commit -m "$title" -m "$(cat changes.txt)"
-          else
-            git commit -m "$title"
-          fi
+          Title="Updated Airing Schedules (Sub/Dub)"
+          git commit -m "$Title"
 
           for i in 1 2 3; do
             git pull --rebase && git push && break
