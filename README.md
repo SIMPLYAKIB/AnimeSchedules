@@ -4,9 +4,9 @@ An automated anime airing schedule JSON dataset maintained by **SIMPLYAKIB**, sa
 
 ## Sources
 
-1. [AniList](https://anilist.co)
-2. [AnimeSchedule.net](https://www.animeschedule.net)
-3. [SIMPLYAKIB/AnimeMappings](https://github.com/SIMPLYAKIB/AnimeMappings)
+1. [SIMPLYAKIB/AnimeMappings](https://github.com/SIMPLYAKIB/AnimeMappings)
+2. [AniList](https://anilist.co)
+3. [AnimeSchedule.net](https://www.animeschedule.net)
 
 ## What It Gives You
 

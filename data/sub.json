@@ -166,10 +166,6 @@
       {
         "Episode": 2876,
         "AiringAt": 1805621400
-      },
-      {
-        "Episode": 2877,
-        "AiringAt": 1806226200
       }
     ]
   },
@@ -292,10 +288,6 @@
       {
         "Episode": 410,
         "AiringAt": 1805619600
-      },
-      {
-        "Episode": 411,
-        "AiringAt": 1806224400
       }
     ]
   },
@@ -1148,10 +1140,6 @@
       {
         "Episode": 11,
         "AiringAt": 1805617800
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1806222600
       }
     ]
   },
@@ -1440,10 +1428,6 @@
       {
         "Episode": 11,
         "AiringAt": 1805634000
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1806238800
       }
     ]
   },
@@ -1964,10 +1948,6 @@
       {
         "Episode": 11,
         "AiringAt": 1805639400
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1806244200
       }
     ]
   },
@@ -2594,6 +2574,16 @@
       {
         "Episode": 13,
         "AiringAt": 1800619200
+      }
+    ]
+  },
+  {
+    "AniListId": 204011,
+    "MyAnimeListId": 63098,
+    "Sub": [
+      {
+        "Episode": 10,
+        "AiringAt": 1798466400
       }
     ]
   },
@@ -3324,10 +3314,6 @@
       {
         "Episode": 23,
         "AiringAt": 1805638500
-      },
-      {
-        "Episode": 24,
-        "AiringAt": 1806243300
       }
     ]
   },
@@ -4758,10 +4744,6 @@
       {
         "Episode": 11,
         "AiringAt": 1805637600
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1806242400
       }
     ]
   },
@@ -5154,10 +5136,6 @@
       {
         "Episode": 25,
         "AiringAt": 1805630400
-      },
-      {
-        "Episode": 26,
-        "AiringAt": 1806235200
       }
     ]
   },
@@ -5624,10 +5602,6 @@
       {
         "Episode": 11,
         "AiringAt": 1805640300
-      },
-      {
-        "Episode": 12,
-        "AiringAt": 1806245100
       }
     ]
   },
@@ -5878,6 +5852,16 @@
       {
         "Episode": 1,
         "AiringAt": 1801148400
+      }
+    ]
+  },
+  {
+    "AniListId": 218938,
+    "MyAnimeListId": 65184,
+    "Sub": [
+      {
+        "Episode": 12,
+        "AiringAt": 1798448400
       }
     ]
   },
@@ -6372,6 +6356,6 @@
     ]
   },
   {
-    "LastUpdated": 1798473787
+    "LastUpdated": 1798444979
   }
 ]
