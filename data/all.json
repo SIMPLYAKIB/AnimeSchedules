@@ -191,6 +191,10 @@
       {
         "Episode": 2876,
         "AiringAt": 1805621400
+      },
+      {
+        "Episode": 2877,
+        "AiringAt": 1806226200
       }
     ],
     "Dub": null
@@ -316,6 +320,10 @@
       {
         "Episode": 410,
         "AiringAt": 1805619600
+      },
+      {
+        "Episode": 411,
+        "AiringAt": 1806224400
       }
     ],
     "Dub": null
@@ -889,15 +897,15 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798635600
+        "AiringAt": 1798635660
       },
       {
         "Episode": 11,
-        "AiringAt": 1799240400
+        "AiringAt": 1799240460
       },
       {
         "Episode": 12,
-        "AiringAt": 1799845200
+        "AiringAt": 1799845260
       }
     ]
   },
@@ -1381,6 +1389,10 @@
       {
         "Episode": 11,
         "AiringAt": 1805617800
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1806222600
       }
     ],
     "Dub": null
@@ -1392,7 +1404,7 @@
     "Dub": [
       {
         "Episode": 12,
-        "AiringAt": 1798988400
+        "AiringAt": 1798988460
       }
     ]
   },
@@ -2240,15 +2252,15 @@
     "Dub": [
       {
         "Episode": 1,
-        "AiringAt": 1799244000
+        "AiringAt": 1799244060
       },
       {
         "Episode": 2,
-        "AiringAt": 1799848800
+        "AiringAt": 1799848860
       },
       {
         "Episode": 3,
-        "AiringAt": 1800453600
+        "AiringAt": 1800453660
       }
     ]
   },
@@ -2655,19 +2667,19 @@
     "Dub": [
       {
         "Episode": 2,
-        "AiringAt": 1798617600
+        "AiringAt": 1798617660
       },
       {
         "Episode": 3,
-        "AiringAt": 1799222400
+        "AiringAt": 1799222460
       },
       {
         "Episode": 4,
-        "AiringAt": 1799827200
+        "AiringAt": 1799827260
       },
       {
         "Episode": 5,
-        "AiringAt": 1800432000
+        "AiringAt": 1800432060
       }
     ]
   },
@@ -3052,19 +3064,19 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798804800
+        "AiringAt": 1798804860
       },
       {
         "Episode": 11,
-        "AiringAt": 1799409600
+        "AiringAt": 1799409660
       },
       {
         "Episode": 12,
-        "AiringAt": 1800014400
+        "AiringAt": 1800014460
       },
       {
         "Episode": 13,
-        "AiringAt": 1800619200
+        "AiringAt": 1800619260
       }
     ]
   },
@@ -3518,15 +3530,15 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798986600
+        "AiringAt": 1798986660
       },
       {
         "Episode": 11,
-        "AiringAt": 1799591400
+        "AiringAt": 1799591460
       },
       {
         "Episode": 12,
-        "AiringAt": 1800196200
+        "AiringAt": 1800196260
       }
     ]
   },
@@ -4753,15 +4765,15 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798635600
+        "AiringAt": 1798635660
       },
       {
         "Episode": 11,
-        "AiringAt": 1799240400
+        "AiringAt": 1799240460
       },
       {
         "Episode": 12,
-        "AiringAt": 1799845200
+        "AiringAt": 1799845260
       }
     ]
   },
@@ -5211,51 +5223,51 @@
     "Dub": [
       {
         "Episode": 1,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 2,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 3,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 4,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 5,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 6,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 7,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 8,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 9,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 10,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 11,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       },
       {
         "Episode": 12,
-        "AiringAt": 1800604800
+        "AiringAt": 1800604860
       }
     ]
   },
@@ -5960,6 +5972,10 @@
       {
         "Episode": 25,
         "AiringAt": 1805630400
+      },
+      {
+        "Episode": 26,
+        "AiringAt": 1806235200
       }
     ],
     "Dub": null
@@ -6720,17 +6736,6 @@
     "Dub": null
   },
   {
-    "AniListId": 218938,
-    "MyAnimeListId": 65184,
-    "Sub": [
-      {
-        "Episode": 12,
-        "AiringAt": 1798448400
-      }
-    ],
-    "Dub": null
-  },
-  {
     "AniListId": 219063,
     "MyAnimeListId": 63598,
     "Sub": [
@@ -7238,6 +7243,6 @@
     "Dub": null
   },
   {
-    "LastUpdated": 1798444979
+    "LastUpdated": 1798459384
   }
 ]
