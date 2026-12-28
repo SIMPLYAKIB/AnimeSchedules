@@ -354,10 +354,6 @@
     "MyAnimeListId": 55809,
     "Sub": [
       {
-        "Episode": 173,
-        "AiringAt": 1798423200
-      },
-      {
         "Episode": 174,
         "AiringAt": 1799028000
       },
@@ -502,6 +498,10 @@
       {
         "Episode": 449,
         "AiringAt": 1805594400
+      },
+      {
+        "Episode": 450,
+        "AiringAt": 1806199200
       }
     ]
   },
@@ -3076,6 +3076,10 @@
       {
         "Episode": 19,
         "AiringAt": 1805594400
+      },
+      {
+        "Episode": 20,
+        "AiringAt": 1806199200
       }
     ]
   },
@@ -4272,6 +4276,10 @@
       {
         "Episode": 40,
         "AiringAt": 1805594400
+      },
+      {
+        "Episode": 41,
+        "AiringAt": 1806199200
       }
     ]
   },
@@ -5424,6 +5432,10 @@
       {
         "Episode": 25,
         "AiringAt": 1805588160
+      },
+      {
+        "Episode": 26,
+        "AiringAt": 1806192960
       }
     ]
   },
@@ -6210,6 +6222,10 @@
       {
         "Episode": 11,
         "AiringAt": 1805590800
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1806195600
       }
     ]
   },
@@ -6332,6 +6348,6 @@
     ]
   },
   {
-    "LastUpdated": 1798416195
+    "LastUpdated": 1798430590
   }
 ]
