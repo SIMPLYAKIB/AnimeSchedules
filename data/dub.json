@@ -466,10 +466,6 @@
     "MyAnimeListId": 63098,
     "Dub": [
       {
-        "Episode": 8,
-        "AiringAt": 1798468200
-      },
-      {
         "Episode": 9,
         "AiringAt": 1799073000
       },
@@ -752,6 +748,6 @@
     ]
   },
   {
-    "LastUpdated": 1798459384
+    "LastUpdated": 1798473787
   }
 ]
