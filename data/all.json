@@ -495,11 +495,11 @@
     "Dub": [
       {
         "Episode": 39,
-        "AiringAt": 1798563600
+        "AiringAt": 1798581600
       },
       {
         "Episode": 40,
-        "AiringAt": 1798822800
+        "AiringAt": 1798840800
       },
       {
         "Episode": 41,
@@ -3113,12 +3113,16 @@
     "Sub": null,
     "Dub": [
       {
-        "Episode": 9,
+        "Episode": 8,
         "AiringAt": 1799073000
       },
       {
-        "Episode": 10,
+        "Episode": 9,
         "AiringAt": 1799677800
+      },
+      {
+        "Episode": 10,
+        "AiringAt": 1800282600
       }
     ]
   },
@@ -7258,6 +7262,6 @@
     "Dub": null
   },
   {
-    "LastUpdated": 1798483429
+    "LastUpdated": 1798502604
   }
 ]
