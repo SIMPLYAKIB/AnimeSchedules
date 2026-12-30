@@ -552,15 +552,15 @@
     "Sub": null,
     "Dub": [
       {
-        "Episode": 11,
+        "Episode": 10,
         "AiringAt": 1799242200
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799847000
       },
       {
-        "Episode": 13,
+        "Episode": 12,
         "AiringAt": 1800451800
       }
     ]
@@ -570,10 +570,6 @@
     "MyAnimeListId": 54829,
     "Sub": null,
     "Dub": [
-      {
-        "Episode": 2,
-        "AiringAt": 1798650000
-      },
       {
         "Episode": 3,
         "AiringAt": 1799254800
@@ -652,10 +648,6 @@
     "MyAnimeListId": 53913,
     "Sub": null,
     "Dub": [
-      {
-        "Episode": 11,
-        "AiringAt": 1798650000
-      },
       {
         "Episode": 12,
         "AiringAt": 1799254800
@@ -890,12 +882,16 @@
     "Sub": null,
     "Dub": [
       {
-        "Episode": 11,
+        "Episode": 10,
         "AiringAt": 1799240460
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799845260
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1800450060
       }
     ]
   },
@@ -1001,15 +997,15 @@
     ],
     "Dub": [
       {
-        "Episode": 11,
+        "Episode": 10,
         "AiringAt": 1799248500
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799853300
       },
       {
-        "Episode": 13,
+        "Episode": 12,
         "AiringAt": 1800458100
       }
     ]
@@ -2534,10 +2530,6 @@
     "Sub": null,
     "Dub": [
       {
-        "Episode": 3,
-        "AiringAt": 1798650000
-      },
-      {
         "Episode": 4,
         "AiringAt": 1799254800
       },
@@ -4018,10 +4010,6 @@
     ],
     "Dub": [
       {
-        "Episode": 7,
-        "AiringAt": 1798650000
-      },
-      {
         "Episode": 8,
         "AiringAt": 1799254800
       },
@@ -4205,10 +4193,6 @@
     "MyAnimeListId": 63509,
     "Sub": null,
     "Dub": [
-      {
-        "Episode": 1,
-        "AiringAt": 1798650000
-      },
       {
         "Episode": 2,
         "AiringAt": 1799254800
@@ -4730,12 +4714,16 @@
     "Sub": null,
     "Dub": [
       {
-        "Episode": 11,
+        "Episode": 10,
         "AiringAt": 1799240460
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799845260
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1800450060
       }
     ]
   },
@@ -7205,6 +7193,6 @@
     "Dub": null
   },
   {
-    "LastUpdated": 1798646589
+    "LastUpdated": 1798660977
   }
 ]
