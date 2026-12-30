@@ -78,6 +78,16 @@
     ]
   },
   {
+    "AniListId": 142842,
+    "MyAnimeListId": 50607,
+    "Dub": [
+      {
+        "Episode": 69,
+        "AiringAt": 1801267200
+      }
+    ]
+  },
+  {
     "AniListId": 152677,
     "MyAnimeListId": 52480,
     "Dub": [
@@ -740,6 +750,6 @@
     ]
   },
   {
-    "LastUpdated": 1798588989
+    "LastUpdated": 1798603379
   }
 ]
