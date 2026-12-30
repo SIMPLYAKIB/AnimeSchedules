@@ -2758,10 +2758,6 @@
     "MyAnimeListId": 63151,
     "Sub": [
       {
-        "Episode": 53,
-        "AiringAt": 1798585200
-      },
-      {
         "Episode": 54,
         "AiringAt": 1799190000
       },
@@ -6370,6 +6366,6 @@
     ]
   },
   {
-    "LastUpdated": 1798574600
+    "LastUpdated": 1798588989
   }
 ]
