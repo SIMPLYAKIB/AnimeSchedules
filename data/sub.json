@@ -1722,16 +1722,6 @@
     ]
   },
   {
-    "AniListId": 195448,
-    "MyAnimeListId": 61968,
-    "Sub": [
-      {
-        "Episode": 1,
-        "AiringAt": 1798718400
-      }
-    ]
-  },
-  {
     "AniListId": 196333,
     "MyAnimeListId": 62100,
     "Sub": [
@@ -5718,10 +5708,6 @@
     "MyAnimeListId": 65095,
     "Sub": [
       {
-        "Episode": 14,
-        "AiringAt": 1798709400
-      },
-      {
         "Episode": 15,
         "AiringAt": 1799314200
       },
@@ -6384,6 +6370,6 @@
     ]
   },
   {
-    "LastUpdated": 1798689781
+    "LastUpdated": 1798718581
   }
 ]

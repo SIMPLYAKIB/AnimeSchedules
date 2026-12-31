@@ -175,15 +175,15 @@
     "Dub": [
       {
         "Episode": 24,
-        "AiringAt": 1798732800
-      },
-      {
-        "Episode": 25,
         "AiringAt": 1799337600
       },
       {
-        "Episode": 26,
+        "Episode": 25,
         "AiringAt": 1799942400
+      },
+      {
+        "Episode": 26,
+        "AiringAt": 1800547200
       }
     ]
   },
@@ -611,15 +611,15 @@
     "Dub": [
       {
         "Episode": 10,
-        "AiringAt": 1798736400
-      },
-      {
-        "Episode": 11,
         "AiringAt": 1799341200
       },
       {
-        "Episode": 12,
+        "Episode": 11,
         "AiringAt": 1799946000
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1800550800
       }
     ]
   },
@@ -714,6 +714,6 @@
     ]
   },
   {
-    "LastUpdated": 1798689781
+    "LastUpdated": 1798718581
   }
 ]
