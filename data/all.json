@@ -3293,6 +3293,10 @@
       {
         "Episode": 65,
         "AiringAt": 1805842800
+      },
+      {
+        "Episode": 66,
+        "AiringAt": 1806447600
       }
     ],
     "Dub": null
@@ -6600,6 +6604,10 @@
       {
         "Episode": 26,
         "AiringAt": 1805234760
+      },
+      {
+        "Episode": 27,
+        "AiringAt": 1806444360
       }
     ],
     "Dub": null
@@ -7193,6 +7201,6 @@
     "Dub": null
   },
   {
-    "LastUpdated": 1798660977
+    "LastUpdated": 1798675383
   }
 ]
