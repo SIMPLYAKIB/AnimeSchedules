@@ -375,6 +375,10 @@
       {
         "Episode": 18,
         "AiringAt": 1805940000
+      },
+      {
+        "Episode": 19,
+        "AiringAt": 1806544800
       }
     ],
     "Dub": null
@@ -2798,10 +2802,6 @@
     "MyAnimeListId": 62958,
     "Sub": [
       {
-        "Episode": 4,
-        "AiringAt": 1798772400
-      },
-      {
         "Episode": 5,
         "AiringAt": 1799377200
       },
@@ -3737,6 +3737,10 @@
       {
         "Episode": 15,
         "AiringAt": 1805943600
+      },
+      {
+        "Episode": 16,
+        "AiringAt": 1806548400
       }
     ],
     "Dub": null
@@ -3758,50 +3762,46 @@
     "Sub": [
       {
         "Episode": 40,
-        "AiringAt": 1798936200
-      },
-      {
-        "Episode": 41,
         "AiringAt": 1799541000
       },
       {
-        "Episode": 42,
+        "Episode": 41,
         "AiringAt": 1800145800
       },
       {
-        "Episode": 43,
+        "Episode": 42,
         "AiringAt": 1800750600
       },
       {
-        "Episode": 44,
+        "Episode": 43,
         "AiringAt": 1801355400
       },
       {
-        "Episode": 45,
+        "Episode": 44,
         "AiringAt": 1801960200
       },
       {
-        "Episode": 46,
+        "Episode": 45,
         "AiringAt": 1802565000
       },
       {
-        "Episode": 47,
+        "Episode": 46,
         "AiringAt": 1803169800
       },
       {
-        "Episode": 48,
+        "Episode": 47,
         "AiringAt": 1803774600
       },
       {
-        "Episode": 49,
+        "Episode": 48,
         "AiringAt": 1804379400
       },
       {
-        "Episode": 50,
+        "Episode": 49,
         "AiringAt": 1804984200
       },
       {
-        "Episode": 51,
+        "Episode": 50,
         "AiringAt": 1805589000
       }
     ],
@@ -5675,6 +5675,10 @@
       {
         "Episode": 11,
         "AiringAt": 1805947200
+      },
+      {
+        "Episode": 12,
+        "AiringAt": 1806552000
       }
     ],
     "Dub": null
@@ -7224,6 +7228,6 @@
     "Dub": null
   },
   {
-    "LastUpdated": 1798747388
+    "LastUpdated": 1798776176
   }
 ]
