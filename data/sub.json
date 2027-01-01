@@ -3499,51 +3499,51 @@
     "Sub": [
       {
         "Episode": 1,
-        "AiringAt": 1799499600
+        "AiringAt": 1798981200
       },
       {
         "Episode": 2,
-        "AiringAt": 1800104400
+        "AiringAt": 1799586000
       },
       {
         "Episode": 3,
-        "AiringAt": 1800709200
+        "AiringAt": 1800190800
       },
       {
         "Episode": 4,
-        "AiringAt": 1801314000
+        "AiringAt": 1800795600
       },
       {
         "Episode": 5,
-        "AiringAt": 1801918800
+        "AiringAt": 1801400400
       },
       {
         "Episode": 6,
-        "AiringAt": 1802523600
+        "AiringAt": 1802005200
       },
       {
         "Episode": 7,
-        "AiringAt": 1803128400
+        "AiringAt": 1802610000
       },
       {
         "Episode": 8,
-        "AiringAt": 1803733200
+        "AiringAt": 1803214800
       },
       {
         "Episode": 9,
-        "AiringAt": 1804338000
+        "AiringAt": 1803819600
       },
       {
         "Episode": 10,
-        "AiringAt": 1804942800
+        "AiringAt": 1804424400
       },
       {
         "Episode": 11,
-        "AiringAt": 1805547600
+        "AiringAt": 1805029200
       },
       {
         "Episode": 12,
-        "AiringAt": 1806152400
+        "AiringAt": 1805634000
       }
     ]
   },
@@ -5462,10 +5462,6 @@
     "MyAnimeListId": 65053,
     "Sub": [
       {
-        "Episode": 1,
-        "AiringAt": 1798822800
-      },
-      {
         "Episode": 2,
         "AiringAt": 1799427600
       },
@@ -6360,6 +6356,6 @@
     ]
   },
   {
-    "LastUpdated": 1798819378
+    "LastUpdated": 1798833785
   }
 ]
