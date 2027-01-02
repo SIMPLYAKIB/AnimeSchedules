@@ -490,10 +490,6 @@
     "Sub": null,
     "Dub": [
       {
-        "Episode": 40,
-        "AiringAt": 1798840800
-      },
-      {
         "Episode": 41,
         "AiringAt": 1798995600
       },
@@ -7208,6 +7204,6 @@
     "Dub": null
   },
   {
-    "LastUpdated": 1798833785
+    "LastUpdated": 1798848185
   }
 ]
