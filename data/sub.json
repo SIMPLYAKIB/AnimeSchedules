@@ -392,10 +392,6 @@
     "MyAnimeListId": 51836,
     "Sub": [
       {
-        "Episode": 186,
-        "AiringAt": 1798855200
-      },
-      {
         "Episode": 187,
         "AiringAt": 1799460000
       },
@@ -921,10 +917,6 @@
     "AniListId": 183231,
     "MyAnimeListId": 60153,
     "Sub": [
-      {
-        "Episode": 39,
-        "AiringAt": 1798849560
-      },
       {
         "Episode": 40,
         "AiringAt": 1799454360
@@ -2398,6 +2390,10 @@
       {
         "Episode": 16,
         "AiringAt": 1806030000
+      },
+      {
+        "Episode": 17,
+        "AiringAt": 1806634800
       }
     ]
   },
@@ -2405,10 +2401,6 @@
     "AniListId": 202851,
     "MyAnimeListId": 63240,
     "Sub": [
-      {
-        "Episode": 31,
-        "AiringAt": 1798858800
-      },
       {
         "Episode": 32,
         "AiringAt": 1799463600
@@ -4694,10 +4686,6 @@
     "MyAnimeListId": 61619,
     "Sub": [
       {
-        "Episode": 27,
-        "AiringAt": 1798851600
-      },
-      {
         "Episode": 28,
         "AiringAt": 1799456400
       },
@@ -6356,6 +6344,6 @@
     ]
   },
   {
-    "LastUpdated": 1798833785
+    "LastUpdated": 1798862574
   }
 ]
