@@ -62,10 +62,6 @@
     "MyAnimeListId": 966,
     "Sub": [
       {
-        "Episode": 1368,
-        "AiringAt": 1798875000
-      },
-      {
         "Episode": 1369,
         "AiringAt": 1799479800
       },
@@ -177,10 +173,6 @@
     "AniListId": 8687,
     "MyAnimeListId": 8687,
     "Sub": [
-      {
-        "Episode": 948,
-        "AiringAt": 1798876800
-      },
       {
         "Episode": 949,
         "AiringAt": 1799481600
@@ -6344,6 +6336,6 @@
     ]
   },
   {
-    "LastUpdated": 1798862574
+    "LastUpdated": 1798876979
   }
 ]
